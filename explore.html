@@ -98,8 +98,8 @@
   <div style="display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;">
     <img src="EXPLORE.png" alt="Explore" style="width:120px;height:120px;object-fit:contain;filter:drop-shadow(0 0 24px rgba(107,47,217,0.6));animation:heroFloat 3s ease-in-out infinite;">
     <div>
-      <h1><span>COMICS</span></h1>
-      <p>Discover thousands of free comics from creators around the globe</p>
+      <h1>EXPLORE <span>COMICS</span></h1>
+      <p>Discover original comics and untold stories from creators around the globe</p>
     </div>
   </div>
 </div>
@@ -173,6 +173,101 @@
   </div>
 </div>
 
+<!-- ══════════════════════════════════════════════════
+     READER DASHBOARD — shown when logged in
+══════════════════════════════════════════════════ -->
+<div id="readerDashboard" style="display:none;background:var(--panel,#F5F0E8);padding:0 0 48px;">
+  <!-- Banner -->
+  <div style="position:relative;overflow:hidden;background:linear-gradient(135deg,#0d0820 0%,#1a0a2e 60%,#2d1b4e 100%);border-top:4px solid var(--red,#E8192C);border-bottom:3px solid rgba(107,47,217,0.5);">
+    <img src="Neon_Comic_Club_Members.png" alt="" style="position:absolute;right:0;top:0;height:100%;max-width:45%;object-fit:cover;opacity:0.35;mask-image:linear-gradient(to left,rgba(0,0,0,0.9),transparent);" onerror="this.style.display='none'">
+    <div style="position:relative;z-index:1;padding:32px max(16px,env(safe-area-inset-left,0px));max-width:900px;">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:12px;">
+        <img src="Neon_Comic_Reader_Member_Badge.png" alt="Reader" style="width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 0 12px rgba(107,47,217,0.8));" onerror="this.style.display='none'">
+        <div>
+          <div style="font-size:11px;font-weight:800;letter-spacing:3px;color:rgba(255,255,255,0.5);text-transform:uppercase;">My Dashboard</div>
+          <div style="font-family:'Bangers',cursive;font-size:clamp(22px,4vw,36px);letter-spacing:3px;color:#fff;">READER <span style="color:var(--gold,#F5A800);">HQ</span></div>
+        </div>
+      </div>
+      <!-- Stats row -->
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+        <div class="rdash-stat">
+          <span class="rdash-stat-num" id="rdFollowingArtists">0</span>
+          <span class="rdash-stat-label">Artists Following</span>
+        </div>
+        <div class="rdash-stat">
+          <span class="rdash-stat-num" id="rdFollowingCosplayers">0</span>
+          <span class="rdash-stat-label">Cosplayers Following</span>
+        </div>
+        <div class="rdash-stat">
+          <span class="rdash-stat-num" id="rdHistoryCount">0</span>
+          <span class="rdash-stat-label">Comics Read</span>
+        </div>
+        <div class="rdash-stat">
+          <span class="rdash-stat-num" id="rdLikesCount">0</span>
+          <span class="rdash-stat-label">Pages Liked</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:960px;margin:0 auto;padding:28px max(16px,env(safe-area-inset-left,0px)) 0;">
+
+    <!-- CONTINUE READING -->
+    <div style="margin-bottom:32px;">
+      <div style="font-family:'Bangers',cursive;font-size:22px;letter-spacing:2px;color:var(--ink,#0D0B08);border-left:4px solid var(--red,#E8192C);padding-left:12px;margin-bottom:14px;">📖 CONTINUE READING</div>
+      <div id="rdHistoryGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;">
+        <div class="rdash-empty">No reading history yet — tap any comic above to start! 📚</div>
+      </div>
+    </div>
+
+    <!-- FOLLOWING FEED -->
+    <div style="margin-bottom:32px;">
+      <div style="font-family:'Bangers',cursive;font-size:22px;letter-spacing:2px;color:var(--ink,#0D0B08);border-left:4px solid var(--gold,#F5A800);padding-left:12px;margin-bottom:14px;">⭐ FROM CREATORS I FOLLOW</div>
+      <div id="rdFollowFeed" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;">
+        <div class="rdash-empty">Follow artists &amp; cosplayers to see their latest drops here!</div>
+      </div>
+    </div>
+
+    <!-- PAGE REACTIONS & SHARES -->
+    <div>
+      <div style="font-family:'Bangers',cursive;font-size:22px;letter-spacing:2px;color:var(--ink,#0D0B08);border-left:4px solid #c850c0;padding-left:12px;margin-bottom:14px;">❤️ MY LIKED PAGES</div>
+      <div id="rdLikedPages" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;">
+        <div class="rdash-empty">Pages you ❤️ while reading will appear here.</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+.rdash-stat {
+  background:rgba(255,255,255,0.1);border:1.5px solid rgba(255,255,255,0.15);
+  border-radius:10px;padding:10px 18px;text-align:center;min-width:100px;backdrop-filter:blur(8px);
+}
+.rdash-stat-num { display:block;font-family:'Bangers',cursive;font-size:28px;letter-spacing:2px;color:var(--gold,#F5A800);line-height:1; }
+.rdash-stat-label { display:block;font-size:10px;font-weight:800;letter-spacing:1.5px;color:rgba(255,255,255,0.55);text-transform:uppercase;margin-top:2px; }
+.rdash-empty { grid-column:1/-1;text-align:center;padding:28px;background:var(--panel2,#EBE6DA);border-radius:12px;font-size:13px;font-weight:600;color:var(--text3,#888); }
+.rdash-history-card {
+  background:#fff;border-radius:12px;overflow:hidden;border:2px solid rgba(0,0,0,0.08);
+  display:flex;flex-direction:column;cursor:pointer;transition:transform 0.15s;box-shadow:2px 2px 0 rgba(0,0,0,0.06);
+}
+.rdash-history-card:hover { transform:translateY(-3px);box-shadow:4px 6px 0 rgba(0,0,0,0.1); }
+.rdash-cover { aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;font-size:40px;position:relative; }
+.rdash-cover-info { padding:10px 12px; }
+.rdash-cover-title { font-family:'Bangers',cursive;font-size:14px;letter-spacing:1px;color:var(--ink,#0D0B08);margin-bottom:2px; }
+.rdash-cover-meta { font-size:11px;font-weight:700;color:var(--text3,#888); }
+.rdash-cover-actions { display:flex;gap:6px;padding:0 12px 10px;flex-wrap:wrap; }
+.rdash-action-btn {
+  font-size:11px;font-weight:800;letter-spacing:0.5px;padding:4px 10px;border-radius:6px;border:1.5px solid;cursor:pointer;
+  display:flex;align-items:center;gap:4px;background:none;font-family:inherit;transition:all 0.15s;
+}
+.rdash-action-like { color:var(--red,#E8192C);border-color:var(--red,#E8192C); }
+.rdash-action-like:hover,.rdash-action-like.active { background:var(--red,#E8192C);color:#fff; }
+.rdash-action-share { color:var(--purple,#6B2FD9);border-color:var(--purple,#6B2FD9); }
+.rdash-action-share:hover { background:var(--purple,#6B2FD9);color:#fff; }
+.rdash-resume-badge { position:absolute;bottom:6px;right:6px;background:rgba(0,0,0,0.75);color:#fff;font-size:9px;font-weight:800;letter-spacing:0.5px;padding:2px 7px;border-radius:4px; }
+</style>
+
 <footer class="c99-footer">
   <div class="footer-logo"><img src="comic99-logo.png" alt="Comic99"><span class="footer-logo-text">COMIC<span>99</span></span></div>
   <div class="footer-tagline">Community · Creators · Cosplay</div>
@@ -191,7 +286,7 @@
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
     </a>
   </div>
-  <div class="footer-copy">© 2025 Comic99 · comic99.com</div>
+  <div class="footer-copy">© 2026 Comic99 · Where Legends Are Drawn · comic99.xyz</div>
 </footer>
 <div id="c99-toast"></div>
 <script>
@@ -250,7 +345,120 @@ async function loadRealComics() {
   } catch(e) { /* silent — empty state stays visible */ }
 }
 
-document.addEventListener('DOMContentLoaded', loadRealComics);
+document.addEventListener('DOMContentLoaded', () => {
+  loadRealComics();
+  loadReaderDashboard();
+});
+
+// ---- READER DASHBOARD ----
+const RD_HISTORY_KEY = 'c99_read_history';
+const RD_LIKES_KEY   = 'c99_page_likes';
+
+function getRdHistory() { try { return JSON.parse(localStorage.getItem(RD_HISTORY_KEY)||'[]'); } catch{return [];} }
+function saveRdHistory(h) { try { localStorage.setItem(RD_HISTORY_KEY, JSON.stringify(h.slice(0,20))); } catch{} }
+function getRdLikes()   { try { return JSON.parse(localStorage.getItem(RD_LIKES_KEY)||'[]'); } catch{return [];} }
+function saveRdLikes(l) { try { localStorage.setItem(RD_LIKES_KEY, JSON.stringify(l)); } catch{} }
+
+function trackReadHistory(title, chapterKey, page, totalPages, coverGrad, genre) {
+  const h = getRdHistory().filter(x => x.key !== chapterKey);
+  h.unshift({ key: chapterKey, title, page, totalPages, coverGrad, genre, ts: Date.now() });
+  saveRdHistory(h);
+}
+
+function sharePage(title, page) {
+  const text = `📖 Reading "${title}" — Page ${page} on Comic99!\nhttps://comic99.xyz/explore.html`;
+  if (navigator.share) {
+    navigator.share({ title: `${title} · Comic99`, text, url: 'https://comic99.xyz/explore.html' }).catch(()=>{});
+  } else {
+    navigator.clipboard.writeText(text).then(() => showToast('🔗 Link copied!')).catch(() => showToast('📋 ' + text));
+  }
+}
+
+function likePage(key, btn) {
+  const likes = getRdLikes();
+  const idx = likes.indexOf(key);
+  if (idx === -1) { likes.push(key); btn.classList.add('active'); btn.textContent = '❤️ Liked'; }
+  else { likes.splice(idx,1); btn.classList.remove('active'); btn.textContent = '🤍 Like'; }
+  saveRdLikes(likes);
+  document.getElementById('rdLikesCount').textContent = likes.length;
+}
+
+function loadReaderDashboard() {
+  const dash = document.getElementById('readerDashboard');
+  if (!dash) return;
+  // Always show dashboard (reader mode — no login required for local history)
+  dash.style.display = '';
+
+  const history = getRdHistory();
+  const likes   = getRdLikes();
+
+  // Update stats
+  document.getElementById('rdHistoryCount').textContent = history.length;
+  document.getElementById('rdLikesCount').textContent   = likes.length;
+
+  // Try to load following counts from Firestore (if logged in)
+  try {
+    const fbApp = firebase.app();
+    const auth = firebase.auth ? firebase.auth() : null;
+    if (auth) {
+      auth.onAuthStateChanged(user => {
+        if (!user) return;
+        const db = firebase.firestore();
+        db.collection('users').doc(user.uid).get().then(snap => {
+          if (!snap.exists) return;
+          const data = snap.data();
+          document.getElementById('rdFollowingArtists').textContent    = (data.followingArtists||[]).length;
+          document.getElementById('rdFollowingCosplayers').textContent = (data.followingCosplayers||[]).length;
+        });
+      });
+    }
+  } catch(e) {}
+
+  // Render reading history
+  const histGrid = document.getElementById('rdHistoryGrid');
+  if (history.length === 0) {
+    histGrid.innerHTML = '<div class="rdash-empty">No reading history yet — tap any comic above to start! 📚</div>';
+  } else {
+    histGrid.innerHTML = history.map(h => `
+      <div class="rdash-history-card" onclick="openReader('${h.title.replace(/'/g,"\\'")}','chapter-1')">
+        <div class="rdash-cover" style="background:${h.coverGrad||'linear-gradient(135deg,#1a0a2e,#3a1a5e)'};">
+          <span>${GENRE_EMOJIS[h.genre]||'📖'}</span>
+          <span class="rdash-resume-badge">P.${h.page}/${h.totalPages||'?'}</span>
+        </div>
+        <div class="rdash-cover-info">
+          <div class="rdash-cover-title">${h.title}</div>
+          <div class="rdash-cover-meta">Resume from page ${h.page}</div>
+        </div>
+        <div class="rdash-cover-actions">
+          <button class="rdash-action-btn rdash-action-like ${likes.includes(h.key+'_p'+h.page)?'active':''}"
+            onclick="event.stopPropagation();likePage('${h.key}_p${h.page}',this)">
+            ${likes.includes(h.key+'_p'+h.page)?'❤️ Liked':'🤍 Like'}
+          </button>
+          <button class="rdash-action-btn rdash-action-share"
+            onclick="event.stopPropagation();sharePage('${h.title.replace(/'/g,"\\'")}',${h.page})">
+            🔗 Share
+          </button>
+        </div>
+      </div>`).join('');
+  }
+
+  // Liked pages display
+  const likedEl = document.getElementById('rdLikedPages');
+  if (likes.length === 0) {
+    likedEl.innerHTML = '<div class="rdash-empty">Pages you ❤️ while reading will appear here.</div>';
+  } else {
+    likedEl.innerHTML = likes.map(k => {
+      const parts = k.split('_p');
+      const pg = parts[parts.length-1];
+      const title = parts.slice(0,-1).join('_').replace(/-/g,' ');
+      return `<div style="background:#fff;border-radius:10px;padding:12px;border:2px solid rgba(232,25,44,0.15);text-align:center;">
+        <div style="font-size:28px;">❤️</div>
+        <div style="font-family:'Bangers',cursive;font-size:13px;letter-spacing:1px;margin:4px 0;">${title}</div>
+        <div style="font-size:11px;font-weight:700;color:var(--text3);">Page ${pg}</div>
+      </div>`;
+    }).join('');
+  }
+}
 </script>
 </body>
 </html>

@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cosplayer Fan Page — Comic99</title>
+<link rel="icon" type="image/png" href="comic99-logo.png">
+<meta name="description" content="Cosplayer fan page on Comic99 — photos, followers and cosplay gallery.">
+<link rel="stylesheet" href="comic99-shared.css">
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="db-service.js"></script>
+<style>
+/* ═══ FAN PAGE STYLES ═══ */
+:root {
+  --fp-pink: #c850c0;
+  --fp-gold: #F5A800;
+  --fp-bg:   #0a0614;
+  --fp-panel:#110d1e;
+  --fp-border:rgba(200,80,192,0.25);
+}
+
+body { background:var(--fp-bg);color:#fff;min-height:100vh; }
+
+/* COVER */
+.fp-cover {
+  position:relative;height:260px;overflow:hidden;
+  background:linear-gradient(135deg,#1a0a2e,#2d1b4e,#1a0a1a);
+}
+.fp-cover-img { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.55; }
+.fp-cover-overlay { position:absolute;inset:0;background:linear-gradient(to top,rgba(10,6,20,0.95) 0%,transparent 60%); }
+.fp-cover-badges { position:absolute;top:14px;right:16px;display:flex;gap:8px; }
+.fp-share-btn {
+  background:rgba(0,0,0,0.6);border:1.5px solid rgba(255,255,255,0.3);color:#fff;
+  border-radius:8px;padding:6px 12px;font-family:'Bangers',cursive;font-size:13px;letter-spacing:1px;
+  cursor:pointer;backdrop-filter:blur(8px);
+}
+.fp-share-btn:hover { background:rgba(200,80,192,0.3);border-color:var(--fp-pink); }
+
+/* PROFILE HEADER */
+.fp-profile-header {
+  display:flex;align-items:flex-end;gap:16px;
+  padding:0 max(16px,env(safe-area-inset-left,0px)) 0;
+  position:relative;z-index:2;margin-top:-60px;flex-wrap:wrap;
+}
+.fp-ava-ring {
+  width:110px;height:110px;border-radius:50%;border:4px solid var(--fp-pink);
+  background:linear-gradient(135deg,#2d1b4e,#4a0a3a);overflow:hidden;flex-shrink:0;
+  box-shadow:0 0 24px rgba(200,80,192,0.5);
+}
+.fp-ava-ring img { width:100%;height:100%;object-fit:cover; }
+.fp-name-block { padding-bottom:12px;min-width:0; }
+.fp-cosplayer-name { font-family:'Bangers',cursive;font-size:clamp(22px,5vw,36px);letter-spacing:3px;color:#fff;line-height:1; }
+.fp-handle { font-size:13px;font-weight:700;color:rgba(255,255,255,0.45);margin-top:4px; }
+.fp-bio { font-size:13px;font-weight:600;color:rgba(255,255,255,0.65);margin-top:6px;line-height:1.5;max-width:420px; }
+
+/* STATS BAR */
+.fp-stats {
+  display:flex;gap:0;padding:16px max(16px,env(safe-area-inset-left,0px));
+  border-top:1.5px solid var(--fp-border);border-bottom:1.5px solid var(--fp-border);
+  background:rgba(255,255,255,0.03);margin-top:14px;
+}
+.fp-stat { flex:1;text-align:center;padding:6px 0; }
+.fp-stat-num { font-family:'Bangers',cursive;font-size:24px;letter-spacing:1px;color:#fff;line-height:1; }
+.fp-stat-label { font-size:10px;font-weight:800;letter-spacing:2px;color:rgba(255,255,255,0.4);text-transform:uppercase;margin-top:2px; }
+.fp-stat + .fp-stat { border-left:1px solid var(--fp-border); }
+
+/* ACTION ROW */
+.fp-action-row {
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:14px max(16px,env(safe-area-inset-left,0px));
+}
+.fp-follow-btn {
+  font-family:'Bangers',cursive;font-size:15px;letter-spacing:1.5px;
+  padding:10px 28px;background:var(--fp-pink);color:#fff;
+  border:2px solid var(--fp-pink);border-radius:8px;cursor:pointer;transition:all 0.2s;
+}
+.fp-follow-btn:hover,.fp-follow-btn.following { background:transparent;color:var(--fp-pink); }
+.fp-follow-btn.following::before { content:'✓ '; }
+.fp-msg-btn {
+  font-family:'Bangers',cursive;font-size:14px;letter-spacing:1px;padding:10px 18px;
+  background:transparent;color:rgba(255,255,255,0.6);border:2px solid rgba(255,255,255,0.2);
+  border-radius:8px;cursor:pointer;transition:all 0.2s;
+}
+.fp-msg-btn:hover { border-color:rgba(255,255,255,0.5);color:#fff; }
+
+/* TABS */
+.fp-tabs { display:flex;border-bottom:2px solid var(--fp-border);padding:0 max(16px,env(safe-area-inset-left,0px));gap:0; }
+.fp-tab {
+  font-family:'Bangers',cursive;font-size:14px;letter-spacing:2px;
+  color:rgba(255,255,255,0.4);padding:12px 20px;cursor:pointer;
+  border-bottom:3px solid transparent;margin-bottom:-2px;transition:all 0.15s;
+}
+.fp-tab:hover { color:rgba(255,255,255,0.7); }
+.fp-tab.active { color:var(--fp-pink);border-bottom-color:var(--fp-pink); }
+
+/* PHOTO GRID (Instagram-style) */
+.fp-grid {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:3px;
+  padding:16px max(16px,env(safe-area-inset-left,0px));
+}
+.fp-grid-item {
+  aspect-ratio:1;background:var(--fp-panel);overflow:hidden;cursor:pointer;position:relative;
+}
+.fp-grid-item img { width:100%;height:100%;object-fit:cover;transition:transform 0.3s; }
+.fp-grid-item:hover img { transform:scale(1.05); }
+.fp-grid-item-overlay {
+  position:absolute;inset:0;background:rgba(0,0,0,0);display:flex;align-items:center;justify-content:center;gap:14px;
+  transition:background 0.2s;opacity:0;
+}
+.fp-grid-item:hover .fp-grid-item-overlay { background:rgba(0,0,0,0.5);opacity:1; }
+.fp-grid-stat { font-family:'Bangers',cursive;font-size:14px;letter-spacing:1px;color:#fff; }
+
+/* ABOUT TAB */
+.fp-about { padding:20px max(16px,env(safe-area-inset-left,0px));max-width:600px; }
+.fp-about-row { display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--fp-border); }
+.fp-about-icon { font-size:18px;min-width:28px; }
+.fp-about-text { font-size:13px;font-weight:600;color:rgba(255,255,255,0.65);line-height:1.5; }
+.fp-about-text strong { color:#fff;display:block;margin-bottom:2px;font-family:'Bangers',cursive;letter-spacing:1px; }
+
+/* LIGHTBOX */
+.fp-lightbox { position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:300;display:none;align-items:center;justify-content:center;padding:16px; }
+.fp-lightbox.open { display:flex; }
+.fp-lightbox-inner { max-width:600px;width:100%;background:var(--fp-panel);border-radius:14px;overflow:hidden;position:relative;border:2px solid var(--fp-border); }
+.fp-lb-close { position:absolute;top:10px;right:12px;background:rgba(0,0,0,0.7);border:none;color:#fff;font-size:20px;cursor:pointer;padding:4px 10px;border-radius:6px;z-index:1; }
+.fp-lb-img { width:100%;aspect-ratio:1;object-fit:cover; }
+.fp-lb-body { padding:14px 16px; }
+.fp-lb-caption { font-size:14px;font-weight:600;color:rgba(255,255,255,0.8);line-height:1.5;margin-bottom:10px; }
+.fp-lb-actions { display:flex;gap:12px;align-items:center; }
+.fp-lb-action-btn { font-family:'Bangers',cursive;font-size:13px;letter-spacing:1px;padding:6px 14px;border-radius:6px;border:2px solid;cursor:pointer;background:transparent;transition:all 0.15s; }
+.fp-lb-like { color:#E8192C;border-color:#E8192C; }
+.fp-lb-like:hover,.fp-lb-like.active { background:#E8192C;color:#fff; }
+.fp-lb-share { color:var(--fp-pink);border-color:var(--fp-pink); }
+.fp-lb-share:hover { background:var(--fp-pink);color:#fff; }
+.fp-lb-likes { font-family:'Bangers',cursive;font-size:16px;color:rgba(255,255,255,0.5);margin-left:auto; }
+
+/* TOAST */
+#fp-toast { position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--fp-pink);color:#fff;font-family:'Bangers',cursive;font-size:15px;letter-spacing:1px;padding:10px 24px;border-radius:10px;z-index:1000;opacity:0;pointer-events:none;transition:opacity 0.25s;white-space:nowrap; }
+#fp-toast.show { opacity:1; }
+
+/* MOBILE: stack grid 3 → 2 on very small */
+@media(max-width:380px) { .fp-grid { grid-template-columns:repeat(2,1fr); } }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="c99-nav">
+  <a href="index.html" class="nav-logo">
+    <img src="comic99-logo.png" alt="Comic99" class="nav-logo-img">
+    <span class="nav-logo-text">COMIC<span>99</span></span>
+  </a>
+  <div class="nav-links">
+    <a href="cosplay.html" class="nav-link">📸 Cosplay</a>
+    <a href="explore.html" class="nav-link">📚 Comics</a>
+  </div>
+  <div class="nav-auth" id="navAuth"></div>
+</nav>
+
+<!-- COVER -->
+<div class="fp-cover" id="fpCover">
+  <img src="Neon_Cosplayer_Convention_Showcase.png" alt="" class="fp-cover-img" id="fpCoverImg" onerror="this.style.display='none'">
+  <div class="fp-cover-overlay"></div>
+  <div class="fp-cover-badges">
+    <button class="fp-share-btn" onclick="shareProfile()">🔗 Share Profile</button>
+    <a href="cosplay.html" class="fp-share-btn">← All Cosplayers</a>
+  </div>
+</div>
+
+<!-- PROFILE HEADER -->
+<div class="fp-profile-header">
+  <div class="fp-ava-ring">
+    <img src="Chibi_Superhero_Avatar_Badge.png" alt="Avatar" id="fpAvatar" onerror="this.src='Neon_Cosplayer_Queen_Badge.png'">
+  </div>
+  <div class="fp-name-block">
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+      <div class="fp-cosplayer-name" id="fpName">COSPLAYER</div>
+      <img src="Neon_Cosplayer_Queen_Badge.png" alt="" style="height:28px;object-fit:contain;filter:drop-shadow(0 0 6px rgba(200,80,192,0.7));" onerror="this.style.display='none'">
+    </div>
+    <div class="fp-handle" id="fpHandle">@cosplayer</div>
+    <div class="fp-bio" id="fpBio">Cosplay enthusiast · Bringing characters to life ✨</div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="fp-stats">
+  <div class="fp-stat">
+    <div class="fp-stat-num" id="fpPosts">0</div>
+    <div class="fp-stat-label">Posts</div>
+  </div>
+  <div class="fp-stat">
+    <div class="fp-stat-num" id="fpFollowers">0</div>
+    <div class="fp-stat-label">Followers</div>
+  </div>
+  <div class="fp-stat">
+    <div class="fp-stat-num" id="fpFollowing">0</div>
+    <div class="fp-stat-label">Following</div>
+  </div>
+  <div class="fp-stat">
+    <div class="fp-stat-num" id="fpTotalLikes">0</div>
+    <div class="fp-stat-label">Likes</div>
+  </div>
+</div>
+
+<!-- ACTION ROW -->
+<div class="fp-action-row">
+  <button class="fp-follow-btn" id="fpFollowBtn" onclick="toggleFollow()">❤️ FOLLOW</button>
+  <button class="fp-msg-btn" onclick="showFpToast('💬 DM feature coming soon!')">💬 MESSAGE</button>
+  <div style="margin-left:auto;font-size:11px;font-weight:800;letter-spacing:2px;color:rgba(255,255,255,0.3);" id="fpBadges"></div>
+</div>
+
+<!-- TABS -->
+<div class="fp-tabs">
+  <div class="fp-tab active" onclick="switchFpTab('grid',this)">⊞ POSTS</div>
+  <div class="fp-tab" onclick="switchFpTab('about',this)">👤 ABOUT</div>
+  <div class="fp-tab" onclick="switchFpTab('tagged',this)">🏷️ TAGGED</div>
+</div>
+
+<!-- GRID TAB -->
+<div id="fpTabGrid">
+  <div class="fp-grid" id="fpPhotoGrid">
+    <!-- Injected by JS -->
+  </div>
+</div>
+
+<!-- ABOUT TAB -->
+<div id="fpTabAbout" style="display:none;">
+  <div class="fp-about">
+    <div class="fp-about-row">
+      <span class="fp-about-icon">📸</span>
+      <div class="fp-about-text"><strong>SPECIALITY</strong><span id="fpSpeciality">Anime · Fantasy · Original Characters</span></div>
+    </div>
+    <div class="fp-about-row">
+      <span class="fp-about-icon">🌏</span>
+      <div class="fp-about-text"><strong>LOCATION</strong><span id="fpLocation">Malaysia</span></div>
+    </div>
+    <div class="fp-about-row">
+      <span class="fp-about-icon">🗓️</span>
+      <div class="fp-about-text"><strong>MEMBER SINCE</strong><span id="fpSince">2026</span></div>
+    </div>
+    <div class="fp-about-row">
+      <span class="fp-about-icon">🔗</span>
+      <div class="fp-about-text"><strong>LINKS</strong><span id="fpLinks">Comic99 Cosplay Community</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- TAGGED TAB -->
+<div id="fpTabTagged" style="display:none;">
+  <div style="text-align:center;padding:48px 24px;font-size:14px;font-weight:700;color:rgba(255,255,255,0.3);">
+    No tagged posts yet. 🏷️
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="fp-lightbox" id="fpLightbox" onclick="if(event.target===this)closeLightbox()">
+  <div class="fp-lightbox-inner">
+    <button class="fp-lb-close" onclick="closeLightbox()">✕</button>
+    <img class="fp-lb-img" id="lbImg" src="" alt="">
+    <div class="fp-lb-body">
+      <div class="fp-lb-caption" id="lbCaption"></div>
+      <div class="fp-lb-actions">
+        <button class="fp-lb-action-btn fp-lb-like" id="lbLikeBtn" onclick="likeLbPost()">🤍 LIKE</button>
+        <button class="fp-lb-action-btn fp-lb-share" onclick="shareLbPost()">🔗 SHARE</button>
+        <span class="fp-lb-likes" id="lbLikesCount"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="c99-footer" style="margin-top:48px;">
+  <div class="footer-logo"><img src="comic99-logo.png" alt="Comic99"><span class="footer-logo-text">COMIC<span>99</span></span></div>
+  <div class="footer-tagline">Community · Creators · Cosplay</div>
+  <div class="footer-links">
+    <a href="index.html">Home</a><a href="explore.html">Comics</a><a href="news.html">News</a>
+    <a href="cosplay.html">Cosplay</a><a href="community.html">Community</a>
+  </div>
+  <div class="footer-copy">© 2026 Comic99 · Where Legends Are Drawn · comic99.xyz</div>
+</footer>
+
+<div id="fp-toast"></div>
+
+<script>
+// ── RESOLVE WHOSE PAGE THIS IS ──
+// The page reads ?uid=... from the URL, falls back to the logged-in user.
+function getParam(key) {
+  try { return new URLSearchParams(location.search).get(key); } catch{return null;}
+}
+const viewUid = getParam('uid');
+
+// ── MOCK / DEMO POSTS (shown until Firestore has real data) ──
+const DEMO_POSTS = [
+  { id:'p1', emoji:'📸', caption:'Zero Two cosplay at Anime Fest 2026! 💕 #ZeroTwo #DarlingInTheFranxx', likes:142, tags:['ZeroTwo','Anime'] },
+  { id:'p2', emoji:'🌙', caption:'Rem from Re:Zero — took 3 weeks to make this outfit! 💙', likes:89, tags:['Rem','ReZero'] },
+  { id:'p3', emoji:'⚔️', caption:'Mikasa Ackermann — Attack on Titan tribute cosplay 🗡️', likes:217, tags:['Mikasa','AOT'] },
+  { id:'p4', emoji:'✨', caption:'Nezuko in her demon form! Hand-crafted bamboo mouthpiece 🎋', likes:305, tags:['Nezuko','DemonSlayer'] },
+  { id:'p5', emoji:'🌺', caption:'Nami from One Piece 🍊 Navigation officer of the Straw Hat crew!', likes:98, tags:['Nami','OnePiece'] },
+  { id:'p6', emoji:'🔮', caption:'Violet Evergarden — emotional build, emotional shoot 💜', likes:176, tags:['VioletEvergarden'] },
+  { id:'p7', emoji:'🎭', caption:'Working on something BIG for next month's convention 👀', likes:63, tags:['WIP','sneak'] },
+  { id:'p8', emoji:'🦋', caption:'Shinobu Kocho from Kimetsu no Yaiba 🦋 Insect breathing cosplay!', likes:134, tags:['Shinobu','DemonSlayer'] },
+  { id:'p9', emoji:'🌸', caption:'Cherry blossom backdrop photoshoot — Sakura season 🌸', likes:201, tags:['Sakura','PhotoShoot'] },
+];
+
+let currentLbPostId = null;
+let isFollowing = false;
+const LIKES_KEY = 'c99_fp_likes';
+const FOLLOW_KEY = 'c99_fp_following';
+
+function getLikes()    { try{return JSON.parse(localStorage.getItem(LIKES_KEY)||'[]');}catch{return[];} }
+function getFollows()  { try{return JSON.parse(localStorage.getItem(FOLLOW_KEY)||'[]');}catch{return[];} }
+function saveLikes(l)  { try{localStorage.setItem(LIKES_KEY,JSON.stringify(l));}catch{} }
+function saveFollows(l){ try{localStorage.setItem(FOLLOW_KEY,JSON.stringify(l));}catch{} }
+
+function showFpToast(msg) {
+  const t = document.getElementById('fp-toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// ── RENDER GRID ──
+function renderGrid(posts) {
+  const grid = document.getElementById('fpPhotoGrid');
+  const likes = getLikes();
+  if (!posts || !posts.length) {
+    grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:48px;color:rgba(255,255,255,0.3);font-size:14px;font-weight:700;">No posts yet 📸</div>';
+    return;
+  }
+  grid.innerHTML = posts.map((p, i) => `
+    <div class="fp-grid-item" onclick="openLightbox('${p.id}')">
+      ${p.imgUrl ? `<img src="${p.imgUrl}" alt="" loading="lazy" onerror="this.onerror=null;this.style.display='none';this.parentElement.style.fontSize='48px';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.textContent='${p.emoji||'📸'}';">` :
+        `<div style="width:100%;height:100%;background:${['linear-gradient(135deg,#2d1b4e,#c850c0)','linear-gradient(135deg,#1a0a2e,#6b2fd9)','linear-gradient(135deg,#4a0a3a,#ff6b9d)','linear-gradient(135deg,#0d1b2a,#c850c0)','linear-gradient(135deg,#1a1a2e,#8e44ad)','linear-gradient(135deg,#2d0a4e,#ff6b35)'][i%6]};display:flex;align-items:center;justify-content:center;font-size:48px;">${p.emoji||'📸'}</div>`
+      }
+      <div class="fp-grid-item-overlay">
+        <span class="fp-grid-stat">❤️ ${(p.likes||0).toLocaleString()}</span>
+        <span class="fp-grid-stat">💬 ${p.comments||0}</span>
+      </div>
+    </div>`).join('');
+}
+
+// ── LIGHTBOX ──
+let currentPosts = [];
+function openLightbox(id) {
+  const p = currentPosts.find(x => x.id === id) || DEMO_POSTS.find(x => x.id === id);
+  if (!p) return;
+  currentLbPostId = id;
+  const likes = getLikes();
+  document.getElementById('lbImg').src = p.imgUrl || '';
+  if (!p.imgUrl) {
+    document.getElementById('lbImg').style.display = 'none';
+    // Replace with emoji placeholder
+    const inner = document.querySelector('.fp-lightbox-inner');
+    let emojiDiv = inner.querySelector('.lb-emoji-fallback');
+    if (!emojiDiv) { emojiDiv = document.createElement('div'); emojiDiv.className='lb-emoji-fallback'; emojiDiv.style.cssText='width:100%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:80px;background:linear-gradient(135deg,#2d1b4e,#c850c0);'; inner.insertBefore(emojiDiv,inner.querySelector('.fp-lb-body')); }
+    emojiDiv.textContent = p.emoji||'📸';
+    emojiDiv.style.display='flex';
+  } else {
+    document.getElementById('lbImg').style.display='block';
+    const existing = document.querySelector('.lb-emoji-fallback');
+    if (existing) existing.style.display='none';
+  }
+  document.getElementById('lbCaption').textContent = p.caption || '';
+  document.getElementById('lbLikesCount').textContent = (p.likes||0).toLocaleString() + ' likes';
+  const btn = document.getElementById('lbLikeBtn');
+  btn.classList.toggle('active', likes.includes(id));
+  btn.textContent = likes.includes(id) ? '❤️ LIKED' : '🤍 LIKE';
+  document.getElementById('fpLightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('fpLightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function likeLbPost() {
+  if (!currentLbPostId) return;
+  const likes = getLikes();
+  const idx = likes.indexOf(currentLbPostId);
+  const btn = document.getElementById('lbLikeBtn');
+  if (idx === -1) { likes.push(currentLbPostId); btn.classList.add('active'); btn.textContent='❤️ LIKED'; }
+  else { likes.splice(idx,1); btn.classList.remove('active'); btn.textContent='🤍 LIKE'; }
+  saveLikes(likes);
+}
+function shareLbPost() {
+  const url = location.href + '#' + (currentLbPostId||'');
+  if (navigator.share) navigator.share({ title:'Comic99 Cosplay', url }).catch(()=>{});
+  else navigator.clipboard.writeText(url).then(()=>showFpToast('🔗 Link copied!')).catch(()=>showFpToast('🔗 ' + url));
+}
+
+// ── FOLLOW ──
+function toggleFollow() {
+  const btn = document.getElementById('fpFollowBtn');
+  const uid = viewUid || 'demo';
+  const follows = getFollows();
+  const idx = follows.indexOf(uid);
+  if (idx === -1) {
+    follows.push(uid);
+    isFollowing = true;
+    btn.textContent = '✓ FOLLOWING';
+    btn.classList.add('following');
+    // Increment followers display
+    const el = document.getElementById('fpFollowers');
+    el.textContent = (parseInt(el.textContent)||0) + 1;
+    showFpToast('💕 Now following!');
+  } else {
+    follows.splice(idx,1);
+    isFollowing = false;
+    btn.textContent = '❤️ FOLLOW';
+    btn.classList.remove('following');
+    const el = document.getElementById('fpFollowers');
+    el.textContent = Math.max(0,(parseInt(el.textContent)||0)-1);
+    showFpToast('Unfollowed.');
+  }
+  saveFollows(follows);
+}
+
+// ── PROFILE SHARE ──
+function shareProfile() {
+  const url = location.href;
+  if (navigator.share) navigator.share({ title: document.getElementById('fpName').textContent + ' — Comic99 Cosplay', url }).catch(()=>{});
+  else navigator.clipboard.writeText(url).then(()=>showFpToast('🔗 Profile link copied!')).catch(()=>showFpToast('🔗 ' + url));
+}
+
+// ── TABS ──
+function switchFpTab(tab, el) {
+  document.querySelectorAll('.fp-tab').forEach(t => t.classList.remove('active'));
+  ['Grid','About','Tagged'].forEach(id => { const el2=document.getElementById('fpTab'+id); if(el2) el2.style.display='none'; });
+  if (el) el.classList.add('active');
+  document.getElementById('fpTab' + tab.charAt(0).toUpperCase() + tab.slice(1)).style.display = '';
+}
+
+// ── LOAD ──
+document.addEventListener('DOMContentLoaded', async () => {
+  // Check follow state
+  const follows = getFollows();
+  const uid = viewUid || 'demo';
+  if (follows.includes(uid)) {
+    isFollowing = true;
+    const btn = document.getElementById('fpFollowBtn');
+    btn.textContent = '✓ FOLLOWING'; btn.classList.add('following');
+  }
+
+  // ESC closes lightbox
+  document.addEventListener('keydown', e => { if(e.key==='Escape') closeLightbox(); });
+
+  // Try to load real data from Firestore
+  if (viewUid) {
+    try {
+      const db = firebase.firestore();
+      const userSnap = await db.collection('users').doc(viewUid).get();
+      if (userSnap.exists) {
+        const u = userSnap.data();
+        document.getElementById('fpName').textContent      = (u.name||'COSPLAYER').toUpperCase();
+        document.getElementById('fpHandle').textContent    = u.handle || ('@' + (u.name||'cosplayer').toLowerCase());
+        document.getElementById('fpBio').textContent       = u.bio    || '';
+        document.getElementById('fpPosts').textContent     = u.posts     || 0;
+        document.getElementById('fpFollowers').textContent = u.followers  || 0;
+        document.getElementById('fpFollowing').textContent = u.following  || 0;
+        document.getElementById('fpTotalLikes').textContent= u.totalLikes || 0;
+        if (u.speciality)  document.getElementById('fpSpeciality').textContent = u.speciality;
+        if (u.location)    document.getElementById('fpLocation').textContent   = u.location;
+        if (u.joinYear)    document.getElementById('fpSince').textContent      = u.joinYear;
+        if (u.avatarUrl)   document.getElementById('fpAvatar').src             = u.avatarUrl;
+        if (u.coverUrl)    document.getElementById('fpCoverImg').src            = u.coverUrl;
+        document.title = (u.name||'Cosplayer') + ' — Comic99 Fan Page';
+      }
+
+      // Load posts
+      const postsSnap = await db.collection('users').doc(viewUid).collection('posts').orderBy('createdAt','desc').limit(18).get();
+      if (!postsSnap.empty) {
+        currentPosts = postsSnap.docs.map(d => ({ id:d.id, ...d.data() }));
+        document.getElementById('fpPosts').textContent = currentPosts.length;
+        renderGrid(currentPosts);
+        return;
+      }
+    } catch(e) {}
+  }
+
+  // Fallback: demo data
+  currentPosts = DEMO_POSTS;
+  document.getElementById('fpPosts').textContent     = DEMO_POSTS.length;
+  document.getElementById('fpFollowers').textContent = '1.2K';
+  document.getElementById('fpFollowing').textContent = 248;
+  document.getElementById('fpTotalLikes').textContent= '8.4K';
+  renderGrid(DEMO_POSTS);
+});
+</script>
+</body>
+</html>
