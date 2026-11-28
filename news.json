@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-28T08:48:08.302Z",
+  "updated": "2026-11-28T20:46:21.911Z",
   "skipped": [
+    "9d3b28b7e0f09f6c",
+    "707759f7b8d29346",
+    "bc71479a8c83ecdc",
+    "7088e7049b7b3cc2",
+    "e1fe0ffeb21f32e6",
+    "34480a35ef3562ed",
     "0b80424f38d753e8",
     "fbb36b96629393cb",
     "2cd3454b695d3c3f",
@@ -109,6 +115,171 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "381b67039284752d",
+      "headline": "10 Most Iconic Gundam Pilots, Ranked by Skill (Not Tech)",
+      "summary": "A ranking examines the top Mobile Suit Gundam pilots based on their tactical abilities and instincts rather than their equipment performance.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/most-iconic-gundam-pilots-ranked-by-skill-not-tech/",
+      "published": "2026-11-28T20:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/char-aznable-mobile-suit-gundam.jpg",
+      "sourceTitle": "10 Most Iconic Gundam Pilots, Ranked by Skill (Not Tech)"
+    },
+    {
+      "id": "733572757728fa3a",
+      "headline": "Fuyu Yukimiya Launches Girl Meets Cakeboy Manga",
+      "summary": "Fuyu Yukimiya, creator of Sakura's Dedication, is launching a new manga series debuting December 24. The title is Girl Meets Cakeboy.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920",
+      "published": "2026-11-28T17:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gXR/cms/news.10/243920/girl-meets-cakeboy.jpg",
+      "sourceTitle": "Fuyu Yukimiya Launches Girl Meets Cakeboy Manga"
+    },
+    {
+      "id": "c51b5bab24adc96e",
+      "headline": "Samurai Ballerina -L'étoile de Paris en fleur- Anime Movie Review",
+      "summary": "A new anime film blends Japanese and French cultural elements, combining samurai themes with ballet. The cross-cultural fusion creates an entertaining viewing experience.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/samurai-ballerina-letoile-de-paris-en-fleur/anime-movie/.243707",
+      "published": "2026-11-28T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gRB/cms/review.2/243707/samurai-ballerina-promo.jpg",
+      "sourceTitle": "Samurai Ballerina -L'étoile de Paris en fleur- Anime Movie Review"
+    },
+    {
+      "id": "60fa0e7941ace17a",
+      "headline": "Sty's The Sorcery Emperor's Aide Breaks the Second Catastrophe Novels Get Manga Adaptation",
+      "summary": "A light novel series has received a manga adaptation, with artist Raku Okuda launching the serialization on Thursday.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083",
+      "published": "2026-11-28T16:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPF/cms/news.10/244083/emperor.jpg",
+      "sourceTitle": "Sty's The Sorcery Emperor's Aide Breaks the Second Catastrophe Novels Get Manga Adaptation"
+    },
+    {
+      "id": "f3b346d383261ca4",
+      "headline": "&#039;Free Fire Daybreak&#039; Unveils Main Cast, Third Promo",
+      "summary": "The anime adaptation of the mobile game Free Fire will launch in April 2027, featuring voice actors Kana Ichinose and Seiichirou Yamashita. The main cast and promotional material were revealed during the Free Fire World Series Global Finals 2026.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/74992690?_location=rss",
+      "published": "2026-11-28T15:11:00.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795878610-296fb40614df20ebb9bc09c18c798d08.jpeg",
+      "sourceTitle": "&#039;Free Fire Daybreak&#039; Unveils Main Cast, Third Promo"
+    },
+    {
+      "id": "8c872f99cdbdb897",
+      "headline": "Natsune Inui Joins Cast of #I'm Looking For a Zombie Anime",
+      "summary": "Natsune Inui has joined the cast of a zombie anime, voicing a non-aggressive zombie character named Zomko.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-28/natsune-inui-joins-cast-of-im-looking-for-a-zombie-anime/.244269",
+      "published": "2026-11-28T15:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK6/cms/news.10/244269/zomko-charactervisual.jpg",
+      "sourceTitle": "Natsune Inui Joins Cast of #I'm Looking For a Zombie Anime"
+    },
+    {
+      "id": "09011f51efadbf0c",
+      "headline": "Texas' Anime Frontier to Screen World Premiere of Maiden Blood Anime",
+      "summary": "Director Seiji Kishi and producer Toshiya Kitabayashi will attend the world premiere screening of the Maiden Blood anime on December 5 in Fort Worth, Texas.",
+      "category": "Events",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258",
+      "published": "2026-11-28T14:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g89/cms/news.9/240806/maiden-blood-teaserkeyvisual-logo-c-jp.jpg",
+      "sourceTitle": "Texas' Anime Frontier to Screen World Premiere of Maiden Blood Anime"
+    },
+    {
+      "id": "dc011cc0ae82bbbb",
+      "headline": "The Apothecary Diaries Season 3 ‒ Episode 57",
+      "summary": "The Apothecary Diaries Season 3 continues with Episode 57, where complications mount for the characters as the narrative progresses through fresh developments.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-57/.244278",
+      "published": "2026-11-28T14:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7G/cms/episode-review.5/244278/apothecary-57.png.jpg",
+      "sourceTitle": "The Apothecary Diaries Season 3 ‒ Episode 57"
+    },
+    {
+      "id": "9e386fe64d93b61e",
+      "headline": "Jujutsu Kaisen Officially Overtakes Black Clover as Japan’s #1 Completed Manga of 2026 - IMDb",
+      "summary": "Jujutsu Kaisen has surpassed Black Clover to become Japan's leading completed manga series in 2026, according to IMDb rankings.",
+      "category": "Manga",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40a3N2enFFc3JIZXBrYjZIbTl0a1dYOElpZVZMNzRDdVlqSVpsN0dWUVh3TnEtajJtSUNtcG1nZW5JUjNCS1dxVEEtb2RzUQ?oc=5",
+      "published": "2026-11-28T12:26:53.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen Officially Overtakes Black Clover as Japan’s #1 Completed Manga of 2026 - IMDb"
+    },
+    {
+      "id": "d2227c329c495176",
+      "headline": "&#039;LONA&#039; Announces Additional Cast",
+      "summary": "The science fiction original anime LONA has revealed additional cast members ahead of its April 2027 debut on multiple Japanese broadcasting stations within the Super Animeism TURBO programming block.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/74991843?_location=rss",
+      "published": "2026-11-28T10:57:48.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795863447-900a8a65d03fad473e38278d4e93fe74.jpeg",
+      "sourceTitle": "&#039;LONA&#039; Announces Additional Cast"
+    },
+    {
+      "id": "259613c9982e4a6a",
+      "headline": "&#039;Kidou Senshi Gundam SEED Freedom Zero&#039; Reveals Production Staff, Theme Song, Main Trailer",
+      "summary": "The official website for the Mobile Suit Gundam SEED prequel film has unveiled its production team, theme songs, main visual, and promotional trailer.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/74991767?_location=rss",
+      "published": "2026-11-28T10:02:20.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795860027-83967d18430d329e8c97ac7b43a6b08f.jpeg",
+      "sourceTitle": "&#039;Kidou Senshi Gundam SEED Freedom Zero&#039; Reveals Production Staff, Theme Song, Main Trailer"
+    },
+    {
+      "id": "f8ca1ec90c88420f",
+      "headline": "&#039;Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen&#039; Reveals Additional Cast, Staff, Main Trailer, May 20",
+      "summary": "The Eminence in Shadow's upcoming film sequel unveiled additional cast and staff members alongside a main trailer during a recent livestream celebration, with release set for May 2027.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/74991633?_location=rss",
+      "published": "2026-11-28T09:05:16.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795856671-9776b0c925fb0e087e99d958ba4afb42.jpeg",
+      "sourceTitle": "&#039;Kage no Jitsuryokusha ni Naritakute! Movie: Zankyou-hen&#039; Reveals Additional Cast, Staff, Main Trailer, May 2027 Premiere"
+    },
+    {
+      "id": "424fc90210660579",
+      "headline": "Netflix Launching New \"Home of Anime\" Hub Experience Globally with New Monthly Anime Top 10s - What's on Netflix",
+      "summary": "Netflix is establishing a dedicated anime hub accessible worldwide, featuring monthly rankings of the platform's most-watched anime titles.",
+      "category": "Anime",
+      "source": "Netflix Anime",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZzRJWHdYUFFXU2xqV3U0NnJ1VFVFVWYwSmRUWE9zVXl1QldCRUhibnNmcVBhaDJTR3VZemR1VjY5WFJHazJQNjkwQVQ2Q1Q0WFNZUmlIdVo1d0pfNHZlYkFzNkFKU2ZjTi1ZQWNxWUFQSHkxT0JlQjRsZUhRMTIzby1JV0dyRTQtNmVJeUdkeGhyV0E?oc=5",
+      "published": "2026-11-27T21:07:27.000Z",
+      "image": "",
+      "sourceTitle": "Netflix Launching New \"Home of Anime\" Hub Experience Globally with New Monthly Anime Top 10s - What's on Netflix"
+    },
+    {
+      "id": "41aac0807eb1e8ac",
+      "headline": "Fool Night Anime Announces 3 Additional Cast Members - Anime Trending",
+      "summary": "The Fool Night anime production has expanded its voice acting roster with three newly announced cast members joining the project.",
+      "category": "Anime",
+      "source": "Netflix Anime",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFVyNUZ3dl9DVzBrNnJKRTY2b0VJYkFWUEJkMnZUaUczazdpYURTbFVqb1FScmZWUW1HOU90Y3Z0UXVlZWtrTm1pU2V4SDVNaWZlLWRwMXBaRzNxNlBLcnBWUUZVQ3BFSDRxSVl5SGo1a21aVEM0dC13N1k5ZUVsdEFaLVdnRS1vLTRkUldMTlBxdDRRV1E?oc=5",
+      "published": "2026-11-26T23:03:44.000Z",
+      "image": "",
+      "sourceTitle": "Fool Night Anime Announces 3 Additional Cast Members - Anime Trending"
+    },
+    {
+      "id": "7d35edffc254858a",
+      "headline": "One Piece Chapter 1200 Spoilers Reveal Lili's Letter - cwibc.co.id",
+      "summary": "Early preview details from One Piece Chapter 1200 include story elements centered around a character's correspondence, according to spoiler reports from the manga series.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UVVJ3X1BNd1JQTVoyMzFXY2w0aGx0b184Vjlyb1FRV1ZwUEg3LWxGaGxQcmJHdmNxUjhyZG00cVYyQy14eDJDOGEycmoyNldTZXNjT3Nxcnc0V1Zzc3RLeXRtUWo?oc=5",
+      "published": "2026-11-26T14:37:15.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Chapter 1200 Spoilers Reveal Lili's Letter - cwibc.co.id"
+    },
     {
       "id": "b3e2a2a453644402",
       "headline": "Webtoon-Based Live-Action Series Portraits of Delusion Sets January 6 Premiere on Disney+",
@@ -1263,171 +1434,6 @@
       "published": "2026-11-25T21:40:12.000Z",
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/1-049-piece-gundam-inspired-lego-build-combines-2-mechs-into-1-giant-robot.jpg",
       "sourceTitle": "1,049-Piece LEGO Gundam Build Combines 2 Mechs Into 1 Giant Robot"
-    },
-    {
-      "id": "fe678e10cc16b46e",
-      "headline": "Jujutsu Kaisen Studio's Next Shonen Jump Anime Shares New Look Ahead of Jump Festa 2027 - ComicBook.com",
-      "summary": "The studio behind Jujutsu Kaisen has unveiled fresh visuals for its upcoming Shonen Jump adaptation ahead of Jump Festa 2027.",
-      "category": "Events",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFZfVXRwMm9FWW5HU0VFZ1Q1emt2U1kxdDRnaTRHTTNZQklHdGIyOTllMHA2QVdvOGhFdU9lUGxuY3VMR2pwWDRzMGx1RThRTzZrTERhNTdRdlZ1M1J5dEx6WVlVcFd5MXZ2SUZ3anZxRFpxYnpJZk1OWjhnZ2JnN2g2Q3BwTjFPcjZkeGYyR3JBNmh1dzFFTHRtMnBaeUlYeExyQy1aSkZjOEVNMGk2WXRIRUpIM0szSi1tcQ?oc=5",
-      "published": "2026-11-25T17:43:45.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Studio's Next Shonen Jump Anime Shares New Look Ahead of Jump Festa 2027 - ComicBook.com"
-    },
-    {
-      "id": "808aa29fc4f9e1cf",
-      "headline": "My Happy Marriage Special Anime Review",
-      "summary": "A special anime installment concludes the two-season run of My Happy Marriage, bringing narrative resolution to the series.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/my-happy-marriage/special-anime/.243723",
-      "published": "2026-11-25T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEE/cms/review.2/243723/mhm-special.jpg.webp",
-      "sourceTitle": "My Happy Marriage Special Anime Review"
-    },
-    {
-      "id": "7b05ec933713f786",
-      "headline": "K-ON's Naoko Yamada Helms Official Hige Dandism's Pokémon Music Video With Madhouse",
-      "summary": "Director Naoko Yamada, known for K-ON, collaborates with Madhouse studio on a music video for Hige Dandism. The \"Evergreen\" video premieres Monday.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-25/k-on-naoko-yamada-helms-official-hige-dandism-pokemon-music-video-with-madhouse/.244183",
-      "published": "2026-11-25T15:15:40.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/cms/daily-briefs/244183/hx30aglbaaakrlm.jpeg",
-      "sourceTitle": "K-ON's Naoko Yamada Helms Official Hige Dandism's Pokémon Music Video With Madhouse"
-    },
-    {
-      "id": "008440618c48ebbf",
-      "headline": "Dragon And Chameleon Is A Series Born From Unwavering Commitment",
-      "summary": "Dragon and Chameleon reflects strong dedication from its creator and production team working to reach a global audience.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/feature/2026-11-25/dragon-and-chameleon-is-a-series-born-from-unwavering-commitment/.242930",
-      "published": "2026-11-25T14:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGF/cms/feature/242930/img-9543.jpg",
-      "sourceTitle": "Dragon And Chameleon Is A Series Born From Unwavering Commitment"
-    },
-    {
-      "id": "349913448385a69d",
-      "headline": "&#039;Kakunaru Ue wa&#039; Unveils Additional Cast, Theme Songs, Second Promo",
-      "summary": "The romantic comedy anime adaptation of Kyuu Takahata and Yuuji Kaba's manga revealed additional cast members, theme songs, and a new promotional video ahead of its television premiere.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/74979929?_location=rss",
-      "published": "2026-11-25T12:38:37.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795610276-d275af0f265aa7fa09e813ba8651709f.jpeg",
-      "sourceTitle": "&#039;Kakunaru Ue wa&#039; Unveils Additional Cast, Theme Songs, Second Promo"
-    },
-    {
-      "id": "32362a6a6fb41d09",
-      "headline": "'At 25:00, in Akasaka' Boys-Love Manga Gets TV Anime in 2027",
-      "summary": "Hiroko Natsuno's boys-love manga will receive a television anime adaptation arriving in 2027, featuring voice actors Sōma Saitō and Takuya Satō in lead roles.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-25/at-25-00-in-akasaka-boys-love-manga-gets-tv-anime-in-2027/.244187",
-      "published": "2026-11-25T11:17:56.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/244187/akasaka.jpeg",
-      "sourceTitle": "'At 25:00, in Akasaka' Boys-Love Manga Gets TV Anime in 2027"
-    },
-    {
-      "id": "5024277f4a2fe60d",
-      "headline": "At 25:00 in Akasaka Anime Adaptation Announced for 2027 - Crunchyroll",
-      "summary": "Crunchyroll has announced an anime adaptation of \"At 25:00 in Akasaka,\" with the series set to premiere in 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUY1ZEpDRFN2dUx1QU9rcmxodDFKUWd5WWZ0OUVya0U3SnJXdENCeE1YOFBwSF9LZE91dVk4dFMxcmx0YUdHdkhiNktWdG9naUVxMzQ3WFBWOUM2RGEzS2hGNGdGd1kyaG9kSWEwOTBQbmRGUFJVOGFGWFZpbkVabnJ6ZDUweGhCdXFFcUhpVHM1Mmp5T0pSOUIyWWpKYUNPZjRnWVRBcDVIZw?oc=5",
-      "published": "2026-11-25T10:54:00.000Z",
-      "image": "",
-      "sourceTitle": "At 25:00 in Akasaka Anime Adaptation Announced for 2027 - Crunchyroll"
-    },
-    {
-      "id": "278e9515b3c8b95a",
-      "headline": "'Now That We Draw' Anime's New Video Unveils More Cast, Ending Song Artist, January 8 Debut",
-      "summary": "A new video for the anime \"Now That We Draw\" reveals additional cast members and confirms the ending theme artist. The series is set to premiere on January 8, with Inner Journey performing the ending song \"Serifu wa Iranai.\"",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-25/now-that-we-draw-anime-new-video-unveils-more-cast-ending-song-artist-january-8-debut/.244186",
-      "published": "2026-11-25T10:50:35.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/encyc/A38035-2959408585.1776838019.jpg",
-      "sourceTitle": "'Now That We Draw' Anime's New Video Unveils More Cast, Ending Song Artist, January 8 Debut"
-    },
-    {
-      "id": "ee0ac9db9f1eee47",
-      "headline": "Manga &#039;25-ji, Akasaka de&#039; Gets TV Anime in 2027",
-      "summary": "Hiroko Natsuno's web manga will receive a television anime adaptation premiering on TBS in 2027. An official website has revealed the main cast and promotional materials.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/74979702?_location=rss",
-      "published": "2026-11-25T10:47:18.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795603457-c182e4d25f29fcda8b0a869dd86f149e.jpeg",
-      "sourceTitle": "Manga &#039;25-ji, Akasaka de&#039; Gets TV Anime in 2027"
-    },
-    {
-      "id": "9d6ff8a279cd6c4b",
-      "headline": "Migratory Birds & Snail TV Anime Debuts Next Summer",
-      "summary": "A manga series about a road trip by Makoto Takatsu is receiving an anime adaptation, set to premiere next summer following its 2024 announcement.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-25/migratory-birds-and-snail-tv-anime-debuts-next-summer/.244185",
-      "published": "2026-11-25T09:44:34.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJB/cms/news.10/244185/birds2.png.jpg",
-      "sourceTitle": "Migratory Birds & Snail TV Anime Debuts Next Summer"
-    },
-    {
-      "id": "45ce129e3ea8841d",
-      "headline": "Migratory Birds & Snail TV Anime Debuts Next Summer - Anime News Network",
-      "summary": "An anime adaptation of Migratory Birds & Snail is set to premiere next summer, expanding the property into the animated television medium.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0tmbFY4allXUzBKSWYyeXNQcHU3NnVfRU96WGVydFk4aDk5WFMwVU9XYWxqRFdDMHhualJ1dUpvaUNwd3hTUmo0bVpZNU5QNDR1WmRGeVF1cTBJNGtjS1ZYZ29jWHRyOTVvbEpvM1pJZGd3UVY4TVVYeVpYb1pxdGtDOWRqeElSNS1kb3BPLUk0UUt6bzladDV1UUkxS0VtazhzUHM4T3hFUXpkbnJn?oc=5",
-      "published": "2026-11-25T09:44:34.000Z",
-      "image": "",
-      "sourceTitle": "Migratory Birds & Snail TV Anime Debuts Next Summer - Anime News Network"
-    },
-    {
-      "id": "eaa585414a172a07",
-      "headline": "「ソニックランブル パーティ」と「アングリーバード」のコラボイベントが11月26日から開催決定！予告トレーラーも公開！ - Saiga NAK",
-      "summary": "Sonic Rumble Party is collaborating with Angry Birds for a crossover event launching November 26, with a teaser trailer now available.",
-      "category": "Events",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0NLMVp5R2hzQ0VEU3ltR0NOYno4UWZsVktSOEJ2NEhWQTJQNGVfX0VFcFJzM245U0ptMHZaa1JwN2d6cy1JZ3o2U3UtV2NpUTdsaThlQ2xMRk5PTDJwQ3ItWEU4OTdPWlVwSGlCOE5UWWZETTN2YnhFZGZWQzVlctIBgAFBVV95cUxNd0NLMVp5R2hzQ0VEU3ltR0NOYno4UWZsVktSOEJ2NEhWQTJQNGVfX0VFcFJzM245U0ptMHZaa1JwN2d6cy1JZ3o2U3UtV2NpUTdsaThlQ2xMRk5PTDJwQ3ItWEU4OTdPWlVwSGlCOE5UWWZETTN2YnhFZGZWQzVlcg?oc=5",
-      "published": "2026-11-24T05:17:24.000Z",
-      "image": "",
-      "sourceTitle": "「ソニックランブル パーティ」と「アングリーバード」のコラボイベントが11月26日から開催決定！予告トレーラーも公開！ - Saiga NAK"
-    },
-    {
-      "id": "b194298a9d9d9e67",
-      "headline": "「Evo Japan 2027 アナウンスメントショー」が11月24日に配信！メインタイトルのラインナップなど最新情報を公開 - Saiga NAK",
-      "summary": "Evo Japan 2027 will hold a presentation broadcast on November 24, revealing participating games and other event details.",
-      "category": "Events",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USV9GR1RDSFBPODkzVEcxLWtYdGhnU1Z6dTROTWR2ZkRqY0d1Tkloa2RuSHdKYlV2N0ZkQXdvdmp3NkQyWDhvTU4zbGdzMW02dnlsSVoxaG9ocEEzNWw1QkFBaDIydzFiRzNMdnlKOFN1TFM4bkJZ0gF3QVVfeXFMTVRJX0ZHVENIUE84OTNURzEta1h0aGdTVnp1NE5NZHZmRGpjR3VOSWhrZG5Id0piVXY3RmRBd292anc2RDJYOG9NTjNsZ3MxbTZ2eWxJWjFob2hwQTM1bDVCQUFoMjJ3MWJHM0x2eUo4U3VMUzhuQlk?oc=5",
-      "published": "2026-11-24T02:14:54.000Z",
-      "image": "",
-      "sourceTitle": "「Evo Japan 2027 アナウンスメントショー」が11月24日に配信！メインタイトルのラインナップなど最新情報を公開 - Saiga NAK"
-    },
-    {
-      "id": "458ac9a0a9547391",
-      "headline": "&#039;Youchien Wars&#039; Unveils Additional Staff, Main Promo, Opening Theme",
-      "summary": "The official website for the anime adaptation of You Chiba's action comedy manga revealed additional staff and opening theme details. The series launches on TV Tokyo network stations in April 2027.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/74979574?_location=rss",
-      "published": "2026-11-25T09:23:54.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795598570-45a9ea2b8081983317fb43b76a82959a.jpeg",
-      "sourceTitle": "&#039;Youchien Wars&#039; Unveils Additional Staff, Main Promo, Opening Theme"
-    },
-    {
-      "id": "6fab9c60e31f318f",
-      "headline": "&#039;Himekishi-sama no Himo&#039; Reveals Supporting Cast, Second Promo",
-      "summary": "The television adaptation of Tooru Shirogane's action fantasy light novel announced its supporting cast and released a second promotional video ahead of its January premiere.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/74979528?_location=rss",
-      "published": "2026-11-25T08:45:57.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795596294-fee4c2369649790d499ea47e2e1038ab.jpeg",
-      "sourceTitle": "&#039;Himekishi-sama no Himo&#039; Reveals Supporting Cast, Second Promo"
     }
   ]
 }
