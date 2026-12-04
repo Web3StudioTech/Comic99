@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-04T01:55:13.629Z",
+  "updated": "2026-12-04T21:23:47.114Z",
   "skipped": [
+    "6a353d61d57aba2e",
+    "2f749503b2ed68d6",
+    "01d0d07e078f7d3c",
+    "f4bad9a106220adc",
+    "467072a1a23f6246",
     "8ae0207afbb77e00",
     "487b200240237a6d",
     "f7440d0c77439da9",
@@ -148,6 +153,204 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "6e179f46ed3b3b24",
+      "headline": "X-Men '97 and Wolverine Highlight Hasbro's Newest Marvel Legends Line",
+      "summary": "Hasbro has unveiled a new Marvel Legends toy collection featuring characters from X-Men '97 and Wolverine.",
+      "category": "Industry",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/hasbro-marvel-legends-x-men-97-wolverine/",
+      "published": "2026-12-04T21:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/x-men-97-is-getting-a-limited-series-prequel-from-marvel-comics-jpg-1.webp",
+      "sourceTitle": "X-Men '97 and Wolverine Highlight Hasbro's Newest Marvel Legends Line"
+    },
+    {
+      "id": "5dbcb76997940bd9",
+      "headline": "Shonen Jump Officially Brings 3 Manga to the Big Screen in 2027",
+      "summary": "Shonen Jump will release three manga adaptations as theatrical films in 2027, joining other major franchises on the big screen.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/shonen-jump-shorts-anime-movie-2027/",
+      "published": "2026-12-04T21:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/02/shonen-jump-manga-turned-anime-naruto-goku-and-luffy.jpg",
+      "sourceTitle": "Shonen Jump Officially Brings 3 Manga to the Big Screen in 2027"
+    },
+    {
+      "id": "727282e9905a5f4d",
+      "headline": "Lost Teenage Mutant Ninja Turtles Episodes Will Finally Get Their Release (With A Comics Twist)",
+      "summary": "Decades-old episodes from the 1987 Teenage Mutant Ninja Turtles series are set to release in a new format featuring a comics adaptation.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/teenage-mutant-ninja-turtles-saturday-morning-adventures-compendium-release-date-confirmed/",
+      "published": "2026-12-04T21:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/teenage-mutant-ninja-turtles-7-cover-header.jpg",
+      "sourceTitle": "Lost Teenage Mutant Ninja Turtles Episodes Will Finally Get Their Release (With A Comics Twist)"
+    },
+    {
+      "id": "f331ecf3f8c08e79",
+      "headline": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
+      "summary": "Omniscient Reader earned the top honor at the 2026 World Webtoon Awards, alongside other recognized works including A Man's Man, Formula for Romance, Savior of Divine Blood, and Yumi's Cells.",
+      "category": "Webtoon",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
+      "published": "2026-12-04T20:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g81/encyc/A32905-1863106313.1720336141.jpg",
+      "sourceTitle": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards"
+    },
+    {
+      "id": "b42519c0100ba996",
+      "headline": "New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa",
+      "summary": "A live-action adaptation of Hana-Kimi has cast Manahiro Ishikawa in the role of Takeshi Kitahanada.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347",
+      "published": "2026-12-04T18:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ1/cms/news.10/244347/manahiro-ishikawa.jpg",
+      "sourceTitle": "New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa"
+    },
+    {
+      "id": "d2c5dcab0cf4f318",
+      "headline": "Mashle: Magic and Muscles Volumes 1-9 Manga Review",
+      "summary": "A new manga review examines Mashle: Magic and Muscles volumes 1-9, following a protagonist who lacks magical powers but possesses exceptional physical strength and a passion for pastries.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081",
+      "published": "2026-12-04T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/review.2/244081/mashle1-cover.png.jpg",
+      "sourceTitle": "Mashle: Magic and Muscles Volumes 1-9 Manga Review"
+    },
+    {
+      "id": "02c24508f620669a",
+      "headline": "Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years",
+      "summary": "Ai Okaue's manga series resumes publication following a nearly two-year hiatus during which the creator managed personal commitments and recovered from a hand injury.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358",
+      "published": "2026-12-04T16:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/cms/news.10/244358/roar.jpg",
+      "sourceTitle": "Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years"
+    },
+    {
+      "id": "626b85eba5d60b01",
+      "headline": "Sotsugyo Album no Kanojo-tachi Anime Adaptation Announced - Crunchyroll",
+      "summary": "Crunchyroll has announced an anime adaptation of Sotsugyo Album no Kanojo-tachi, bringing the series to the streaming platform.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnBsWmxkQnhkX2M3Zm16VllXLUNsSWFsa0g3VzJyS1RxdGF0bFppUUtucUY4VHdkblRQZTdFY00tdHZXTWF6R282VTNia0VhR2tRMjdqdmc3b2tlLWFfSVBoUXpnNExhNjBTeE80ZG1nLXlnajZFOUVtQkdhY3dCT3c3dTNtbmVXVGJNRVZoZHkxY1NqaXJTaE5WQnlXM1VWOU9vMFdPUVE1QQ?oc=5",
+      "published": "2026-12-04T14:25:00.000Z",
+      "image": "",
+      "sourceTitle": "Sotsugyo Album no Kanojo-tachi Anime Adaptation Announced - Crunchyroll"
+    },
+    {
+      "id": "2988f8fa976d80ba",
+      "headline": "JoJo's Bizarre Adventure: Steel Ball Run: Will the anime have 43 episodes? Release leak resurfaces after Netflix announc",
+      "summary": "Following Netflix's announcement, speculation has resurfaced regarding the episode count for the upcoming Steel Ball Run anime adaptation, with reports suggesting it may contain 43 episodes.",
+      "category": "Anime",
+      "source": "Netflix Anime",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQV3JlTDVPY00wcjB0NG5XUUtESVdYUjAxR0JnQVc3X3ZjX3VNYU9DRnpjc1huR1VCeXN1V0ltcFJZeVFHRDljRHdfc1Y5ei1VODBaWHNuc0lsdUZsNnRQMFFCV0pMQS1GdG4wUFdTdjN3ZUtLUjBqZUFydlZjeWlhb1BlTXJHLUh2MUtITXdPeDF6YUNXWkpDNmlhcUF4b0ZjOE5hcEg2RVdabFBDZmFzanA1WC02TTlGUVpWZjBITGFDVmpDSkxYTUlrUzFoVFpESEUwTDlMRHVyRWwxT1FtMXFyNklLMUF6S21VQmctNHpvT1o0Q3JjUDNOaWFyN1hQUTZSQ09uSF9TYVdlTXlhQnRR0gGXAkFVX3lxTE5EV29oMUpudUtDSWpvMEpTSFJPVy1iOW1BYXZnRzRoU3FCMThNcHE4Uy1GZmpMNHFRdmpyWVhfTnFjWURQX1hXcnMtVkdTZks5dkxvWjhjTnV6ak9IYTM0Z3ktdGhpV0N2cTBaZE5GNWstNGFsamNMUE13dE1xeUd1SnB0eERseldmdjVrZVpfbEhXTjFpQnFXbldWdC03TENwQjNMYUx1SERsQ0YxdVEtQTRMbkpjN204TnJucTZkREJlaDFoakUzR3lrMXMyR20zLWVmQTc1ekROaFFRM3ljQ0VIMGFEaS1zRi1DLVpEOGI2enloRzVJZ2JmbkNaOVUzZnpxOTR6MXRYcGlOclB5V1VyNkxNUQ?oc=5",
+      "published": "2026-12-04T13:13:48.000Z",
+      "image": "",
+      "sourceTitle": "JoJo's Bizarre Adventure: Steel Ball Run: Will the anime have 43 episodes? Release leak resurfaces after Netflix announcement - Indiatimes"
+    },
+    {
+      "id": "5444c2fcb0cde48c",
+      "headline": "Manga &#039;Sotsugyou Album no Kanojo-tachi&#039; Gets TV Anime",
+      "summary": "A television anime adaptation of the harem romance comedy manga \"The Heroines in My Graduation Albums\" has been announced, with an announcement visual revealed.",
+      "category": "Adaptation",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75017986?_location=rss",
+      "published": "2026-12-04T11:16:58.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796382898-7865cdc561ddc5a5dad41ab12cc9ace1.jpeg",
+      "sourceTitle": "Manga &#039;Sotsugyou Album no Kanojo-tachi&#039; Gets TV Anime"
+    },
+    {
+      "id": "9fad72146aa24bd4",
+      "headline": "&#039;Around 40 Kenja no Isekai Seikatsu Nikki&#039; Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+      "summary": "The official website for the anime adaptation of a middle-aged sage's isekai story has unveiled additional cast members, staff details, theme songs, and promotional materials.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75017854?_location=rss",
+      "published": "2026-12-04T09:51:59.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796377853-ce130fb5c59b854c83bf012bde6817cf.jpeg",
+      "sourceTitle": "&#039;Around 40 Kenja no Isekai Seikatsu Nikki&#039; Reveals Additional Cast, Staff, Theme Songs, Main Promo"
+    },
+    {
+      "id": "c63f72c000623bfd",
+      "headline": "\"EVO Japan 2027\" Ticket Sales and Registration Now Open! Details on a Variety of On-Site Activities, Including a Cosplay",
+      "summary": "Registrations are now open for EVO Japan 2027, with organizers confirming multiple on-site activities including a dedicated cosplay competition.",
+      "category": "Events",
+      "source": "Comiket News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVWRlMHNqaVk2dHRMNVh5WGdnMll2RlhodHV2YkhINnRZdFhPR21MTjBDRnVvcDFibnVrd1hWeTlJclNabG5ibDhzM0ZIWU0tM3Y4eG1MdHJLSElrNHdPRFN0SjRGRndrRWtQM0hoejhZQlRhRnR4aTJPeS04NXNaU2lFT3rSAYQBQVVfeXFMUFVkZTBzamlZNnR0TDVYeVhnZzJZdkZYaHR1dmJISDZ0WXRYT0dtTE4wQ0Z1b3AxYm51a3dYVnk5SXJTWmxuYmw4czNGSFlNLTN2OHhtTHRyS0hJazR3T0RTdEo0RkZ3a0VrUDNIaHo4WUJUYUZ0eGkyT3ktODVzWlNpRU96?oc=5",
+      "published": "2026-12-04T08:47:09.000Z",
+      "image": "",
+      "sourceTitle": "\"EVO Japan 2027\" Ticket Sales and Registration Now Open! Details on a Variety of On-Site Activities, Including a Cosplay Contest, Have Also Been Announced - Saiga NAK"
+    },
+    {
+      "id": "b802e30e84f5ac3b",
+      "headline": "Anime Accounts for 15 of 29 Japanese Titles in Netflix’s 2026 Weekly Global Top 10 - Japan Anime News",
+      "summary": "Anime made up more than half of Japan's representation in Netflix's global top 10 rankings throughout 2026, with 15 anime titles among 29 Japanese entries.",
+      "category": "Anime",
+      "source": "Netflix Anime",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ya1h0OEVXaE5mR3BFUnNObkdnUnQwX3IwMUxCWENHdGE3SGphaDgtbHRVcm43RmdFTUJQUnJuZmNWSDZPY21rX1BSYnY1dkk?oc=5",
+      "published": "2026-12-04T07:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Anime Accounts for 15 of 29 Japanese Titles in Netflix’s 2026 Weekly Global Top 10 - Japan Anime News"
+    },
+    {
+      "id": "94dd8d14fc2c0d79",
+      "headline": "Manga &#039;Kemono Jihen&#039; Ends in Two Chapters",
+      "summary": "The supernatural action series Kemono Jihen will conclude after a decade-long serialization, with author Shou Aimoto announcing the final two chapters through social media.",
+      "category": "Manga",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75017387?_location=rss",
+      "published": "2026-12-04T05:52:04.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796363475-cf7934c5520e34cd1d5fe597de6ee7e8.jpeg",
+      "sourceTitle": "Manga &#039;Kemono Jihen&#039; Ends in Two Chapters"
+    },
+    {
+      "id": "eb40ae72bfea235f",
+      "headline": "G-EIGHT Game Show 2026 Celebrates Its Fifth Anniversary With 263 Indie Games at Taipei Expo Dome - 玩具人 TOY PEOPLE",
+      "summary": "G-EIGHT Game Show marks its fifth edition this year, featuring 263 independent games at Taipei Expo Dome. The event showcases the indie gaming community's growth in the region.",
+      "category": "Events",
+      "source": "Collectible Events",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40Z0pXQXQwbzE0OENodjVEZXRPcnV2dzJjZGc2NEJmckMwbnJOd0NyQ280a2JPbmNoUTZlQTdWeFgxUG1sMEVqU3BhQW9SdjIt?oc=5",
+      "published": "2026-12-04T05:03:35.000Z",
+      "image": "",
+      "sourceTitle": "G-EIGHT Game Show 2026 Celebrates Its Fifth Anniversary With 263 Indie Games at Taipei Expo Dome - 玩具人 TOY PEOPLE"
+    },
+    {
+      "id": "aaea67b64607e15d",
+      "headline": "&#039;Senren*Banka&#039; Reveals Production Staff, Spring 2027 Debut",
+      "summary": "WWWave Corporation's Deregula animation label announced production details for a television adaptation of the Senren*Banka visual novel, set to debut in April 2027, with staff director Hiroshi Negishi attached.",
+      "category": "Adaptation",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75017103?_location=rss",
+      "published": "2026-12-04T03:34:53.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796355238-655ef1d297de9be9ef0d58a4ec0deef6.jpeg",
+      "sourceTitle": "&#039;Senren*Banka&#039; Reveals Production Staff, Spring 2027 Debut"
+    },
+    {
+      "id": "8aa04d39a9fd862b",
+      "headline": "World Cosplay Summit 2018: Mexican Cosplayers Win with Street Fighter II (Video) - NeoTeo",
+      "summary": "Mexican cosplayers took top honors at the World Cosplay Summit 2018, performing a costume act inspired by the classic fighting game Street Fighter II.",
+      "category": "Cosplay",
+      "source": "World Cosplay Summit",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREo1ZlJMZ1FLRnI4bFRUaDdXMG5ZYzNIb2JJQWIxZVZVSmZhSVlGTGdSSURRNXYzVDBleTFpMm12OXo1WVFQTllTWXNLMTZRZWlQUXZLSmpfSTVBb09uM1N1OHZTRHBDY1F3Tjk3ZjlKOVpvWFI2LUctX2RWU1M0V2REVnd6ZFlmQU1hUURVVE9Id0xIRVFIOTNfeFJfbWxMWF9pS21B?oc=5",
+      "published": "2026-12-02T20:11:47.000Z",
+      "image": "",
+      "sourceTitle": "World Cosplay Summit 2018: Mexican Cosplayers Win with Street Fighter II (Video) - NeoTeo"
+    },
+    {
+      "id": "018da438fcbbb9f0",
+      "headline": "4 Greatest Tournament Arcs in Modern Anime That Are 10/10, No Notes - Comic Book Resources",
+      "summary": "Comic Book Resources highlights four standout competitive storylines in contemporary anime, rating each as exceptional. The piece examines what makes these tournament-centered narratives resonate with audiences.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yWXZ0QzdJSGotYUs3U2ZTY3RWVlVHMEJIVHJjdmthVGFXQ1BlQVBQUWdCTHZ4cVlzLVlLWG9ZX1R6OXFxY3ltZkNMTDl4eFJMTDByWUl3QnVwbGxBSkpGNm0xZUE2OUthZHc?oc=5",
+      "published": "2026-12-02T19:15:12.000Z",
+      "image": "",
+      "sourceTitle": "4 Greatest Tournament Arcs in Modern Anime That Are 10/10, No Notes - Comic Book Resources"
+    },
     {
       "id": "b0eb9ed5ca43d4a5",
       "headline": "10 Strongest Gundam Mobile Suits of All Time, Ranked",
@@ -1269,204 +1472,6 @@
       "published": "2026-12-02T03:52:28.000Z",
       "image": "",
       "sourceTitle": "One Piece Chapter 1201 Spoilers & Manga Plot Leaks - Yahoo"
-    },
-    {
-      "id": "a79d1bbf0470bc0b",
-      "headline": "Masaaki Yuasa's Anime Sketchbook Gets English Release on January 5",
-      "summary": "An English-language collection of 900 color sketches by acclaimed animator Masaaki Yuasa arrives January 5. The book showcases artwork from productions including Mind Game, The Tatami Galaxy, Devilman Crybaby, and Inu-Oh.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-01/masaaki-yuasa-anime-sketchbook-gets-english-release-on-january-5/.244380",
-      "published": "2026-12-02T03:45:52.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCC/cms/news.10/244380/267694ed0189f289f0a659beb9148f0d-1000x1284.jpg",
-      "sourceTitle": "Masaaki Yuasa's Anime Sketchbook Gets English Release on January 5"
-    },
-    {
-      "id": "0ddf59daffb78b1d",
-      "headline": "Comic Market 109 (Winter Comiket 2026) - Metropolis Japan",
-      "summary": "Comic Market 109 is scheduled to take place during winter 2026 in Tokyo, Japan, as announced by Comiket organizers.",
-      "category": "Events",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GVlRlQ2dDU2tQN1JCcFlJUFpTZjZwNUt6eFhFSW1ub0FPWnJPcmJCRmFWQ0ltNEoxYVdDTV9FcXJSTGRnM2l0QmtnQV9BSnhmWDR5X1YyTnlEX2U4S21EUEpYMmkyby1ycU5fcWdtWnM?oc=5",
-      "published": "2026-12-02T02:02:44.000Z",
-      "image": "",
-      "sourceTitle": "Comic Market 109 (Winter Comiket 2026) - Metropolis Japan"
-    },
-    {
-      "id": "e5a0f14b14026c37",
-      "headline": "Mobu Kao Reijo Anime Adaptation Announced! Main PV, Cast, and Theme Song Revealed for January 2027 Premiere - news.anibu",
-      "summary": "An anime adaptation of Mobu Kao Reijo is set to premiere in January 2027, with the main promotional video, cast details, and opening theme song now revealed.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HMjY5M3FwT0dWVXdjYnlCMEh5d0dScktOaXhoWHQwTi1WYUI2N3g3VXRtZE5tR2VlNC1vdWQ1dXJHY193bE0yVGZOX0pHQ2NlV055YQ?oc=5",
-      "published": "2026-12-02T02:01:42.000Z",
-      "image": "",
-      "sourceTitle": "Mobu Kao Reijo Anime Adaptation Announced! Main PV, Cast, and Theme Song Revealed for January 2027 Premiere - news.anibu.jp"
-    },
-    {
-      "id": "2fe9852f032ef5dc",
-      "headline": "Say Goodbye To The Avengers As Marvel Officially Names Replacement Team - Comic Book Resources",
-      "summary": "Marvel has officially announced a new superhero team to replace the Avengers, according to reports from Comic Book Resources.",
-      "category": "Western",
-      "source": "Marvel DC News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EVXJzQjFZUDJxZHp0WkF3OThIbmpmNWFNalltdVN1aTh0S2F5LVB0SENmYU5rajlFSEc0RkJSaU5PeTJaYTZTTy1IOEFqV0Myd0NJVVRqMUxRaFMtQl80VlBrcTNsTkQzNjVELVlOSkI?oc=5",
-      "published": "2026-12-02T02:00:12.000Z",
-      "image": "",
-      "sourceTitle": "Say Goodbye To The Avengers As Marvel Officially Names Replacement Team - Comic Book Resources"
-    },
-    {
-      "id": "5006de2a031f8cc5",
-      "headline": "Business Baby, Fireborn & Absolute Batman: The Top 10 Hottest Comics - Bleeding Cool News",
-      "summary": "A roundup highlights currently popular comic titles, including Business Baby, Fireborn, and Absolute Batman among the trending releases.",
-      "category": "Western",
-      "source": "Marvel DC News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmtOSE54alV4eTR4a04ybVZIUjZwLUNfZ1NCV3lzb3FiTXowcllYTGd0cVdfemQwRHFOQTFEdkJ6SVdHejlqaDNXM0I4QzNubk5VWC1vaVIxUTR5SVpmNU9CZGdyLTI3aWRvYjRvZHRKODJCU2toUFkzRW12SDhxRTQ0NmU1cEJzNUQyZDFiWVQ5elhJNUx5Ym1DOVZIdw?oc=5",
-      "published": "2026-12-01T12:58:14.000Z",
-      "image": "",
-      "sourceTitle": "Business Baby, Fireborn & Absolute Batman: The Top 10 Hottest Comics - Bleeding Cool News"
-    },
-    {
-      "id": "046e221cec1141cc",
-      "headline": "Pokémon Anime Officially Confirms Longest Hiatus in 30-Year History",
-      "summary": "The Pokémon anime is entering its longest break since the franchise's debut three decades ago, following the series' anniversary milestone.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/pokemon-anime-longest-hiatus-2027-return/",
-      "published": "2026-12-01T17:01:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/screenshot-2026-11-30-at-14-07-51-maxresdefault-jpg-jpeg-image-1280-x-720-pixels-1.jpg",
-      "sourceTitle": "Pokémon Anime Officially Confirms Longest Hiatus in 30-Year History"
-    },
-    {
-      "id": "3a62aa0f4e77273e",
-      "headline": "Clayface Works Hard and 'Clays' Hard In Exclusive New Clip",
-      "summary": "Clayface is set for digital and DVD release, with the package including bonus deleted scenes.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/clayface-works-hard-and-clays-hard-in-exclusive-new-dvd-clip/",
-      "published": "2026-12-01T17:01:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/clayface_wtelry.jpg",
-      "sourceTitle": "Clayface Works Hard and 'Clays' Hard In Exclusive New Clip"
-    },
-    {
-      "id": "00b08d2fd3ad00af",
-      "headline": "Judge Dredd’s 50th Anniversary Has One Notable No-Show For A Shocking Reason",
-      "summary": "A special celebration marking Judge Dredd's five decades is planned for 2027, though behind-the-scenes controversy has already emerged surrounding a notable absence.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/judge-dredd-50th-anniversary-2000-ad-london-event-glenn-fabry-statement/",
-      "published": "2026-12-01T17:01:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/sylvester-stallone-in-costume-from-judge-dredd.jpg",
-      "sourceTitle": "Judge Dredd’s 50th Anniversary Has One Notable No-Show For A Shocking Reason"
-    },
-    {
-      "id": "623816bc439a190e",
-      "headline": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2 Anime Series Review",
-      "summary": "Season 2 of the otome game anime features a romantic storyline centered on a balanced polyamorous relationship, distinguishing it from typical harem narratives common in anime.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/trapped-in-a-dating-sim/the-world-of-otome-games-is-tough-for-mobs-season-2-anime-series/.243964",
-      "published": "2026-12-01T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH1/cms/review.2/243964/otome2.jfif.jpeg",
-      "sourceTitle": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2 Anime Series Review"
-    },
-    {
-      "id": "b184c8ba0bc2bd1d",
-      "headline": "30th &#039;Meitantei Conan&#039; Movie &#039;Futari no Meitantei (Sherlock)&#039; Announced for 2027",
-      "summary": "The 30th installment of Detective Conan will debut in Japanese theaters on April 16, 2027, titled \"Two Great Detectives (Sherlock).\" Production details and promotional artwork have been revealed on the film's official website.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75006571?_location=rss",
-      "published": "2026-12-01T16:45:44.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796143109-7c1d08f521cb550255bdd4c949f9e263.jpeg",
-      "sourceTitle": "30th &#039;Meitantei Conan&#039; Movie &#039;Futari no Meitantei (Sherlock)&#039; Announced for 2027"
-    },
-    {
-      "id": "43bad43c4ac4410c",
-      "headline": "Miracle Girls Manga Creator Nami Akimoto Dies at 58",
-      "summary": "Manga creator Nami Akimoto, known for Miracle Girls and other shōjo and josei works, has passed away at age 58.",
-      "category": "Creator",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-01/miracle-girls-manga-creator-nami-akimoto-dies-at-58/.244369",
-      "published": "2026-12-01T16:05:55.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/news.10/244369/7134qy1-3al.sl1024.jpg",
-      "sourceTitle": "Miracle Girls Manga Creator Nami Akimoto Dies at 58"
-    },
-    {
-      "id": "7ae89541d0cae2ee",
-      "headline": "The World's Biggest Comics App Just Gave Creators A Way To Reach More Readers Than Ever (Exclusive) - ScreenRant",
-      "summary": "A major comics application has introduced new tools enabling creators to expand their audience reach.",
-      "category": "Creator",
-      "source": "Webtoon Creator News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yaU9iR0U4Zk5RaFpISGcxcVZySW0wUzFuSVd6VHpNRUdwZXNLOE5QVk9FYjVIbHlSZVJGbUZMMEw5X2NSeE1ZYkxTV0Ixci1rWHRReUFyZ2VHOXZhNk1UNTJGV25kNzc5Q2E4WjBQMU4ybFpJ?oc=5",
-      "published": "2026-12-01T16:00:20.000Z",
-      "image": "",
-      "sourceTitle": "The World's Biggest Comics App Just Gave Creators A Way To Reach More Readers Than Ever (Exclusive) - ScreenRant"
-    },
-    {
-      "id": "0270fe46ec9f67c2",
-      "headline": "Armored Trooper VOTOMS: Die Graue Hexe Anime Film Review",
-      "summary": "Mamoru Oshii's direction brings depth to this anime film adaptation of the Armored Trooper VOTOMS franchise, elevating the material beyond its source material.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/armored-trooper-votoms/die-graue-hexe-anime-film/.244174",
-      "published": "2026-12-01T16:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGP/cms/review.2/244174/votoms-1.jpg",
-      "sourceTitle": "Armored Trooper VOTOMS: Die Graue Hexe Anime Film Review"
-    },
-    {
-      "id": "de094ebe24a8212b",
-      "headline": "&#039;Marriagetoxin 2nd Season&#039; Reveals Additional Cast, Theme Songs, First Promo",
-      "summary": "The second season of the Marriagetoxin anime adaptation will debut January 5, 2027. The official website announced additional cast members, opening and closing theme songs, and released its first promotional video.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75006385?_location=rss",
-      "published": "2026-12-01T15:54:25.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796140420-1d6ec950163bf9ca90da89b3e4b258f8.jpeg",
-      "sourceTitle": "&#039;Marriagetoxin 2nd Season&#039; Reveals Additional Cast, Theme Songs, First Promo"
-    },
-    {
-      "id": "3746859a34e17bc1",
-      "headline": "Marriage Toxin Season 2's Main Video Unveils More Cast, Theme Songs, January 5 Debut",
-      "summary": "Marriage Toxin's second season will debut January 5 with additional cast members and newly revealed theme songs, according to an announcement featuring voice actors Sayumi Suzushiro, Riko Akechi, and Katsuyuki Konishi.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368",
-      "published": "2026-12-01T15:34:13.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/herald/203492/mrg2-main-011.jpg",
-      "sourceTitle": "Marriage Toxin Season 2's Main Video Unveils More Cast, Theme Songs, January 5 Debut"
-    },
-    {
-      "id": "091d41b053815fec",
-      "headline": "One Piece Author Oda Reveals How Joy Boy Lost To Imu After 4 Years - GameRant",
-      "summary": "One Piece creator Eiichiro Oda has disclosed details regarding how Joy Boy's defeat by Imu occurred following a four-year period.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vUUdqYjZuenZKNXNJelAwQUptal9lOU1TUjhfajJQd0J4M05vbWtBVTljbEdEY0tOeXRIRklnZU1DUTNBTjJORjNtVDdQa2lfNFNid083NHBxMVh6akhQdFdJbGhqX1dISWZYODhlYkljekZOcVJFLThsR2dhZ1E?oc=5",
-      "published": "2026-12-01T15:25:44.000Z",
-      "image": "",
-      "sourceTitle": "One Piece Author Oda Reveals How Joy Boy Lost To Imu After 4 Years - GameRant"
-    },
-    {
-      "id": "fc302a97d48f0fc5",
-      "headline": "This Week in Anime - Opening with Shingo Yamashita",
-      "summary": "Animator Shingo Yamashita demonstrates mastery of anime opening sequences, showcasing the technical and creative skills required for the medium.",
-      "category": "Creator",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-01/.244321",
-      "published": "2026-12-01T15:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/this-week-in-anime/244321/lucas-07.jpg",
-      "sourceTitle": "This Week in Anime - Opening with Shingo Yamashita"
-    },
-    {
-      "id": "b5b7f950dc1c4684",
-      "headline": "Neon Genesis Evangelion's Classic Movies Are Coming to Netflix With Major Streaming Update - ComicBook.com",
-      "summary": "Netflix is adding the classic films from the iconic mecha anime series to its streaming library in a platform update.",
-      "category": "Anime",
-      "source": "Netflix Anime",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSUVDMmNBODRybWx1SVZEVzNVZUg1YmNXMHhXNnYxQUwzeV8yTVptX2RPNWcyTnlkS2tPLW43dzV0WC1QWllic0RoaldQY05qSTdfeFh5NnNETVpFM1dGemVQbHBQWV9PTy01Y3I1ZlpTbTFRb2dGeW1kdWJhemV6NGg1WE82a2ZETGZ3VHNSblQ2Mm5JLWx6ZW1RZnZaejZEci12RXRGNHJPWkd2V1EwTXNmRHVHLUJ1NXNJZ2YtODM?oc=5",
-      "published": "2026-12-01T14:32:00.000Z",
-      "image": "",
-      "sourceTitle": "Neon Genesis Evangelion's Classic Movies Are Coming to Netflix With Major Streaming Update - ComicBook.com"
     }
   ]
 }
