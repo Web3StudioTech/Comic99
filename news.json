@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-05T08:54:59.390Z",
+  "updated": "2026-12-05T21:10:07.684Z",
   "skipped": [
+    "e2805dbc3dfe07cd",
+    "ee7f251826bd6d59",
+    "58f7e4f6460320d4",
     "812b4152b6b620c8",
     "00913fc8775c23e5",
     "a27d2498a08c7cfa",
@@ -156,6 +159,182 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "7738c36fb0308b13",
+      "headline": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown",
+      "summary": "WEBTOON has launched an anti-piracy campaign targeting over 138 manga piracy sites hosted on Cloudflare as part of its enforcement efforts.",
+      "category": "Industry",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/webtoon-manga-piracy-138-sites-crackdown/",
+      "published": "2026-12-05T21:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/recollection-star-trek-webtoon-poster2.jpg",
+      "sourceTitle": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown"
+    },
+    {
+      "id": "e87ccb49f3429c66",
+      "headline": "Power Rangers Is Officially Bringing Back Every Ranger Ever For Ambitious New Story",
+      "summary": "Power Rangers Unlimited is receiving its first collection, featuring an expansive lineup of Rangers from across the franchise's history in a new story arc.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/power-rangers-unlimited-always-a-ranger-release-date-confirmed/",
+      "published": "2026-12-05T21:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/power-rangers-unlimited-5-variant-cover-header-connecting.jpg",
+      "sourceTitle": "Power Rangers Is Officially Bringing Back Every Ranger Ever For Ambitious New Story"
+    },
+    {
+      "id": "99811665cce98d5e",
+      "headline": "One Piece Chapter 1201 Officially Reveals Luffy’s Most Bizarre Nika Transformation - IMDb",
+      "summary": "The latest chapter of One Piece introduces a new transformation form for protagonist Luffy related to his Nika powers, expanding his combat abilities further in the ongoing series.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHUkthT3ZuUF91TWJKSFJ1bjhfVllibnRHNm5JczM4SGFpTlpqeGtDRi1wN19ZM0NmREl3QnFoQk5mcXFIVzlSdUMyaDVkcXJkeV9obnUycnhRWUNjeG5iRk1iOS1sN3c?oc=5",
+      "published": "2026-12-05T20:26:28.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Chapter 1201 Officially Reveals Luffy’s Most Bizarre Nika Transformation - IMDb"
+    },
+    {
+      "id": "ef96c37fd877cbe1",
+      "headline": "7 Dragon Ball Characters Akira Toriyama Gradually Phased Out of the Manga",
+      "summary": "Creator Akira Toriyama gradually removed several memorable characters from Dragon Ball's narrative as the manga progressed, leaving some fan favorites sidelined.",
+      "category": "Creator",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/dragon-ball-characters-akira-toriyama-phased-out/",
+      "published": "2026-12-05T20:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/dragon-ball-emperor-pilaf-and-his-guards.jpg",
+      "sourceTitle": "7 Dragon Ball Characters Akira Toriyama Gradually Phased Out of the Manga"
+    },
+    {
+      "id": "4b15cf364a495184",
+      "headline": "One Piece Crowned 2026's Best-Selling Manga In The Post-jjk And Mha Era - IMDb",
+      "summary": "One Piece has been named the top-selling manga title for 2026, marking a shift in the industry landscape following the conclusion of major rival series.",
+      "category": "Manga",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yYkdXQnQ5bU55WmdQWVpHZlQxT0docTUzaTc0NzRhOFJTX3RTS3QzU1VHdFJYZFBFU2NodjRWZGdOb0lwNjlrWHd0d24wX3hrZjJTZ0ZRZGUwM296eFVGRktfMzVXc0E?oc=5",
+      "published": "2026-12-05T19:13:08.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Crowned 2026's Best-Selling Manga In The Post-jjk And Mha Era - IMDb"
+    },
+    {
+      "id": "ab74ed744e991a01",
+      "headline": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut",
+      "summary": "The Murciélago anime series has revealed additional cast members including Nichika Ōmori and Yō Taichi, along with theme song details ahead of its January 9 premiere.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502",
+      "published": "2026-12-05T18:40:44.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDO/cms/news.10/244502/kv.jpg",
+      "sourceTitle": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut"
+    },
+    {
+      "id": "93ad12793aec7b8c",
+      "headline": "&#039;Murciélago&#039; Unveils Supporting Cast, Main Promo, Opening Theme",
+      "summary": "The Murciélago anime adaptation has revealed additional cast members, promotional materials, and its opening theme ahead of its January 2027 premiere on Tokyo MX and BS11. The series is based on Kana Yoshimura's girls love manga.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75022603?_location=rss",
+      "published": "2026-12-05T18:30:02.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796493281-4917644b2ece8692193e9e6cc0086931.jpeg",
+      "sourceTitle": "&#039;Murciélago&#039; Unveils Supporting Cast, Main Promo, Opening Theme"
+    },
+    {
+      "id": "9e2d7486db4b6b9a",
+      "headline": "The Ramparts of Ice Season 2 ‒ Episode 24",
+      "summary": "The latest episode of The Ramparts of Ice Season 2 features a romantic development between characters Koyuki and Minato that some viewers feel occurs prematurely in the narrative.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-24/.244506",
+      "published": "2026-12-05T18:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTD/cms/episode-review.5/244506/vlcsnap-2026-12-05-12h19m24s310.png.jpg",
+      "sourceTitle": "The Ramparts of Ice Season 2 ‒ Episode 24"
+    },
+    {
+      "id": "23ff47422db23dba",
+      "headline": "That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review",
+      "summary": "The fourth season of That Time I Got Reincarnated as a Slime reaches what reviewers call its strongest arc yet, with episodes 85-96 enhancing earlier storylines in the process.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/that-time-i-got-reincarnated-as-a-slime-season-4-episodes-85-96/anime/.243963",
+      "published": "2026-12-05T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/review.2/243963/tensura-4-2.jpeg",
+      "sourceTitle": "That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review"
+    },
+    {
+      "id": "279776211ddb64f1",
+      "headline": "Aquaplus Comiket 109 Lineup Features White Album 2, Utawarerumono, ToHeart Merchandise And Special Talk - Noisy Pixel",
+      "summary": "Aquaplus will showcase merchandise from multiple visual novel properties at Comiket 109, including White Album 2, Utawarerumono, and ToHeart, alongside a special talk session.",
+      "category": "Events",
+      "source": "Comiket News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnEwOUszVm4zQzAzWDhJVDRNMmdCVm45N1Bvdm81TG5ZWmlsVG0xTk4yVVhFby1URU9pQV9XWk00cGdLaDk4ZVktQTh0a2JGWkh0N3Z4V0lPZlZ5bktOdXFsTW5kSGFjZnR2NjFEaFBpdjFxaTdKV0xRajBaUzNIR05Jb0pSQXpVam90VXlheEl1eTBKRmxj?oc=5",
+      "published": "2026-12-05T15:40:53.000Z",
+      "image": "",
+      "sourceTitle": "Aquaplus Comiket 109 Lineup Features White Album 2, Utawarerumono, ToHeart Merchandise And Special Talk - Noisy Pixel"
+    },
+    {
+      "id": "6f73354e4e22ee4c",
+      "headline": "The Apothecary Diaries Season 3 ‒ Episode 58",
+      "summary": "Maomao finds herself stationed in the western capital as a member of the La clan's royal delegation, a posting that proves far from welcome.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-58/.244501",
+      "published": "2026-12-05T15:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/cms/episode-review.5/244501/apothecary-58.png.jpg",
+      "sourceTitle": "The Apothecary Diaries Season 3 ‒ Episode 58"
+    },
+    {
+      "id": "7209df5f3a638947",
+      "headline": "Magic Knight Rayearth ‒ Episode 9",
+      "summary": "Anime News Network reviews the ninth episode of Magic Knight Rayearth, noting the pivotal moment feels underwhelming rather than satisfying.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-9/.244497",
+      "published": "2026-12-05T14:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/episode-review.5/244497/rayearth-3.jpg",
+      "sourceTitle": "Magic Knight Rayearth ‒ Episode 9"
+    },
+    {
+      "id": "af727dbaf365907a",
+      "headline": "FX Fighter Kurumi-chan ‒ Episode 10",
+      "summary": "Episode 10 of the anime series features a character named Mochiko, who is described as enjoyable despite being designed to be disliked by viewers.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-10/.244456",
+      "published": "2026-12-05T13:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPE/cms/episode-review.5/244456/fxfk101.jpg",
+      "sourceTitle": "FX Fighter Kurumi-chan ‒ Episode 10"
+    },
+    {
+      "id": "d304127a32374680",
+      "headline": "&#039;Akazukin, Tabi no Tochuu de Shitai to Deau.&#039; Reveals Additional Cast, Theme Songs, Second Promo",
+      "summary": "A livestream event for the television anime adaptation of Aito Aoyagi's novel revealed additional cast members, theme songs, and promotional materials on Saturday.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75021593?_location=rss",
+      "published": "2026-12-05T11:20:00.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796469496-275ce22511b189177c2d2a04a347f86e.jpeg",
+      "sourceTitle": "&#039;Akazukin, Tabi no Tochuu de Shitai to Deau.&#039; Reveals Additional Cast, Theme Songs, Second Promo"
+    },
+    {
+      "id": "111ee1f893cd9779",
+      "headline": "&#039;Tougen Anki: Nikko Kegon no Taki-hen&#039; Announces Supporting Cast Pair",
+      "summary": "The anime adaptation of Yura Urushibara's action fantasy manga has revealed additional cast members for its second season, which began airing in October.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75021462?_location=rss",
+      "published": "2026-12-05T09:45:45.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796463834-742463d9481720a5ada8e33a98b6578b.jpeg",
+      "sourceTitle": "&#039;Tougen Anki: Nikko Kegon no Taki-hen&#039; Announces Supporting Cast Pair"
+    },
+    {
+      "id": "2f233ba34a2df691",
+      "headline": "EVO Japan 2027 Ticket Sales and Registration Open! Venue Content Details Including a Cosplay Contest Also Revealed - Sai",
+      "summary": "EVO Japan 2027 has opened ticket sales and registration, with venue details and a cosplay competition now announced.",
+      "category": "Events",
+      "source": "Cosplay Contest News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YaC1rZ3pBd2lhZWpRbVBaWFBoNzZqakpoeFdXSmE1cGVmSTFIZWczQnN0SlVOLUdIelBYbnRONmFEMFRxYW5jYnJWWHFpWjFQR0lGWWVqSUk2THpwZnEyazhPV1hhT2FDeUVDQ2FYU0JJLTBTU1RVTmVFV2Q3MWfSAYQBQVVfeXFMUFVkZTBzamlZNnR0TDVYeVhnZzJZdkZYaHR1dmJISDZ0WXRYT0dtTE4wQ0Z1b3AxYm51a3dYVnk5SXJTWmxuYmw4czNGSFlNLTN2OHhtTHRyS0hJazR3T0RTdEo0RkZ3a0VrUDNIaHo4WUJUYUZ0eGkyT3ktODVzWlNpRU96?oc=5",
+      "published": "2026-12-04T08:47:09.000Z",
+      "image": "",
+      "sourceTitle": "EVO Japan 2027 Ticket Sales and Registration Open! Venue Content Details Including a Cosplay Contest Also Revealed - Saiga NAK"
+    },
     {
       "id": "f37909ae971d6942",
       "headline": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
@@ -1299,182 +1478,6 @@
       "published": "2026-12-02T14:42:15.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gSJ/youtube/llq_WJHmbk4.jpg",
       "sourceTitle": "Apothecary Diaries Anime Gets 1st Mobile Puzzle Game"
-    },
-    {
-      "id": "999c8f45ff6fcd24",
-      "headline": "Manga &#039;Kuru Hi mo Neko Me~waku&#039; Gets TV Anime in Spring 2027",
-      "summary": "Izumi Takemoto's comedy manga will receive a television anime adaptation premiering in April 2027, as announced on the second volume's wraparound band.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75010641?_location=rss",
-      "published": "2026-12-02T14:38:56.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796222245-43f9cbfc2d3b2e976fe8c002d7babfe5.jpeg",
-      "sourceTitle": "Manga &#039;Kuru Hi mo Neko Me~waku&#039; Gets TV Anime in Spring 2027"
-    },
-    {
-      "id": "ea3c8ad1564f1a89",
-      "headline": "GKIDS Releases The Imaginary Anime Film on 4K UHD Blu-ray in February",
-      "summary": "GKIDS will release The Imaginary anime film on 4K UHD Blu-ray in February, featuring a Netflix English dub version.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-02/gkids-releases-the-imaginary-anime-film-on-4k-uhd-blu-ray-in-february/.244383",
-      "published": "2026-12-02T14:28:59.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJB/cms/news.6/204099/the-imaginary.jpg",
-      "sourceTitle": "GKIDS Releases The Imaginary Anime Film on 4K UHD Blu-ray in February"
-    },
-    {
-      "id": "c1a8301105365f28",
-      "headline": "2 Years After Its Start, DC’s New Reboot Universe Is Already Dying - ScreenRant",
-      "summary": "DC's restructured universe faces challenges approximately two years following its launch, according to industry reporting from ScreenRant.",
-      "category": "Western",
-      "source": "Marvel DC News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yYW04UzFCeVBNM0s2N20wdnI1UGdhWFVUZFRPYjVsMXcwWmZwNWpDdHpuT0NSSG43ZU5FeWZwRmxWbmpPN3V5a01pT3p3a3hDWjhiQURJc3RNWG1kOEZSelRLTWtJcFR6TWpFd1g3YmVZSk02?oc=5",
-      "published": "2026-12-02T13:31:05.000Z",
-      "image": "",
-      "sourceTitle": "2 Years After Its Start, DC’s New Reboot Universe Is Already Dying - ScreenRant"
-    },
-    {
-      "id": "29ffb1cdf086c4f8",
-      "headline": "WEBTOON CANVAS is Bringing Comics from Around the World to Global Readers - The Outerhaven",
-      "summary": "WEBTOON CANVAS is expanding access to international comic creators by bringing their work to a worldwide audience through the platform.",
-      "category": "Webtoon",
-      "source": "Webtoon Creator News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXy1aLURoRG9FZlhiWXZwRW1tWi1TN3FxclZaM3BYRElOd19BdDg5THdDdkRFejFhX1A0ZFJrbW5rVFotTDc2N0s1S2thSllIaDNHbUtBSEdOU0lnckhpV2NGZWNYV0hrQnZmaGFTcVYzb2JyUnFZeXR3QVNSdXJQZE1aOWc5OU9ab3hqLWx4NS1aWXlQUlFLYWQxOHlSbHByeFpXb3Bjbw?oc=5",
-      "published": "2026-12-02T11:56:02.000Z",
-      "image": "",
-      "sourceTitle": "WEBTOON CANVAS is Bringing Comics from Around the World to Global Readers - The Outerhaven"
-    },
-    {
-      "id": "89489f3d4a1f544c",
-      "headline": "Blue Box live-action film officially announced; Japanese romance manga to release on THIS date - Business Upturn",
-      "summary": "A live-action film adaptation of the Japanese romance manga Blue Box has been officially announced, with a theatrical release date confirmed.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMElod3RXWXk1ak14Qm9lelhrZGtCMExHNmUwc1JIOG9aYXo5M0J2dGtNTFJUMFhkQkVWWm5lZXY2Q25oQm44cjhueGVnWG16blZqVW95VlFuWmJqUjhQeGhUb2xXTWFvRV9xWmxGUks2Ti00WFlYcDFBbjZzN2Q0R3htRE51OU1XeXNCaXNLTFJqeExIUGlLTElZYzBrVktkbEZ0aFE4a3Jra1dVT2tiV0VwNW54Rkt4RDhBNXU1MFdqUVo3dXNtTXpaSFZnSUlUUS1rLTlR?oc=5",
-      "published": "2026-12-02T09:45:43.000Z",
-      "image": "",
-      "sourceTitle": "Blue Box live-action film officially announced; Japanese romance manga to release on THIS date - Business Upturn"
-    },
-    {
-      "id": "90c99a5df5476867",
-      "headline": "Manga &#039;Sousou no Frieren&#039; Resumes in 2027",
-      "summary": "Frieren: Beyond Journey's End will resume serialization in Weekly Shounen Sunday magazine during 2027, according to an announcement from the creators.",
-      "category": "Manga",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75008258?_location=rss",
-      "published": "2026-12-01T23:50:13.000Z",
-      "image": "",
-      "sourceTitle": "Manga &#039;Sousou no Frieren&#039; Resumes in 2027"
-    },
-    {
-      "id": "a5a0c4f9ede854a5",
-      "headline": "Marvel and DC Both Created the Exact Same Superteams In the ’80s and It Will Always Be Weird It Happened Twice - ComicBo",
-      "summary": "During the 1980s, Marvel and DC independently created nearly identical superhero teams, a coincidence that remains notable in comic book history.",
-      "category": "Western",
-      "source": "Marvel DC News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOb1NqajNKQkhuZHV1V1JpakdUT20wSnp1emc1OVBQS1FqeFpoS2p5VUJLNTlvTldtM1RhTHRaanZ5bXhRaFJHM0ZsakVVLTJKQVV1aFE5a1RqemhwdW4zSUNPWjU4bTJKN2J4czBQREpwLUlsR25QWHpVSDY0TTl5bWZQWk1BaWdQckRreTJzaEhNcTdSYlVqa3F3eTVPQmg1Y0RLQU9YSlN1d1JGV1plblBYRHhsT1JVWXJrMXNPai1QeVJWdWZjWGh0RnNLQTVCNV9fTmJGVUw2YlVKMDRDSQ?oc=5",
-      "published": "2026-12-01T22:31:00.000Z",
-      "image": "",
-      "sourceTitle": "Marvel and DC Both Created the Exact Same Superteams In the ’80s and It Will Always Be Weird It Happened Twice - ComicBook.com"
-    },
-    {
-      "id": "f71b898b7aa44a8b",
-      "headline": "Comments | #001 | Radio Outbreak - Kentaro Mikashima - MANGA Plus by SHUEISHA",
-      "summary": "Kentaro Mikashima's new series debuts on MANGA Plus by SHUEISHA, with reader comments now available for the first installment.",
-      "category": "Manga",
-      "source": "Manga Plus News",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tLWpLekVwN2Q4dHJyZm0zczNaSUxwQWJ0U0g2VE1FTTNneW13b0RoY21uZ2RQNWM3amxBU3hXbVRqN3dDYWxsUXNGbjA2ZjIwZWRBQmNjdU0tTlluV3c?oc=5",
-      "published": "2026-12-01T22:22:29.000Z",
-      "image": "",
-      "sourceTitle": "Comments | #001 | Radio Outbreak - Kentaro Mikashima - MANGA Plus by SHUEISHA"
-    },
-    {
-      "id": "8b45eaf3644a82b5",
-      "headline": "10 Best Far Side Comics That Will Make You Feel Old, Ranked",
-      "summary": "Comic Book Resources ranks the most memorable Far Side strips, noting how the classic comic series can evoke nostalgia and reflect on the passage of time.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-far-side-comics-that-will-make-you-feel-old/",
-      "published": "2026-12-02T11:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/03/10-best-far-side-comics-that-will-make-you-feel-old-ranked.jpg",
-      "sourceTitle": "10 Best Far Side Comics That Will Make You Feel Old, Ranked"
-    },
-    {
-      "id": "62609dda1e6067dc",
-      "headline": "&#039;Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season&#039; Reveals Additional Cast, Theme Songs, Main Pr",
-      "summary": "The official website for Spice and Wolf's second season has unveiled additional cast members, theme songs, and a main promotional video based on Isuna Hasekura's source material.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75010071?_location=rss",
-      "published": "2026-12-02T10:31:05.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796207198-cdbc4c43c6f154060f079774bc4365e2.jpeg",
-      "sourceTitle": "&#039;Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season&#039; Reveals Additional Cast, Theme Songs, Main Promo"
-    },
-    {
-      "id": "6c6d70f85e23b77e",
-      "headline": "Reincarnation in the Game World Dan-Katsu Anime's New Video Unveils More Cast & Staff, January 9 Debut",
-      "summary": "A new anime adaptation centered on reincarnation in a game world has revealed additional cast and staff members. The series is scheduled to premiere on January 9.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-02/reincarnation-in-the-game-world-dan-katsu-anime-new-video-unveils-more-cast-and-staff-january-9-/.244399",
-      "published": "2026-12-02T10:18:12.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGF/youtube/LLWWHSvOb1k.jpg",
-      "sourceTitle": "Reincarnation in the Game World Dan-Katsu Anime's New Video Unveils More Cast & Staff, January 9 Debut"
-    },
-    {
-      "id": "281791469365529b",
-      "headline": "&#039;Gensou Suikoden&#039; Unveils Supporting Cast",
-      "summary": "The anime adaptation of Konami's Suikoden fantasy RPG has revealed its supporting cast following its October premiere across multiple Japanese broadcasters.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75010033?_location=rss",
-      "published": "2026-12-02T10:14:07.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796206380-8b83fc2686e9e8e19d912c7edfa8f351.jpeg",
-      "sourceTitle": "&#039;Gensou Suikoden&#039; Unveils Supporting Cast"
-    },
-    {
-      "id": "017c9b1ce9cd4b2d",
-      "headline": "&#039;Game Sekai Tensei \"Dankatsu\"&#039; Reveals Additional Cast, Staff, Main Promo",
-      "summary": "The official website for the isekai anime \"Game Sekai Tensei Dankatsu\" has announced additional voice cast members and staff, along with releasing a new promotional video.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75009932?_location=rss",
-      "published": "2026-12-02T09:35:40.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796203988-7ef1ac80f381985b773d94fd239ac70d.jpeg",
-      "sourceTitle": "&#039;Game Sekai Tensei \"Dankatsu\"&#039; Reveals Additional Cast, Staff, Main Promo"
-    },
-    {
-      "id": "5fea27819a9b4f6d",
-      "headline": "Yurayura Q TV Anime's Teaser Reveals Cast, Staff, April 2027 Debut",
-      "summary": "Studio Elle is producing a new anime titled Yurayura Q, set to premiere in April 2027. The cast includes voice actors Riko Akechi and Katsumi Fukuhara.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-02/yurayura-q-tv-anime-teaser-reveals-cast-staff-april-2027-debut/.244398",
-      "published": "2026-12-02T09:18:12.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGJ/cms/news.10/244398/yura.webp",
-      "sourceTitle": "Yurayura Q TV Anime's Teaser Reveals Cast, Staff, April 2027 Debut"
-    },
-    {
-      "id": "06a9ebb753dfac68",
-      "headline": "Crunchyroll Brings 60 Plus Manga Titles to India - cwibc.co.id",
-      "summary": "Crunchyroll has expanded its manga library in India, making over 60 titles available to readers in the region.",
-      "category": "Industry",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITVJvRkdHLV9Oc2w0Ukh4ZjRRZkxGdEpHbHBuVk12eTYwd1Y1NnlKbndVYmZPRG5hYU5yTzhXZ0tLcm1CZE9Na1hIZHR3bWRnR0pFTjZDeHNsRmZBYzV1SVhoSUl3UGs?oc=5",
-      "published": "2026-12-02T08:38:59.000Z",
-      "image": "",
-      "sourceTitle": "Crunchyroll Brings 60 Plus Manga Titles to India - cwibc.co.id"
-    },
-    {
-      "id": "b62eec7063d04dbb",
-      "headline": "&#039;Yurayura Q&#039; Reveals Main Cast, Staff, Teaser Promo for Spring 2027",
-      "summary": "The supernatural comedy manga Yurayura Q will receive a television anime adaptation premiering in April 2027. The official website has unveiled the main cast, staff, and promotional materials ahead of the TBS broadcast.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75009740?_location=rss",
-      "published": "2026-12-02T08:30:13.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796200165-6085d6628826a99705ee80f60716f62d.jpeg",
-      "sourceTitle": "&#039;Yurayura Q&#039; Reveals Main Cast, Staff, Teaser Promo for Spring 2027"
     }
   ]
 }
