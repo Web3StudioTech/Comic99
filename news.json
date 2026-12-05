@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-04T21:23:47.114Z",
+  "updated": "2026-12-05T08:54:59.390Z",
   "skipped": [
+    "812b4152b6b620c8",
+    "00913fc8775c23e5",
+    "a27d2498a08c7cfa",
     "6a353d61d57aba2e",
     "2f749503b2ed68d6",
     "01d0d07e078f7d3c",
@@ -153,6 +156,138 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "f37909ae971d6942",
+      "headline": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
+      "summary": "The Independent Manga Alliance plans to crowdfund a release of Shuho Sato's \"Give My Regards to Black Jack\" manga, with the campaign set to begin in early 2027.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485",
+      "published": "2026-12-05T08:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD7/cms/news.10/244485/gmrtbj-cnf.png.jpg",
+      "sourceTitle": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga"
+    },
+    {
+      "id": "219ab7b5c3ce5d9d",
+      "headline": "Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga",
+      "summary": "Manga Mavericks has acquired licensing rights to two manga series: Mata Yuki's culinary-themed work and Ohtori's supernatural comedy. Both titles will launch digitally in early 2027.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-05/manga-mavericks-licenses-mata-yuki-food-on-the-frontier-ohtori-master-soushen-the-spirit-medium-/.244484",
+      "published": "2026-12-05T07:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9I/cms/news.10/244484/food-on-the-frontier-cover-front.png.jpg",
+      "sourceTitle": "Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga"
+    },
+    {
+      "id": "672b2bda939ed244",
+      "headline": "HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027",
+      "summary": "HIDIVE will stream Wit Studio's original anime LONA and the third season of The Dangers in My Heart across multiple English-speaking regions beginning spring 2027.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483",
+      "published": "2026-12-05T05:50:32.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/news.10/244483/lona-jpn-teaserart-2000x3000.jpg",
+      "sourceTitle": "HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027"
+    },
+    {
+      "id": "642fc884eab3c633",
+      "headline": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing",
+      "summary": "A character from Star Detective Precure is featured in Street Fighter 6's posing mode, following a previous appearance by another character from the series.",
+      "category": "Cosplay",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475",
+      "published": "2026-12-05T04:59:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7E/youtube/BFgw9QV2GSE.jpg",
+      "sourceTitle": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing"
+    },
+    {
+      "id": "84518f9cf05244d8",
+      "headline": "7 Long-Running Anime Series That Are Unwatchable Today",
+      "summary": "Several acclaimed anime series present viewing difficulties for modern audiences, despite their historical significance in the medium.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/long-running-anime-series-unwatchable-today/",
+      "published": "2026-12-05T04:45:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/naruto-as-a-robot-during-one-of-many-filler-episodes-in-naruto_-shippuden-1.jpg",
+      "sourceTitle": "7 Long-Running Anime Series That Are Unwatchable Today"
+    },
+    {
+      "id": "bffb7daff9729739",
+      "headline": "10 Best Calvin and Hobbes Comics Featuring Moe, Ranked",
+      "summary": "A ranking of the top Calvin and Hobbes comics showcasing the titular character's interactions with his school bully Moe, highlighting how physical comedy drives humor throughout the strip.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-calvin-and-hobbes-comics-featuring-moe-ranked/",
+      "published": "2026-12-05T04:30:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/11/10-best-calvin-and-hobbes-comics-featuring-moe-ranked.jpg",
+      "sourceTitle": "10 Best Calvin and Hobbes Comics Featuring Moe, Ranked"
+    },
+    {
+      "id": "97d1db092e657101",
+      "headline": "6 Near-Perfect Hard Fantasy Shows Nobody Remembers",
+      "summary": "Several fantasy television series with devoted followings, including Warrior Nun and Atlantis, gained critical acclaim but struggled to maintain viewership and faded from public consciousness.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-forgotten-hard-fantasy-shows-list/",
+      "published": "2026-12-05T04:30:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/kristina-tonteri-young-in-armor-from-warrior-nun.jpg",
+      "sourceTitle": "6 Near-Perfect Hard Fantasy Shows Nobody Remembers"
+    },
+    {
+      "id": "4419bb60695452e6",
+      "headline": "Suikoden: The Anime ‒ Episodes 8-9",
+      "summary": "The Suikoden anime continues with episodes 8-9, featuring voice actor Takaya Kuroda in a supporting role as a fantasy character who befriends protagonist Riliu.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458",
+      "published": "2026-12-05T01:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/244458/suikoden89.png.jpg",
+      "sourceTitle": "Suikoden: The Anime ‒ Episodes 8-9"
+    },
+    {
+      "id": "471fb0e13ab6193e",
+      "headline": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1",
+      "summary": "Capcom's Street Fighter: Duel mobile RPG will shut down globally on March 1, less than three years after its November 2020 launch.",
+      "category": "Other",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344",
+      "published": "2026-12-05T01:21:45.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA0/cms/news.10/244344/hycltudasaa0ueu.jpg",
+      "sourceTitle": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1"
+    },
+    {
+      "id": "ed1140b5de53700b",
+      "headline": "Halo Fest – One Week Out! | Halo - Official Site (en) - Halo Waypoint",
+      "summary": "Halo Fest is happening next week, featuring cosplay competition and celebration of the franchise. The event brings together fans and cosplayers for contests and activities.",
+      "category": "Events",
+      "source": "Cosplay Contest News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FV0Z3MGFMZC0zbzNkMzRORnBRWjFKNmZvUU56QmwxN1JyMHVtSzJtQXZmNl9jdjE0RUctd0xSMlBMbHU0VHBnUHcxUTBMbVJBRmtiVXAzd29hSXdEUU5uYmRtUjdxZXM?oc=5",
+      "published": "2026-12-04T23:45:53.000Z",
+      "image": "",
+      "sourceTitle": "Halo Fest – One Week Out! | Halo - Official Site (en) - Halo Waypoint"
+    },
+    {
+      "id": "3b7052f0098cd184",
+      "headline": "Crunchyroll Manga adds over 60 titles in India, including Naruto, One Piece, Jujutsu Kaisen and Attack on T... - Firstpo",
+      "summary": "Crunchyroll Manga has expanded its library in India with over 60 new titles, including popular series such as Naruto, One Piece, Jujutsu Kaisen, and Attack on Titan.",
+      "category": "Industry",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMXY4MG5HYnU5Vy1zSXA0Y1NFUVlCZ3J1bndNeWZsX2xvRzNxaUZjVW1MX2hnQTdlR2ZVWVExWFZZUHF4TWNtRVBINHBFRVJSY3ZIa3NUMUNCOHhWZU9WMTlTaEhpX3p6MG02N2FTb2pWRVB5dkx3UXMxeVV4REhoOGVMTU9XMmNiYy11T3dtVUNuVFgyemZtN1dBNWE2Y3ZtUjFtZHc2MUJBNDZYSDIzV21TdURvRUVkZTRxT18tYzBaaHREOUY3T0hWb0hZMWFfVVJOOTRsa08xazk2NEZwdFR6TVJGRmpWNjJxYzlUY9IB9AFBVV95cUxOSHRQOVBwOVFGeTlsQ0FvZ0dqUzhRdDA2NTdxc3dRMWhmTWlmc05Eb3B6a2ZSX0taa0RjWVAyUzgwblZiMnJFUUN2VmlRekVHSXlfNFJkdUVNZWVjTEF0OWN6eVM3Z3pMbmRfWUk1RzhCWWl0RHgwY3JLQ3RKM2l3VEU4NUtYMnZna05BLVl1ZlUyRzNUNUY2TE9hLWxzbnAzd1F3VXhxVXl1ajdnckstYWxJcER4SlZBa3pNd3AxUmktdU5JTmRjY19xRU9TWkQ2R3NjQmZPVHRjSTliZXI5TGs1bEZURmtuWURzZnlJSDI5a2t5?oc=5",
+      "published": "2026-12-04T07:45:33.000Z",
+      "image": "",
+      "sourceTitle": "Crunchyroll Manga adds over 60 titles in India, including Naruto, One Piece, Jujutsu Kaisen and Attack on T... - Firstpost"
+    },
+    {
+      "id": "8ea6c0593625ee02",
+      "headline": "PokeKon-Fest bringing Pokémon cards, anime vendors to Owensboro Jan. 16 - The Owensboro Times",
+      "summary": "PokeKon-Fest will feature Pokémon trading cards and anime merchandise vendors on January 16 in Owensboro.",
+      "category": "Events",
+      "source": "Collectible Events",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRG96TXMxaWZmbTQ1UU9CVFVMNzBKOUU0ekFveFdIaWk5VC1zX21iYnl1M2lNZ3lmYktWZTBSeGVuelM5NmZPNXlWMkVqbWpiMlFNSzlJSlNkN25zeDFvNjUza0I3ZHNQb20wRk5yeU5QcTRKWW9DUzFvRUl5RWVTQXNnWDhNUVVobWlISElUakRybWhmVTRnVWxMb3N1ek1KUEt4ZWkxMFU0U2xtak8wNkhuVFl2RHdJYkE?oc=5",
+      "published": "2026-12-04T06:13:01.000Z",
+      "image": "",
+      "sourceTitle": "PokeKon-Fest bringing Pokémon cards, anime vendors to Owensboro Jan. 16 - The Owensboro Times"
+    },
     {
       "id": "6e179f46ed3b3b24",
       "headline": "X-Men '97 and Wolverine Highlight Hasbro's Newest Marvel Legends Line",
@@ -1340,138 +1475,6 @@
       "published": "2026-12-02T08:30:13.000Z",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796200165-6085d6628826a99705ee80f60716f62d.jpeg",
       "sourceTitle": "&#039;Yurayura Q&#039; Reveals Main Cast, Staff, Teaser Promo for Spring 2027"
-    },
-    {
-      "id": "ba8bb57553667b67",
-      "headline": "Crunchyroll Manga Adds Jujutsu Kaisen, One Piece, Black Clover and More on December 7 - AnimeTV チェーン",
-      "summary": "Crunchyroll Manga expanded its digital library on December 7, adding popular titles including Jujutsu Kaisen, One Piece, and Black Clover to its platform.",
-      "category": "Manga",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUNkRmxEdGI0NGY2aWc2djNXY2tLeEtndEZScXd1QVdYZ1I2Zjlmb1RxaTFtTEtHN1I5X0xLYWFKMTk1ZWNuQ3lBWkNlZjBsWXV5QmM0WWg0ZDVxX0F3M01GNVpyaU5xUXhCMDJIaXE0aFlTdGU1SV91OFhuTEEySGlXanFBbWNlY2h6MHF4Y3NSV0JPQWNWZnhHcWp5T012NmF3Zlg2NUI2R3c?oc=5",
-      "published": "2026-12-02T07:16:06.000Z",
-      "image": "",
-      "sourceTitle": "Crunchyroll Manga Adds Jujutsu Kaisen, One Piece, Black Clover and More on December 7 - AnimeTV チェーン"
-    },
-    {
-      "id": "45a18abc84558d33",
-      "headline": "Comic Con Delhi 2026: Dates, Venue, Artists Attending & Everything Else - Travel and Leisure Asia",
-      "summary": "Comic Con Delhi is scheduled for 2026 and will feature attending artists. The event details include dates, venue information, and participant lineup.",
-      "category": "Events",
-      "source": "Asia Comic Events",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0J3aTV0REJkMVBsV0pBVG5OclRsa2cyQURhcklUYkpGOEVCR01jazJldUpVeXZiRUEtTVNzMko1V0JSZUNIRUF3ckNzUklveTdZdDQ0VmdPQk9wdjMxTGdGcmJuRTlJbnE2b0FBVlcxUm5CMkRVM2lKQXRpOFBxWTBXZm1QWXdyMVJYUFEtYmlyODRDeWJ1WWdCYjFaaDY0TGZLNtIBpAFBVV95cUxQT0J3aTV0REJkMVBsV0pBVG5OclRsa2cyQURhcklUYkpGOEVCR01jazJldUpVeXZiRUEtTVNzMko1V0JSZUNIRUF3ckNzUklveTdZdDQ0VmdPQk9wdjMxTGdGcmJuRTlJbnE2b0FBVlcxUm5CMkRVM2lKQXRpOFBxWTBXZm1QWXdyMVJYUFEtYmlyODRDeWJ1WWdCYjFaaDY0TGZLNg?oc=5",
-      "published": "2026-12-02T07:04:17.000Z",
-      "image": "",
-      "sourceTitle": "Comic Con Delhi 2026: Dates, Venue, Artists Attending & Everything Else - Travel and Leisure Asia"
-    },
-    {
-      "id": "e0e7d3c350883529",
-      "headline": "World Webtoon Festival brings hit digital comics off screen - The Korea Times",
-      "summary": "The World Webtoon Festival is bringing popular digital comics to physical spaces. The event transitions online content into real-world experiences for fans.",
-      "category": "Events",
-      "source": "Webtoon Creator News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmVFcWRlR1N3T0RZMlBBeXUwREV5YzJka1lYUEU4Yk9YV2JQUlVYN3VCTUhNYVJGYWthMkwzTE1zRFZqUnhXZWNMLTh3dVhUcHVDbjZVVTB5UWJubmsxVFNCUFRFcWZwVi0zdExudi1TZkpGUTJhZjhJZUNvZ2QteUZOOHh3ekVaMThEYkoxV0ZhRXRlRllGTGE1N3NhQTg3dlJWSGRDQmtpemFCZ1NXQW1CcXBRZlhiN0treGFPWE5LWWPSAcMBQVVfeXFMTVZlRXFkZUdTd09EWTJQQXl1MERFeWMyZGtZWFBFOGJPWFdiUFJVWDd1Qk1ITWFSRmFrYTJMM0xNc0RWalJ4V2VjTC04d3VYVHB1Q242VVUweVFibm5rMVRTQlBURXFmcFYtM3RMbnYtU2ZKRlEyYWY4SWVDb2dkLXlGTjh4d3pFWjE4RGJKMVdGYUV0ZUZZRkxhNTdzYUE4N3ZSVkhkQ0JraXphQmdTV0FtQnFwUWZYYjdLa3hhT1hOS1lj?oc=5",
-      "published": "2026-12-02T06:52:05.000Z",
-      "image": "",
-      "sourceTitle": "World Webtoon Festival brings hit digital comics off screen - The Korea Times"
-    },
-    {
-      "id": "4f6f8f102d5f2c43",
-      "headline": "Living It Up in Another World Until I Get Bored Anime's New Video Unveils Cast & Staff, January 7 Debut",
-      "summary": "The anime adaptation of \"Living It Up in Another World Until I Get Bored\" revealed its cast and staff, with an opening theme by BRIEMEN. The series debuts January 7.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-02/living-it-up-in-another-world-until-i-get-bored-anime-new-video-unveils-cast-and-staff-january-7-/.244390",
-      "published": "2026-12-02T06:37:07.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC3/encyc/A41015-1180781546.1795860575.jpg",
-      "sourceTitle": "Living It Up in Another World Until I Get Bored Anime's New Video Unveils Cast & Staff, January 7 Debut"
-    },
-    {
-      "id": "e887a146e35f980a",
-      "headline": "Blue Box Manga Gets Live-Action Film in Winter 2027",
-      "summary": "The Blue Box manga is being adapted into a live-action film releasing in winter 2027, directed by Hiroki Kazama, who previously helmed the Cherry Magic! live-action film.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-02/blue-box-manga-gets-live-action-film-in-winter-2027/.244389",
-      "published": "2026-12-02T05:56:38.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN1/cms/news.9/239547/blue-box-1.jpg",
-      "sourceTitle": "Blue Box Manga Gets Live-Action Film in Winter 2027"
-    },
-    {
-      "id": "8760c7bd89ed5810",
-      "headline": "Manga &#039;Ao no Hako&#039; Gets Live-Action Movie in Winter 2027",
-      "summary": "Kouji Miura's manga series Blue Box is receiving a live-action film adaptation, set to release in Japanese theaters during Winter 2027. Director Hiroki Kazama helms the project.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75009240?_location=rss",
-      "published": "2026-12-02T05:08:55.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796188080-4fc1c831bf92794abcb9843302ff7508.jpeg",
-      "sourceTitle": "Manga &#039;Ao no Hako&#039; Gets Live-Action Movie in Winter 2027"
-    },
-    {
-      "id": "ff0710e729a183d0",
-      "headline": "[K-Content x Spain 3] K-Webtoon Collaboration Partners Shift from Buyers to Local Creators - 아시아경제",
-      "summary": "Korean webtoon creators are increasingly partnering directly with Spanish counterparts rather than operating solely as content suppliers, marking a shift in how K-webtoon collaborations develop internationally.",
-      "category": "Industry",
-      "source": "Webtoon Creator News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41dWdvUnBtLWE2NG9OdE9EbHdNZDJkWkxXblpWbmw5M1JzZDF5WW1EVzZPdWtuWUZZX2hhSldidTZ1eUVKUkNWbXV3REZjY19mQUlkdmhQd0dqc0dWSGR5OEw5d2NpS1plZ1ZsR3hMZEhRNnZpQXc?oc=5",
-      "published": "2026-12-02T05:00:00.000Z",
-      "image": "",
-      "sourceTitle": "[K-Content x Spain 3] K-Webtoon Collaboration Partners Shift from Buyers to Local Creators - 아시아경제"
-    },
-    {
-      "id": "0e404be721f79478",
-      "headline": "Hatsune Miku Gets Cinnamon Crunch Cereal in U.S.",
-      "summary": "Hatsune Miku is now the face of a breakfast cereal available in the United States, marking a new merchandise collaboration for the virtual idol.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-01/hatsune-miku-gets-cinnamon-crunch-cereal-in-u.s/.244367",
-      "published": "2026-12-02T04:59:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFH/cms/interest.3/244367/hatsune-miku-cereal.jpeg",
-      "sourceTitle": "Hatsune Miku Gets Cinnamon Crunch Cereal in U.S."
-    },
-    {
-      "id": "8586370ff2238bed",
-      "headline": "One Piece Chapter 1201 Release Date, Time & Where to Read - Yahoo",
-      "summary": "The latest installment in the ongoing One Piece manga series is approaching release. Information regarding its availability and timing has been published.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeU9UTndlZTg2OFREdUpwX0xNVExJVUNuQlAxalpVODlRbVY3d29iZ3BZS3d2NUJmcW9LWUg0NmxpcC1oVWFZN3ZVc091RXhnamlGbE00WFRnQ29ib3hXejBQRDhzdTB4YTAwcEZoUFJZZGJ3WmNWNmVsYXhhQkNISS1wYVJEaldycGd4NkNWYU9LbXVZQ3l6cQ?oc=5",
-      "published": "2026-12-02T04:48:00.000Z",
-      "image": "",
-      "sourceTitle": "One Piece Chapter 1201 Release Date, Time & Where to Read - Yahoo"
-    },
-    {
-      "id": "1b43f5e2a446463e",
-      "headline": "Final Fantasy Meets Persona in New Turn-Based RPG Coming to Steam",
-      "summary": "A new turn-based RPG blending mechanics from both franchises will arrive on Steam in 2027.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/final-fantasy-meets-persona-new-turn-based-rpg-steam/",
-      "published": "2026-12-02T04:45:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/forge-of-the-fae.jpg",
-      "sourceTitle": "Final Fantasy Meets Persona in New Turn-Based RPG Coming to Steam"
-    },
-    {
-      "id": "7bd6a32e4feda56a",
-      "headline": "&#039;Isekai Douraku ni Akitara&#039; Unveils Main Cast, Staff, Opening Theme, First Promo",
-      "summary": "The official website for the light novel adaptation has unveiled its main cast, staff, opening theme, and promotional video ahead of its television premiere.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75009103?_location=rss",
-      "published": "2026-12-02T04:23:31.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796185326-82c1f2d78df20b0fec494c0dcb9482ae.jpeg",
-      "sourceTitle": "&#039;Isekai Douraku ni Akitara&#039; Unveils Main Cast, Staff, Opening Theme, First Promo"
-    },
-    {
-      "id": "2ee1ba0c828140c1",
-      "headline": "One Piece Chapter 1201 Spoilers & Manga Plot Leaks - Yahoo",
-      "summary": "Spoilers and plot leaks for the latest One Piece manga installment have surfaced online, revealing developments in the ongoing story arc.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHllV3g0aDhHUzNNajItYUZKbmtkVmhBVVh2OXUzR3dTY0RfZmZRQzFaMzBLZkF5NXNwc09fc29uTzhPUE12b29PT1lGNG9HM2VaRnh2cWtPWmpWaUlmU0pfV0ZqVk1zWjRzRjFrTUxvU3hlMVdPamNoRjR0T1F0NFhhNlBtWkFXRGNDWXpzX0x2WW0wcF9oWWJ3?oc=5",
-      "published": "2026-12-02T03:52:28.000Z",
-      "image": "",
-      "sourceTitle": "One Piece Chapter 1201 Spoilers & Manga Plot Leaks - Yahoo"
     }
   ]
 }
