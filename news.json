@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-05T21:10:07.684Z",
+  "updated": "2026-12-06T08:41:11.783Z",
   "skipped": [
+    "715d9f097d3c69ce",
+    "8ec0215b98c97fc4",
+    "510c11e1133327bb",
+    "9cb6fa156dd4f55e",
     "e2805dbc3dfe07cd",
     "ee7f251826bd6d59",
     "58f7e4f6460320d4",
@@ -159,6 +163,127 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "a634f3f6ac5ede55",
+      "headline": "Kemono Jihen Manga Ends in 2 Chapters",
+      "summary": "The Kemono Jihen manga series will conclude with just two remaining chapters. The work originally began serialization in December 2016.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-06/kemono-jihen-manga-ends-in-2-chapters/.244508",
+      "published": "2026-12-06T08:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH6/cms/news.5/182181/kemonojihen.jpg",
+      "sourceTitle": "Kemono Jihen Manga Ends in 2 Chapters"
+    },
+    {
+      "id": "fc8a803f14345743",
+      "headline": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season",
+      "summary": "The One Piece spinoff anime centered on Chopper has been greenlit for a second season, following its debut earlier this year.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517",
+      "published": "2026-12-06T05:50:59.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/cms/news.10/244517/choppers-s2.jfif.jpeg",
+      "sourceTitle": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season"
+    },
+    {
+      "id": "bad98ef986ea0abb",
+      "headline": "Look Stylish in Sailor Moon's New Global Apparel Brand",
+      "summary": "A new apparel brand featuring Sailor Moon designs has launched globally, offering fashion items inspired by the iconic magical girl series.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-05/look-stylish-in-sailor-moon-new-global-apparel-brand/.244482",
+      "published": "2026-12-06T04:59:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/youtube/9et0Pm-Nn40.jpg",
+      "sourceTitle": "Look Stylish in Sailor Moon's New Global Apparel Brand"
+    },
+    {
+      "id": "caadbce03f3943be",
+      "headline": "7 Strongest Anime Weapons Wielded by Heroes, Ranked",
+      "summary": "Comic Book Resources ranks seven of anime's most formidable armaments specifically carried by protagonists, examining their strength and significance throughout their respective series.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/strongest-anime-weapons-wielded-by-heroes/",
+      "published": "2026-12-06T04:45:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/screenshot-2026-07-20-at-01-50-45-diamond_tessaiga-webp-webp-image-985-x-739-pixels-1.jpg",
+      "sourceTitle": "7 Strongest Anime Weapons Wielded by Heroes, Ranked"
+    },
+    {
+      "id": "1f3a5b69fa529034",
+      "headline": "Every Spider-Man Movie Suit, Ranked By Comic Accuracy",
+      "summary": "A ranking examines how Spider-Man's live-action film costumes compare to their comic book counterparts over nearly 25 years.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/most-accurate-spider-man-movie-costumes-list/",
+      "published": "2026-12-06T04:40:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/spiderman-no-way-home.jpg",
+      "sourceTitle": "Every Spider-Man Movie Suit, Ranked By Comic Accuracy"
+    },
+    {
+      "id": "8b58874f934dfe04",
+      "headline": "Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube",
+      "summary": "A Free Fire anime series launches in April 2027 and will be available globally on YouTube at no cost.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-05/free-fire-daybreak-anime-will-stream-worldwide-for-free-on-youtube/.244516",
+      "published": "2026-12-06T04:30:59.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIK/encyc/A32730-1012176973.1785063174.jpg",
+      "sourceTitle": "Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube"
+    },
+    {
+      "id": "c12d162ce4f372fc",
+      "headline": "10 Smartest Calvin and Hobbes Comic Strips, Ranked",
+      "summary": "Comic Book Resources highlights the most intellectually engaging strips from Bill Watterson's beloved series, recognizing certain installments as particularly standout examples of the strip's wit and intelligence.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/smartest-calvin-and-hobbes-comic-strips-ranked/",
+      "published": "2026-12-06T04:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/11/10-smartest-calvin-and-hobbes-comic-strips-ranked.jpg",
+      "sourceTitle": "10 Smartest Calvin and Hobbes Comic Strips, Ranked"
+    },
+    {
+      "id": "d1758d130619fba4",
+      "headline": "&#039;Maiden Blood&#039; Reveals Additional Cast, First Promo for Spring 2027",
+      "summary": "The original anime Maiden Blood has announced additional cast members and released its first promotional video ahead of its April 2027 debut on the Animeism block. Voice actor Hina Kino joins the cast.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75024872?_location=rss",
+      "published": "2026-12-06T04:09:58.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796529865-f9cf13a25cfc7c481857f6208bbebc5b.jpeg",
+      "sourceTitle": "&#039;Maiden Blood&#039; Reveals Additional Cast, First Promo for Spring 2027"
+    },
+    {
+      "id": "9b32cf20eb7d5ba0",
+      "headline": "Maiden Blood Original Anime Reveals April Debut, More Cast in Video",
+      "summary": "The original anime Maiden Blood will premiere in April, with voice actors Hina Kino, Ami Koshimizu, and Kenta Miyake joining the cast.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515",
+      "published": "2026-12-06T04:03:58.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLB/youtube/BSFxwJIJjIM.jpg",
+      "sourceTitle": "Maiden Blood Original Anime Reveals April Debut, More Cast in Video"
+    },
+    {
+      "id": "2258abbb99dd8b70",
+      "headline": "10 Forgotten Anime Masterpieces That Deserve Jujutsu Kaisen-Level Hype - Comic Book Resources",
+      "summary": "Comic Book Resources highlights overlooked anime series that merit greater recognition and audience engagement similar to the current popularity surrounding Jujutsu Kaisen.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMnFkeTJNTC1lQlFRbWVGRFU1ZGlHblByS3F1YW5UYUZfYS1GOTY0RnNteS1wTjZtelNoX1ppUmFGQ1hSaVBOdzctZ001QkFpWUhHa1kzOWhaRzcwTHhOOUdVaE11amxtTzNVRXctNFJhQnNILUtydHZwRHFJSW9WZw?oc=5",
+      "published": "2026-12-06T01:45:00.000Z",
+      "image": "",
+      "sourceTitle": "10 Forgotten Anime Masterpieces That Deserve Jujutsu Kaisen-Level Hype - Comic Book Resources"
+    },
+    {
+      "id": "0435ced14e40da1a",
+      "headline": "Naruto’s Sequel Just Proved Every Hater Wrong With Massive 2026 Shonen Jump Record - ScreenRant",
+      "summary": "Boruto has achieved a significant publishing milestone within Shonen Jump in 2026, addressing previous criticism about the sequel series.",
+      "category": "Manga",
+      "source": "Naruto Boruto News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rQV9GUjdXWW9LckJ6VktWbVRjZUZyNTlfaEI3Vnk4bUMwVDQ4RkxJTHdCbFV6R0ljWEJxSE9IME8wcDdydGFSOHJYbms1N0VIUDkyQzItSDRTMFhFNlg5eGhrNU9LaVROZkVXNXJn?oc=5",
+      "published": "2026-12-05T20:30:18.000Z",
+      "image": "",
+      "sourceTitle": "Naruto’s Sequel Just Proved Every Hater Wrong With Massive 2026 Shonen Jump Record - ScreenRant"
+    },
     {
       "id": "7738c36fb0308b13",
       "headline": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown",
@@ -1357,127 +1482,6 @@
       "published": "2026-12-02T18:06:32.000Z",
       "image": "",
       "sourceTitle": "Video: \"The One Piece\" - Official Trailer - Netflix - TheFutonCritic.com"
-    },
-    {
-      "id": "67bd767b042ea45d",
-      "headline": "Absolute Batman & Joker: Laugh Riot: New Report Offers Status Update - Bleeding Cool News",
-      "summary": "A new update has emerged regarding DC's upcoming Absolute Batman and Joker: Laugh Riot project, offering fresh details on its development status.",
-      "category": "Western",
-      "source": "Marvel DC News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0lxMnl0VE1FRkZzd25PZUstN0gwUFY3aTZicDBPNEhldVEyZUI5RkUyY1Ayc2w1bzQtdi1icmdJSVVGdFpKSUtjaXNEbGtDN3lWbjJfZkxNQXlZWHFKdjM2TXNYV05YSHZsUDFrTXFpaEtYSlpqSWJMQ2lFS1lHQ2hCRTZEX2FSbktoUTVBaEQwRGpJbWZCQg?oc=5",
-      "published": "2026-12-02T17:37:10.000Z",
-      "image": "",
-      "sourceTitle": "Absolute Batman & Joker: Laugh Riot: New Report Offers Status Update - Bleeding Cool News"
-    },
-    {
-      "id": "4bee4434293c36b5",
-      "headline": "The One Piece remake hits Netflix on 4 February 2027 - Tbreak UAE",
-      "summary": "Netflix will premiere a live-action adaptation of One Piece on February 4, 2027.",
-      "category": "Adaptation",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yTkVmcXVNR3hLVmhCWHdCb25MZjBVQ24xYWhrUE5GQW00MUludGdycGhSZFc5bnRDb3FGWlk0MHNjSW4xU2Mxc1d2bU05SFhOeVhyY2NIVlRsX1dUcXphajhYY01oSklGM2JrVA?oc=5",
-      "published": "2026-12-02T17:05:13.000Z",
-      "image": "",
-      "sourceTitle": "The One Piece remake hits Netflix on 4 February 2027 - Tbreak UAE"
-    },
-    {
-      "id": "2c220e1f8fded2fa",
-      "headline": "Fire Emblem: Fortune's Weave Game Review",
-      "summary": "A Fire Emblem strategy game receives a mixed review, with the critic noting it executes its mechanics competently but fails to generate engagement or enjoyment.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/game/nintendo-switch-2/fire-emblem/fortune-weave/.243637",
-      "published": "2026-12-02T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/game-review/243637/fortune-s-weave-header-image.jpg",
-      "sourceTitle": "Fire Emblem: Fortune's Weave Game Review"
-    },
-    {
-      "id": "8a27ac70757a7ded",
-      "headline": "#I'm Looking For a Zombie ‒ Episode 8",
-      "summary": "The eighth episode of \"I'm Looking For a Zombie\" balances simplicity with emotional warmth, delivering a touching installment in the series.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-8/.244343",
-      "published": "2026-12-02T16:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGE/cms/episode-review.5/244343/vlcsnap-2026-11-30-17h17m03s757.png.jpg",
-      "sourceTitle": "#I'm Looking For a Zombie ‒ Episode 8"
-    },
-    {
-      "id": "2c2e8c5fa29e92c0",
-      "headline": "&#039;Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta&#039; Author Begins New Light Novel",
-      "summary": "Takata, author of a popular romance comedy light novel, has announced a new work titled Kao mo Seikaku Moii Kimi through Kadokawa's Sneaker Bunko label.",
-      "category": "Manga",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75011005?_location=rss",
-      "published": "2026-12-02T16:27:12.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796228406-0e6130678223483e4b8bb4c87d06f111.jpeg",
-      "sourceTitle": "&#039;Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta&#039; Author Begins New Light Novel"
-    },
-    {
-      "id": "324e1d9ffbff902c",
-      "headline": "Girl Crush TV Anime Unveils Main Staff at Pine Jam",
-      "summary": "Pine Jam studio has announced the production staff for a K-pop-themed anime series, with director Ayumu Uwano and writer Nanami Higuchi leading the project.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-02/girl-crush-tv-anime-unveils-main-staff-at-pine-jam/.244413",
-      "published": "2026-12-02T15:56:54.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/cms/news.10/244413/00000001-2.jpg",
-      "sourceTitle": "Girl Crush TV Anime Unveils Main Staff at Pine Jam"
-    },
-    {
-      "id": "464a22559ca52110",
-      "headline": "The One Piece Anime Remake's Trailer Confirms Return of More Voices, February 4 Global Debut",
-      "summary": "A remake of the beloved pirate series is set to premiere globally on February 4, retaining the original Japanese voice actors for core characters including Zoro, Nami, Usopp, Sanji, and Shanks.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410",
-      "published": "2026-12-02T15:31:07.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/cms/news.10/244410/934352940-1624927842996096-1318137632240790216-n.jpg",
-      "sourceTitle": "The One Piece Anime Remake's Trailer Confirms Return of More Voices, February 4 Global Debut"
-    },
-    {
-      "id": "dd65d886e5041006",
-      "headline": "‘One Piece’ Netflix Anime Remake Sets Release Date; Unveils Trailer - Deadline",
-      "summary": "Netflix has announced a release date and shared a trailer for its upcoming anime adaptation of One Piece, the popular manga series.",
-      "category": "Adaptation",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFp6U3Z3NnBPMUUycUlUQ2RzZzFWdWUtbEJVTkxyOGowdXhCYkNZTHRNQlZjNTMxd3Y2UEtOSUROR29pckt0bXdqUC1Ca005VHpUWE1PODFHSHFBS1JoM1dsQVloamVkdUNDTHlVMHRQamtiOGRCMG1TcEhUMjhFM2FaVW10UVFlNUVjag?oc=5",
-      "published": "2026-12-02T15:30:00.000Z",
-      "image": "",
-      "sourceTitle": "‘One Piece’ Netflix Anime Remake Sets Release Date; Unveils Trailer - Deadline"
-    },
-    {
-      "id": "f90966c65a9ea277",
-      "headline": "&#039;Girl Crush&#039; Announces Main Staff",
-      "summary": "TBS has revealed the main creative team for the television adaptation of Midori Tayama's Girl Crush manga, with an official website launch providing staff details and promotional artwork.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75010774?_location=rss",
-      "published": "2026-12-02T15:21:50.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796224861-d7f7f0fb298959e3d744a04ac6e9de5e.jpeg",
-      "sourceTitle": "&#039;Girl Crush&#039; Announces Main Staff"
-    },
-    {
-      "id": "a139645dd4baa65d",
-      "headline": "Crunchyroll Manga adds 60+ titles in India on December 7 - MediaBrief",
-      "summary": "Crunchyroll Manga expanded its library across India on December 7, adding over 60 manga series to its platform.",
-      "category": "Industry",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DSTY3UzBEN3UxMlR5LUI2N1paSXhnaDlONG1CQ3NMa2hNT0gtdFRCOGliR1BTWmtmY0hBWkhmS3V2MGJ6SDZVdnNOUl9LZ09kbEwtbVhHdEpvTW9rdUdrYUpTbmVXQzQzbll0WDk1TjU4ak0?oc=5",
-      "published": "2026-12-02T14:46:30.000Z",
-      "image": "",
-      "sourceTitle": "Crunchyroll Manga adds 60+ titles in India on December 7 - MediaBrief"
-    },
-    {
-      "id": "b83d23d1315d13ff",
-      "headline": "Apothecary Diaries Anime Gets 1st Mobile Puzzle Game",
-      "summary": "A puzzle game based on the anime series Kusuriya no Hitorigoto is launching on mobile platforms in spring 2027, featuring the character Maomao.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-02/apothecary-diaries-anime-gets-1st-mobile-puzzle-game/.244378",
-      "published": "2026-12-02T14:42:15.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gSJ/youtube/llq_WJHmbk4.jpg",
-      "sourceTitle": "Apothecary Diaries Anime Gets 1st Mobile Puzzle Game"
     }
   ]
 }
