@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-08T23:56:25.545Z",
+  "updated": "2026-12-09T12:33:09.180Z",
   "skipped": [
+    "51ec85579b2d7193",
+    "e89d425bbb69b951",
+    "895745c909bdc3f8",
+    "2984d78ea7025f84",
+    "64b56cc0d5176ee9",
     "2e66be1da2182d60",
     "1487acb4d1190769",
     "c37fc3e0cfd74127",
@@ -181,6 +186,105 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "f359419ce8dfd4e3",
+      "headline": "Spider-Man: Beyond The Spider-Verse Trailer Sets All-Time Record After 3-Year Wait",
+      "summary": "A new trailer for Spider-Man: Beyond the Spider-Verse has set a record following a three-year gap since the previous film announcement.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/spider-man-beyond-the-spider-verse-trailer-view-record/",
+      "published": "2026-12-09T12:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/10/spider-man-beyond-the-spider-verse.jpg",
+      "sourceTitle": "Spider-Man: Beyond The Spider-Verse Trailer Sets All-Time Record After 3-Year Wait"
+    },
+    {
+      "id": "ec1afbe3d59662db",
+      "headline": "&#039;Shishite Ikiru SSS-kyuu Hunter&#039; Unveils Additional Staff, Opening Theme, Third Promo",
+      "summary": "The official website for the SSS-Class Revival Hunter anime has revealed additional production staff, a new key visual, the opening theme song, and a third promotional video. The series adapts a webtoon action fantasy.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75037333?_location=rss",
+      "published": "2026-12-09T10:13:40.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796811167-7595b748f68236d734737d8f2e984552.jpeg",
+      "sourceTitle": "&#039;Shishite Ikiru SSS-kyuu Hunter&#039; Unveils Additional Staff, Opening Theme, Third Promo"
+    },
+    {
+      "id": "3eb1b042bf3876df",
+      "headline": "&#039;Jirai nan desu ka? Chihara-san&#039; Reveals Supporting Cast, Theme Songs, Main Promo",
+      "summary": "The official website for the television adaptation of Ryon's manga \"Are You a Jirai Girl, Chihara-san?\" unveiled supporting cast members, theme songs, and a main promotional video this week.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75037239?_location=rss",
+      "published": "2026-12-09T09:27:58.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796808365-32533b5213fb52a45246a9866796209b.jpeg",
+      "sourceTitle": "&#039;Jirai nan desu ka? Chihara-san&#039; Reveals Supporting Cast, Theme Songs, Main Promo"
+    },
+    {
+      "id": "fdfdd07130e539b1",
+      "headline": "Original TV Anime &#039;Shirobako&#039; Gets Live-Action Movie in Spring 2027",
+      "summary": "Toei Video announced a live-action film adaptation of P.A. Works' original anime Shirobako, set to release in Japanese theaters during Spring 2027.",
+      "category": "Adaptation",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75037109?_location=rss",
+      "published": "2026-12-09T07:54:09.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796802778-ba21e37e9fb54ed4b635a2baec393add.jpeg",
+      "sourceTitle": "Original TV Anime &#039;Shirobako&#039; Gets Live-Action Movie in Spring 2027"
+    },
+    {
+      "id": "db667c917a77a8bd",
+      "headline": "&#039;Cheat Fuyo&#039; Announces Additional Cast",
+      "summary": "The official social media account for the isekai fantasy series has revealed additional voice cast members for its upcoming adaptation.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75037045?_location=rss",
+      "published": "2026-12-09T07:10:41.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796800209-38670e1c2632c452c886f65bed254537.jpeg",
+      "sourceTitle": "&#039;Cheat Fuyo&#039; Announces Additional Cast"
+    },
+    {
+      "id": "34c49b420f86d01b",
+      "headline": "Made in Abyss, Gushing over Magical Girls and Akagi Get New Merchandise at Comiket 109 - news.anibu.jp",
+      "summary": "Three anime series—Made in Abyss, Gushing over Magical Girls, and Akagi—are receiving new merchandise offerings at Comiket 109.",
+      "category": "Events",
+      "source": "Comiket News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82NGcwZkEtZFJmNWZwdFJpbW1sTFNOVDFyLXMxZU5fcDFFZVc1VGV5a3ZXQ1l2Y1E3WUg3OEU2UEhfMUtwTmVTQUJWa0haVHlzb1d6Vg?oc=5",
+      "published": "2026-12-09T05:00:37.000Z",
+      "image": "",
+      "sourceTitle": "Made in Abyss, Gushing over Magical Girls and Akagi Get New Merchandise at Comiket 109 - news.anibu.jp"
+    },
+    {
+      "id": "d30cdc0009d86d69",
+      "headline": "Fans bring 50-year-old Korean robot hero Kangtau back to life in museum exhibition - The Korea Times",
+      "summary": "A museum exhibition has revived interest in Kangtau, a Korean robot character from five decades ago, through fan engagement and display.",
+      "category": "Other",
+      "source": "Manhwa News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTzltQnhaME43ajJFMHBkTWZVVlJ4VWZEeDIzeE1wbWFtVkFNWkpsZWtaczN3YTZfZlBoZ19BY1pQWXpCci1YVW1UazhpcWNfTXVrVGtNTmtHdlNBS1FoNkh4eWl4TVJJWDZfeFphS19tZjdPYTRvTjY2YWlFSmdpLWFrSFo4OFBCbk83Ni1kdDJFMmd3blJvaHNxQjY0MlN1d0xqaWppMWVaT3J1S3J5TTR5SW5LbUNnN2REcDhpc1VnQkJ6ank0SUphRjVZYW9Ba2ZIWU5pMjNhOTh6VXllaTlB0gHiAUFVX3lxTE9POW1CeFowTjdqMkUwcGRNZlVWUnhVZkR4MjN4TXBtYW1WQU1aSmxla1pzM3dhNl9mUGhnX0FjWlBZekJyLVhVbVRrOGlxY19NdWtUa01Oa0d2U0FLUWg2SHh5aXhNUklYNl94WmFLX21mN09hNG9ONjZhaUVKZ2ktYWtIWjg4UEJuTzc2LWR0MkUyZ3duUm9oc3FCNjQyU3V3TGppamkxZVpPcnVLcnlNNHlJbkttQ2c3ZERwOGlzVWdCQnpqeTRJSmFGNVlhb0FrZkhZTmkyM2E5OHpVeWVpOUE?oc=5",
+      "published": "2026-12-09T01:53:03.000Z",
+      "image": "",
+      "sourceTitle": "Fans bring 50-year-old Korean robot hero Kangtau back to life in museum exhibition - The Korea Times"
+    },
+    {
+      "id": "0e8de9909fe2f315",
+      "headline": "The movie \"Pokémon: Wild Card\" is set to be released in the summer of 2027! It tells the story of a boy in Hakata, Fukuo",
+      "summary": "Pokémon: Wild Card, arriving summer 2027, follows a young protagonist in Hakata, Fukuoka, whose life revolves around trading card battles. The film marks a new chapter for the franchise's cinematic universe.",
+      "category": "Adaptation",
+      "source": "Comiket News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3OGpVSjIzb19LV0VMRkZJU3Z1R2VBQWkwbFZsaGF3SHllZ2hZdlctM2xjWEE1bVA5eDdMNXhOVUp1Z2pQZU9WYkwxd9IBS0FVX3lxTFB3OGpVSjIzb19LV0VMRkZJU3Z1R2VBQWkwbFZsaGF3SHllZ2hZdlctM2xjWEE1bVA5eDdMNXhOVUp1Z2pQZU9WYkwxdw?oc=5",
+      "published": "2026-12-09T01:44:30.000Z",
+      "image": "",
+      "sourceTitle": "The movie \"Pokémon: Wild Card\" is set to be released in the summer of 2027! It tells the story of a boy in Hakata, Fukuoka, who spends all his time battling with Pokémon cards on the streets. - Saiga NAK"
+    },
+    {
+      "id": "fddc082755a39cf7",
+      "headline": "The One-Eyed, One Armed, One-Legged Sorcerer Anime Adaptation Announced - Final Weapon",
+      "summary": "An anime adaptation has been announced for the manga series featuring a disabled sorcerer protagonist. The project, titled Final Weapon, will bring the story to screen.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcWtzYlFyTFFLa09HcWlrLWdTaF8tc3p2b2lxd0FqeURuSXNYenBidVFTQ3kxVWR2aDFNUEdkNlozMEtsbDBaNFJMZDdBc3hhZVk4VmVGMnNBOGR2c3NqQ2xsUlgwNkFKLVg5bVJsZ3NJdXlZaU9ZUllqbUNDclhBcUVxbE9adHlPNUJHTnE4bVFyeXFvSTZleU5PQnhsMG8wRFc1eTkwQzU?oc=5",
+      "published": "2026-12-08T16:59:03.000Z",
+      "image": "",
+      "sourceTitle": "The One-Eyed, One Armed, One-Legged Sorcerer Anime Adaptation Announced - Final Weapon"
+    },
     {
       "id": "c35368b16273c3da",
       "headline": "8 Biggest Transformers From the G1 Era, Ranked by Size",
@@ -1401,105 +1505,6 @@
       "published": "2026-12-04T08:47:09.000Z",
       "image": "",
       "sourceTitle": "EVO Japan 2027 Ticket Sales and Registration Open! Venue Content Details Including a Cosplay Contest Also Revealed - Saiga NAK"
-    },
-    {
-      "id": "f37909ae971d6942",
-      "headline": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
-      "summary": "The Independent Manga Alliance plans to crowdfund a release of Shuho Sato's \"Give My Regards to Black Jack\" manga, with the campaign set to begin in early 2027.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485",
-      "published": "2026-12-05T08:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD7/cms/news.10/244485/gmrtbj-cnf.png.jpg",
-      "sourceTitle": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga"
-    },
-    {
-      "id": "219ab7b5c3ce5d9d",
-      "headline": "Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga",
-      "summary": "Manga Mavericks has acquired licensing rights to two manga series: Mata Yuki's culinary-themed work and Ohtori's supernatural comedy. Both titles will launch digitally in early 2027.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/manga-mavericks-licenses-mata-yuki-food-on-the-frontier-ohtori-master-soushen-the-spirit-medium-/.244484",
-      "published": "2026-12-05T07:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9I/cms/news.10/244484/food-on-the-frontier-cover-front.png.jpg",
-      "sourceTitle": "Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga"
-    },
-    {
-      "id": "672b2bda939ed244",
-      "headline": "HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027",
-      "summary": "HIDIVE will stream Wit Studio's original anime LONA and the third season of The Dangers in My Heart across multiple English-speaking regions beginning spring 2027.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483",
-      "published": "2026-12-05T05:50:32.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/news.10/244483/lona-jpn-teaserart-2000x3000.jpg",
-      "sourceTitle": "HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027"
-    },
-    {
-      "id": "642fc884eab3c633",
-      "headline": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing",
-      "summary": "A character from Star Detective Precure is featured in Street Fighter 6's posing mode, following a previous appearance by another character from the series.",
-      "category": "Cosplay",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475",
-      "published": "2026-12-05T04:59:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7E/youtube/BFgw9QV2GSE.jpg",
-      "sourceTitle": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing"
-    },
-    {
-      "id": "84518f9cf05244d8",
-      "headline": "7 Long-Running Anime Series That Are Unwatchable Today",
-      "summary": "Several acclaimed anime series present viewing difficulties for modern audiences, despite their historical significance in the medium.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/long-running-anime-series-unwatchable-today/",
-      "published": "2026-12-05T04:45:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/naruto-as-a-robot-during-one-of-many-filler-episodes-in-naruto_-shippuden-1.jpg",
-      "sourceTitle": "7 Long-Running Anime Series That Are Unwatchable Today"
-    },
-    {
-      "id": "bffb7daff9729739",
-      "headline": "10 Best Calvin and Hobbes Comics Featuring Moe, Ranked",
-      "summary": "A ranking of the top Calvin and Hobbes comics showcasing the titular character's interactions with his school bully Moe, highlighting how physical comedy drives humor throughout the strip.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-calvin-and-hobbes-comics-featuring-moe-ranked/",
-      "published": "2026-12-05T04:30:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/11/10-best-calvin-and-hobbes-comics-featuring-moe-ranked.jpg",
-      "sourceTitle": "10 Best Calvin and Hobbes Comics Featuring Moe, Ranked"
-    },
-    {
-      "id": "97d1db092e657101",
-      "headline": "6 Near-Perfect Hard Fantasy Shows Nobody Remembers",
-      "summary": "Several fantasy television series with devoted followings, including Warrior Nun and Atlantis, gained critical acclaim but struggled to maintain viewership and faded from public consciousness.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-forgotten-hard-fantasy-shows-list/",
-      "published": "2026-12-05T04:30:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/kristina-tonteri-young-in-armor-from-warrior-nun.jpg",
-      "sourceTitle": "6 Near-Perfect Hard Fantasy Shows Nobody Remembers"
-    },
-    {
-      "id": "4419bb60695452e6",
-      "headline": "Suikoden: The Anime ‒ Episodes 8-9",
-      "summary": "The Suikoden anime continues with episodes 8-9, featuring voice actor Takaya Kuroda in a supporting role as a fantasy character who befriends protagonist Riliu.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458",
-      "published": "2026-12-05T01:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/244458/suikoden89.png.jpg",
-      "sourceTitle": "Suikoden: The Anime ‒ Episodes 8-9"
-    },
-    {
-      "id": "471fb0e13ab6193e",
-      "headline": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1",
-      "summary": "Capcom's Street Fighter: Duel mobile RPG will shut down globally on March 1, less than three years after its November 2020 launch.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344",
-      "published": "2026-12-05T01:21:45.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA0/cms/news.10/244344/hycltudasaa0ueu.jpg",
-      "sourceTitle": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1"
     }
   ]
 }
