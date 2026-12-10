@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-10T03:58:05.389Z",
+  "updated": "2026-12-10T15:13:38.229Z",
   "skipped": [
+    "cff666c514d2838c",
+    "ee3b6b4fbe1a44a1",
+    "79ef1cab4b296843",
+    "5ab6a5e38198b0d8",
     "a38560f2dffa833d",
     "94e9b5e892278039",
     "51ec85579b2d7193",
@@ -188,6 +192,204 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "33fb687412d7ba11",
+      "headline": "Transformers Brings Back Optimus Prime's G1 Successor With New $100 Release",
+      "summary": "A new Rodimus Prime collectible priced at $100 has been announced, marking the character's return four decades after appearing in The Transformers: The Movie.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/transformers-g1-rodimus-prime-100-release/",
+      "published": "2026-12-10T15:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/transformers-rodimus-prime.jpg",
+      "sourceTitle": "Transformers Brings Back Optimus Prime's G1 Successor With New $100 Release"
+    },
+    {
+      "id": "df879375e19685cf",
+      "headline": "The Best Far Side Comics About Dating and Romance, Ranked",
+      "summary": "Gary Larson's The Far Side explores the comedic side of relationships through the cartoonist's distinctive humor, examining how love and courtship play out in his comic strip.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-far-side-comics-about-dating-and-romance-ranked/",
+      "published": "2026-12-10T15:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/the-best-far-side-comics-about-dating-and-romance.jpg",
+      "sourceTitle": "The Best Far Side Comics About Dating and Romance, Ranked"
+    },
+    {
+      "id": "a38127257da64b07",
+      "headline": "This Week in Anime - A (Visual) Novel Idea",
+      "summary": "Visual novels served as a major source material for anime before the rise of web novel adaptations in recent seasons.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-09/.244617",
+      "published": "2026-12-10T15:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/this-week-in-anime/244617/lucas-02.jpg",
+      "sourceTitle": "This Week in Anime - A (Visual) Novel Idea"
+    },
+    {
+      "id": "76e5fb528f3eb9b0",
+      "headline": "Gobble up the glory: Meet the winners of the 2026 Cleveland Turkey Trot costume contest - Fresh Water Cleveland",
+      "summary": "The 2026 Cleveland Turkey Trot featured a costume competition, with winners announced from the festive event held in Cleveland.",
+      "category": "Cosplay",
+      "source": "Cosplay Contest News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHo0dWdBSUFoREREN3c3dHcxUkduQWxXb2hmN0sweVJ2N0tHcVdZanJSbTZBUnkxZnNkU3RlbDRvYnExelhpSUdPY1lXYXF4RFBSYlJ0LVVFbmdvTXdicTFrb3g3QjBoQzVTMnNnS00xY243WEhaXzBBTms1cmRpSUlGdkxqQzN1aFEyZWhIZXp1MTF3cXBsNko0MmpNblUxRzJtcGpnZTdrTk1YeGtMVWtrZXBMU3RGYnBKNzZsdlREY1RZaDZyMnZkQjlzNmNSV0IwdjhZbnFDYTRqa1E4OA?oc=5",
+      "published": "2026-12-10T14:49:37.000Z",
+      "image": "",
+      "sourceTitle": "Gobble up the glory: Meet the winners of the 2026 Cleveland Turkey Trot costume contest - Fresh Water Cleveland"
+    },
+    {
+      "id": "957c0744b6aec49a",
+      "headline": "10 Classic Sports Anime That Are Unwatchable Today",
+      "summary": "A retrospective examines ten beloved sports anime from the past that present challenges for modern audiences seeking to watch them today.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/classic-sports-anime-unwatchable-today/",
+      "published": "2026-12-10T14:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/the-first-slam-dunk-ryota-on-the-court.jpg",
+      "sourceTitle": "10 Classic Sports Anime That Are Unwatchable Today"
+    },
+    {
+      "id": "817c125d4c65cdf9",
+      "headline": "The World's Strongest Witch ‒ Episode 10",
+      "summary": "In episode 10 of The World's Strongest Witch, protagonist Lorna finds unconventional success despite bending the rules, delivering entertainment through her resourceful approach to challenges.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-10/.244644",
+      "published": "2026-12-10T13:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC9/cms/episode-review.5/244644/world-s-strongest-witch-ep-10-review-image.jpg",
+      "sourceTitle": "The World's Strongest Witch ‒ Episode 10"
+    },
+    {
+      "id": "0405c9c022a51ca5",
+      "headline": "Godzilla Minus Zero Falls to #3, Chiikawa Anime Film to #4 in Japan",
+      "summary": "Godzilla Minus One dropped to third place at the Japanese box office, while the Chiikawa anime film claimed fourth. A live-action adaptation debuted at fifth.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/godzilla-minus-zero-falls-to-no.3-chiikawa-anime-film-to-no.4-in-japan/.244590",
+      "published": "2026-12-10T13:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g82/cms/news.9/239467/bafkreieus7mvngxcunaow4evfcbc7skdfjw4wy5w4mmtqdxj6alchyvpie.webp",
+      "sourceTitle": "Godzilla Minus Zero Falls to #3, Chiikawa Anime Film to #4 in Japan"
+    },
+    {
+      "id": "679c8fb57f40032f",
+      "headline": "Reincarnated as a Sword Season 2 ‒ Episode 11",
+      "summary": "The latest episode of Reincarnated as a Sword maintains the series' signature battle formula, with both sides evenly matched, pushing all participants to heighten their performance.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-11/.244642",
+      "published": "2026-12-10T12:33:40.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/episode-review.5/244642/raas2111.jpg",
+      "sourceTitle": "Reincarnated as a Sword Season 2 ‒ Episode 11"
+    },
+    {
+      "id": "8f9eaebb0e2213c5",
+      "headline": "Though I Am an Inept Villainess TV Anime Reveals New Opening Theme, More Cast, January 10 Debut for 2nd Part",
+      "summary": "The second season of the anime adaptation of \"Though I Am an Inept Villainess\" premieres January 10, with three new cast members joining the production alongside a newly revealed opening theme.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
+      "published": "2026-12-10T12:14:01.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFA/youtube/XSNbpXDBms0.jpg",
+      "sourceTitle": "Though I Am an Inept Villainess TV Anime Reveals New Opening Theme, More Cast, January 10 Debut for 2nd Part"
+    },
+    {
+      "id": "ecce076a2aeeb0c4",
+      "headline": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai",
+      "summary": "Toshiki Kumagai has been cast as Prince Alec in the upcoming Seven Sleeping Beauties anime, scheduled for 2027.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/seven-sleeping-beauties-anime-casts-toshiki-kumagai/.244652",
+      "published": "2026-12-10T11:46:39.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG1/cms/news.10/244652/seven.jpg",
+      "sourceTitle": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai"
+    },
+    {
+      "id": "296ace4a03c87083",
+      "headline": "&#039;Futsutsuka na Akujo dewa Gozaimasu ga Part 2&#039; Reveals Additional Cast, Opening Theme, Main Promo",
+      "summary": "The anime adaptation of \"Though I Am an Inept Villainess\" has announced additional cast members, an opening theme song, and a promotional video for its second part.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75040837?_location=rss",
+      "published": "2026-12-10T10:47:17.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796899349-78c7eda9cc1927978b662c3992deeac9.jpeg",
+      "sourceTitle": "&#039;Futsutsuka na Akujo dewa Gozaimasu ga Part 2&#039; Reveals Additional Cast, Opening Theme, Main Promo"
+    },
+    {
+      "id": "ae2fbcc793ab5740",
+      "headline": "Long Beach Comic Con 2026 Opens With Pokémon, Power Rangers and Tmnt Reunion - IMDb",
+      "summary": "Long Beach Comic Con 2026 will feature appearances from Pokémon, Power Rangers, and a TMNT reunion as part of its opening programming.",
+      "category": "Events",
+      "source": "Comic Con Events",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wTW1FNDNWVERzMnpMUEJyYl8xcHdNdlNQLUM3LVN1ZWxzQ1VuNE9wYV91RzdRWWZoRkd1MWRmMVdFbkFYcUhtN3ZKMEFnMGlmYVMyMFNTbnZpMEloNkc2NGtn?oc=5",
+      "published": "2026-12-10T09:55:05.000Z",
+      "image": "",
+      "sourceTitle": "Long Beach Comic Con 2026 Opens With Pokémon, Power Rangers and Tmnt Reunion - IMDb"
+    },
+    {
+      "id": "08e67ff820e7ba5b",
+      "headline": "&#039;Nabe ni Tama wo Ukenagara&#039; Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+      "summary": "The television adaptation of Juntarou Aoki and Shin Moriyama's manga has unveiled additional cast and staff details, along with theme songs and promotional materials.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75040710?_location=rss",
+      "published": "2026-12-10T09:33:54.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796895193-6cf8568e076c4c77b7bb5a00a0049172.jpeg",
+      "sourceTitle": "&#039;Nabe ni Tama wo Ukenagara&#039; Reveals Additional Cast, Staff, Theme Songs, Main Promo"
+    },
+    {
+      "id": "c9606e606f6601f4",
+      "headline": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation - Anime News Network",
+      "summary": "Author Midori Yūma's light novel series Maydare Tensei Monogatari is receiving an anime adaptation, according to Anime News Network.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWjJPdThSWkdBZWk2NUp2OVBPc2dvQ3h0V0JFTXE5anRPc1BBY0N5YkpCZG5rR2NOeEhMcEVzU2x3N19QeGloMDM0NEROOVpmS01MN01tOUJQMlphXzB1TmppWGNManFmbjFHZ2RNMy01QnY2b0k5d0JDRXJLN283VDFCVHZJOU03ZkxsMUJSX1dYcUhITVFFdXhqZlVCdUk2MHpYQXlhMm0wcm9EZ25jMV9jVnFxQmU3bDQ1dzNWaw?oc=5",
+      "published": "2026-12-10T07:51:26.000Z",
+      "image": "",
+      "sourceTitle": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation - Anime News Network"
+    },
+    {
+      "id": "3a932faa77d9dbf0",
+      "headline": "&#039;30-sai made Doutei dato Mahoutsukai ni Nareru Rashii&#039; Creator Begins New Manga in January 2027",
+      "summary": "Yuu Toyota, creator of the romantic comedy Cherry Magic, will launch a new manga series in January 2027, as announced via social media on November 30.",
+      "category": "Creator",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75040348?_location=rss",
+      "published": "2026-12-10T05:12:31.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796879492-fbe35335642194611b269106a3336157.jpeg",
+      "sourceTitle": "&#039;30-sai made Doutei dato Mahoutsukai ni Nareru Rashii&#039; Creator Begins New Manga in January 2027"
+    },
+    {
+      "id": "00c0d81d3cfc6f51",
+      "headline": "Tales of Reincarnation in Maydare: This World's Worst Witch Anime Adaptation Announced - Crunchyroll",
+      "summary": "Crunchyroll has announced an anime adaptation of \"Tales of Reincarnation in Maydare: This World's Worst Witch,\" bringing the fantasy series to the streaming platform.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVLRUcxVk85Ylp4eDlaQk5qclltSXVVMWxMVlZ2M3h0SUhGZVRfakQyV2dPZXZDYWU0bUZIcVM5Yzh6THIzNmExenBoMWpSRTVVYkJHajktSVI0TkZqMFVBdC0xT0UxT0hNWjJyVkJ3dzhQekhhcXRZWnRBc3YyODZ4MnVEVm02ZUFvMGUzZF9reDB6TjNEY1NXeU9JMkZwQUZOZW1EQlRtU3RacWhDX0dSY2JWLUNrTTRjMHhlM1RhQ2k4dUpMaHNMY21pMUZ4?oc=5",
+      "published": "2026-12-10T04:03:00.000Z",
+      "image": "",
+      "sourceTitle": "Tales of Reincarnation in Maydare: This World's Worst Witch Anime Adaptation Announced - Crunchyroll"
+    },
+    {
+      "id": "d3a8247976e03178",
+      "headline": "Light Novel &#039;Maydare Tensei Monogatari&#039; Receives Anime Adaptation",
+      "summary": "Kadokawa has announced an anime adaptation of Midori Yuuma's light novel about reincarnation. The announcement includes a commemorative visual by illustrator Esora Amaichi.",
+      "category": "Adaptation",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75040162?_location=rss",
+      "published": "2026-12-10T04:00:39.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796875126-ab514073c8accb1b8aaf6798464b784d.jpeg",
+      "sourceTitle": "Light Novel &#039;Maydare Tensei Monogatari&#039; Receives Anime Adaptation"
+    },
+    {
+      "id": "f31bcce09eae049b",
+      "headline": "\"Taskbar & Dragons,\" a \"Puzzle & Dragons\" spin-off, lets you play easily in the corner of your PC screen! Early Access b",
+      "summary": "A puzzle game spin-off launches into early access on Steam, designed for casual play in a compact PC window format.",
+      "category": "Industry",
+      "source": "Comiket News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDhpTjhzUWE1N0hGSXFjZWhZWVU1QTNRNU9LUGd5cmFXN25wMENrQ3RjQXM2ZGowVnhCS3g4TXhJS3k5bnVfWVViYTRUQzloaXFPLWt2VURhNkNZRUFnNzR0Q3JBN2UxWnlYYXNPZTdlc1RiSUZBNWp5TU54VE5fMW5n0gGCAUFVX3lxTE00OGlOOHNRYTU3SEZJcWNlaFlZVTVBM1E1T0tQZ3lyYVc3bnAwQ2tDdGNBczZkajBWeEJLeDhNeElLeTludV9ZVWJhNFRDOWhpcU8ta3ZVRGE2Q1lFQWc3NHRDckE3ZTFaeVhhc09lN2VzVGJJRkE1anlNTnhUTl8xbmc?oc=5",
+      "published": "2026-12-08T01:20:50.000Z",
+      "image": "",
+      "sourceTitle": "\"Taskbar & Dragons,\" a \"Puzzle & Dragons\" spin-off, lets you play easily in the corner of your PC screen! Early Access begins on Steam on December 23. - Saiga NAK"
+    },
     {
       "id": "8ec33a2ec2fb6830",
       "headline": "Comic Con Kolkata Announced, Scheduled for March 6–7, 2027 - IGN India",
@@ -1309,204 +1511,6 @@
       "published": "2026-12-06T12:48:15.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKG/youtube/zhjpTiaaC8U.jpg",
       "sourceTitle": "The Fledgling Demon Lord's Starter Shop Anime Reveals More Cast, Theme Songs, January 4 Debut"
-    },
-    {
-      "id": "f37344bae27dba57",
-      "headline": "Darkroom Streams The Piano Forest Anime Film",
-      "summary": "Darkroom has begun streaming the film adaptation of Makoto Isshiki's manga, which originally premiered in Japan in 2007.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/darkroom-streams-the-piano-forest-anime-film/.244518",
-      "published": "2026-12-06T12:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/244518/pianoforest-screenshot03.jpg",
-      "sourceTitle": "Darkroom Streams The Piano Forest Anime Film"
-    },
-    {
-      "id": "ede26913df6bd086",
-      "headline": "The Guy She Was Interested In Wasn't A Guy at All Anime Unveils Main Video, Ending Song Artist",
-      "summary": "The anime adaptation of \"The Guy She Was Interested In Wasn't A Guy at All\" has revealed its main promotional video. Otoha will perform the ending theme song for the series, which premieres January 8.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-unveils-main-video-ending-song-artist/.244522",
-      "published": "2026-12-06T11:59:10.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF7/youtube/ImHierNNwFQ.jpg",
-      "sourceTitle": "The Guy She Was Interested In Wasn't A Guy at All Anime Unveils Main Video, Ending Song Artist"
-    },
-    {
-      "id": "b4190afc100cf38c",
-      "headline": "&#039;Kininatteru Hito ga Otoko ja Nakatta&#039; Reveals Additional Staff, Ending Theme, Main Promo",
-      "summary": "A livestream event unveiled additional production staff, an ending theme, and promotional video for the television anime adaptation of Sumiko Arai's manga about romantic misunderstanding.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75025679?_location=rss",
-      "published": "2026-12-06T11:29:31.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796556504-cd307f7d8d5af34e8cacde5046492b64.jpeg",
-      "sourceTitle": "&#039;Kininatteru Hito ga Otoko ja Nakatta&#039; Reveals Additional Staff, Ending Theme, Main Promo"
-    },
-    {
-      "id": "8b2cec7c6b115e02",
-      "headline": "Jujutsu Kaisen Season 3 Has the Chance to Improve the Manga, and Its Creator Already Told Us How - IMDb",
-      "summary": "The third season of the anime adaptation has potential to refine elements from its source material, with the creator offering insight into how this could be achieved.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeWU3bXdPc0FUVmo1QXpHZ3RPbkJybXdJQkx5OVFCRTJQQnFiZFZibEpsaGxBWXVZNmNpcnpobU1Yb3dTVGJYVXcybTEtVWRpYnF4NG5SR3ZyX2ItRUtHM1pIZUUtR0k?oc=5",
-      "published": "2026-12-06T07:01:55.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Season 3 Has the Chance to Improve the Manga, and Its Creator Already Told Us How - IMDb"
-    },
-    {
-      "id": "5eee7458a85900cb",
-      "headline": "32 Best Manwha Of All Time, Ranked - Comic Book Resources",
-      "summary": "Comic Book Resources has compiled a ranked list of 32 notable Korean manhwa titles. The ranking highlights significant works within the medium's catalog.",
-      "category": "Webtoon",
-      "source": "Manhwa News",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBabHNSWlFtc3d2X2taOGljczRiYXRjNDl2NEJmUDNhX3ZmZ3Jxb0V0RVo0YUNuVWJLeXg3TlE2bG1xWklITkQ2VzM4NG40bGJ2VW9vRmhHdlpWSmRXWlUxR043NkM?oc=5",
-      "published": "2026-12-04T23:30:13.000Z",
-      "image": "",
-      "sourceTitle": "32 Best Manwha Of All Time, Ranked - Comic Book Resources"
-    },
-    {
-      "id": "d9853517f7c692a8",
-      "headline": "‘Like staring at Krypton’: Influential comic book artist Frank Miller on his first Singapore visit - The Straits Times",
-      "summary": "Renowned comic artist Frank Miller visited Singapore for the first time, describing the experience in comparison to the fictional planet Krypton.",
-      "category": "Creator",
-      "source": "Asia Comic Events",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaG1Bd3dmaFFvUDNlVzhOcE5xNGVPV3NPc1Vtb25MWGNmM0dmYjlNb1BlRklwRGVwcWtVMDUxR1dDanc5d1Q4STR6RHl5NzdsY0lCZW0xcUZhRTJhUTdWYTN5VVFMZkthUWFqUktheTFTOGxQOXVCZVJQZHRtbDVwWEkzTXlWNEpNR3RsT3lESlVGekgzR3ZlWHh4cEpsTU1raHBhSWQ2ZTJ0alNiX3FvbUxlakRzNlJVSk5QOE5nVDNTTFVPemliTUhmc2d4NVhaeVJBT09GamxIU0k?oc=5",
-      "published": "2026-12-04T02:05:00.000Z",
-      "image": "",
-      "sourceTitle": "‘Like staring at Krypton’: Influential comic book artist Frank Miller on his first Singapore visit - The Straits Times"
-    },
-    {
-      "id": "a634f3f6ac5ede55",
-      "headline": "Kemono Jihen Manga Ends in 2 Chapters",
-      "summary": "The Kemono Jihen manga series will conclude with just two remaining chapters. The work originally began serialization in December 2016.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/kemono-jihen-manga-ends-in-2-chapters/.244508",
-      "published": "2026-12-06T08:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH6/cms/news.5/182181/kemonojihen.jpg",
-      "sourceTitle": "Kemono Jihen Manga Ends in 2 Chapters"
-    },
-    {
-      "id": "fc8a803f14345743",
-      "headline": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season",
-      "summary": "The One Piece spinoff anime centered on Chopper has been greenlit for a second season, following its debut earlier this year.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517",
-      "published": "2026-12-06T05:50:59.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/cms/news.10/244517/choppers-s2.jfif.jpeg",
-      "sourceTitle": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season"
-    },
-    {
-      "id": "bad98ef986ea0abb",
-      "headline": "Look Stylish in Sailor Moon's New Global Apparel Brand",
-      "summary": "A new apparel brand featuring Sailor Moon designs has launched globally, offering fashion items inspired by the iconic magical girl series.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-05/look-stylish-in-sailor-moon-new-global-apparel-brand/.244482",
-      "published": "2026-12-06T04:59:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/youtube/9et0Pm-Nn40.jpg",
-      "sourceTitle": "Look Stylish in Sailor Moon's New Global Apparel Brand"
-    },
-    {
-      "id": "caadbce03f3943be",
-      "headline": "7 Strongest Anime Weapons Wielded by Heroes, Ranked",
-      "summary": "Comic Book Resources ranks seven of anime's most formidable armaments specifically carried by protagonists, examining their strength and significance throughout their respective series.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/strongest-anime-weapons-wielded-by-heroes/",
-      "published": "2026-12-06T04:45:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/screenshot-2026-07-20-at-01-50-45-diamond_tessaiga-webp-webp-image-985-x-739-pixels-1.jpg",
-      "sourceTitle": "7 Strongest Anime Weapons Wielded by Heroes, Ranked"
-    },
-    {
-      "id": "1f3a5b69fa529034",
-      "headline": "Every Spider-Man Movie Suit, Ranked By Comic Accuracy",
-      "summary": "A ranking examines how Spider-Man's live-action film costumes compare to their comic book counterparts over nearly 25 years.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/most-accurate-spider-man-movie-costumes-list/",
-      "published": "2026-12-06T04:40:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/spiderman-no-way-home.jpg",
-      "sourceTitle": "Every Spider-Man Movie Suit, Ranked By Comic Accuracy"
-    },
-    {
-      "id": "8b58874f934dfe04",
-      "headline": "Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube",
-      "summary": "A Free Fire anime series launches in April 2027 and will be available globally on YouTube at no cost.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/free-fire-daybreak-anime-will-stream-worldwide-for-free-on-youtube/.244516",
-      "published": "2026-12-06T04:30:59.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIK/encyc/A32730-1012176973.1785063174.jpg",
-      "sourceTitle": "Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube"
-    },
-    {
-      "id": "c12d162ce4f372fc",
-      "headline": "10 Smartest Calvin and Hobbes Comic Strips, Ranked",
-      "summary": "Comic Book Resources highlights the most intellectually engaging strips from Bill Watterson's beloved series, recognizing certain installments as particularly standout examples of the strip's wit and intelligence.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/smartest-calvin-and-hobbes-comic-strips-ranked/",
-      "published": "2026-12-06T04:30:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/11/10-smartest-calvin-and-hobbes-comic-strips-ranked.jpg",
-      "sourceTitle": "10 Smartest Calvin and Hobbes Comic Strips, Ranked"
-    },
-    {
-      "id": "d1758d130619fba4",
-      "headline": "&#039;Maiden Blood&#039; Reveals Additional Cast, First Promo for Spring 2027",
-      "summary": "The original anime Maiden Blood has announced additional cast members and released its first promotional video ahead of its April 2027 debut on the Animeism block. Voice actor Hina Kino joins the cast.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75024872?_location=rss",
-      "published": "2026-12-06T04:09:58.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796529865-f9cf13a25cfc7c481857f6208bbebc5b.jpeg",
-      "sourceTitle": "&#039;Maiden Blood&#039; Reveals Additional Cast, First Promo for Spring 2027"
-    },
-    {
-      "id": "9b32cf20eb7d5ba0",
-      "headline": "Maiden Blood Original Anime Reveals April Debut, More Cast in Video",
-      "summary": "The original anime Maiden Blood will premiere in April, with voice actors Hina Kino, Ami Koshimizu, and Kenta Miyake joining the cast.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515",
-      "published": "2026-12-06T04:03:58.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLB/youtube/BSFxwJIJjIM.jpg",
-      "sourceTitle": "Maiden Blood Original Anime Reveals April Debut, More Cast in Video"
-    },
-    {
-      "id": "2258abbb99dd8b70",
-      "headline": "10 Forgotten Anime Masterpieces That Deserve Jujutsu Kaisen-Level Hype - Comic Book Resources",
-      "summary": "Comic Book Resources highlights overlooked anime series that merit greater recognition and audience engagement similar to the current popularity surrounding Jujutsu Kaisen.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMnFkeTJNTC1lQlFRbWVGRFU1ZGlHblByS3F1YW5UYUZfYS1GOTY0RnNteS1wTjZtelNoX1ppUmFGQ1hSaVBOdzctZ001QkFpWUhHa1kzOWhaRzcwTHhOOUdVaE11amxtTzNVRXctNFJhQnNILUtydHZwRHFJSW9WZw?oc=5",
-      "published": "2026-12-06T01:45:00.000Z",
-      "image": "",
-      "sourceTitle": "10 Forgotten Anime Masterpieces That Deserve Jujutsu Kaisen-Level Hype - Comic Book Resources"
-    },
-    {
-      "id": "0435ced14e40da1a",
-      "headline": "Naruto’s Sequel Just Proved Every Hater Wrong With Massive 2026 Shonen Jump Record - ScreenRant",
-      "summary": "Boruto has achieved a significant publishing milestone within Shonen Jump in 2026, addressing previous criticism about the sequel series.",
-      "category": "Manga",
-      "source": "Naruto Boruto News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rQV9GUjdXWW9LckJ6VktWbVRjZUZyNTlfaEI3Vnk4bUMwVDQ4RkxJTHdCbFV6R0ljWEJxSE9IME8wcDdydGFSOHJYbms1N0VIUDkyQzItSDRTMFhFNlg5eGhrNU9LaVROZkVXNXJn?oc=5",
-      "published": "2026-12-05T20:30:18.000Z",
-      "image": "",
-      "sourceTitle": "Naruto’s Sequel Just Proved Every Hater Wrong With Massive 2026 Shonen Jump Record - ScreenRant"
-    },
-    {
-      "id": "7738c36fb0308b13",
-      "headline": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown",
-      "summary": "WEBTOON has launched an anti-piracy campaign targeting over 138 manga piracy sites hosted on Cloudflare as part of its enforcement efforts.",
-      "category": "Industry",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/webtoon-manga-piracy-138-sites-crackdown/",
-      "published": "2026-12-05T21:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/recollection-star-trek-webtoon-poster2.jpg",
-      "sourceTitle": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown"
     }
   ]
 }
