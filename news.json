@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-10T15:13:38.229Z",
+  "updated": "2026-12-11T06:25:57.449Z",
   "skipped": [
+    "4cde4c2b4434e333",
+    "39807bf88c421913",
+    "f7ee3e345be1e282",
+    "7e164a63f4f424b2",
+    "1c0d6b89dc0a9bad",
+    "7c1cfd421e009397",
     "cff666c514d2838c",
     "ee3b6b4fbe1a44a1",
     "79ef1cab4b296843",
@@ -192,6 +198,94 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "cd1fd559b71c5e28",
+      "headline": "Persona 6 Game Gives 1st Look at Character in Short Video",
+      "summary": "Atlus released a first glimpse of a character for the upcoming Persona title through a short video. The game is scheduled for multiple platforms including PlayStation 5, Xbox consoles, Nintendo Switch 2, and PC.",
+      "category": "Other",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/persona-6-game-gives-1st-look-at-character-in-short-video/.244684",
+      "published": "2026-12-11T05:48:22.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD7/cms/news.10/244684/p6.jfif.jpeg",
+      "sourceTitle": "Persona 6 Game Gives 1st Look at Character in Short Video"
+    },
+    {
+      "id": "a6289788d790a517",
+      "headline": "Legendary Capcom Game Returns 9 Years Later With New Game",
+      "summary": "Capcom's Ace Attorney series is returning after a nine-year hiatus with a new installment that has already garnered positive reception from fans.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/ace-attorney-official-return-new-game/",
+      "published": "2026-12-11T05:40:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/capcom-official-logo.jpg",
+      "sourceTitle": "Legendary Capcom Game Returns 9 Years Later With New Game"
+    },
+    {
+      "id": "10e5229f39a677f5",
+      "headline": "Capcom Reveals Ace Attorney: Next Chapter Game",
+      "summary": "Capcom has announced a new installment in the Ace Attorney franchise, with series creator Shu Takumi directing and writing the upcoming game.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/capcom-reveals-ace-attorney-next-chapter-game/.244685",
+      "published": "2026-12-11T05:01:01.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/cms/news.10/244685/screenshot-2026-12-11-134809.png.jpg",
+      "sourceTitle": "Capcom Reveals Ace Attorney: Next Chapter Game"
+    },
+    {
+      "id": "f5e32e00499c32d3",
+      "headline": "Jojo's Bizarre Adventure Joins Round1 USA in New Collaboration",
+      "summary": "JoJo's Bizarre Adventure has partnered with Round1 USA for a new collaboration, expanding an existing partnership that continues to roll out across the country.",
+      "category": "Events",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-10/jojo-bizarre-adventure-joins-round1-usa-in-new-collaboration/.244680",
+      "published": "2026-12-11T04:59:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/interest.3/244680/jojo-roun-1-usa-2026.jpg",
+      "sourceTitle": "Jojo's Bizarre Adventure Joins Round1 USA in New Collaboration"
+    },
+    {
+      "id": "a580282158b4add3",
+      "headline": "Best Crunchyroll Anime of the Last 5 Years, Ranked",
+      "summary": "Crunchyroll has released seven standout anime titles from the past five years, ranked by quality and impact on the streaming platform.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-crunchyroll-anime-last-5-years-ranked/",
+      "published": "2026-12-11T04:45:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/coco-ink.jpg",
+      "sourceTitle": "Best Crunchyroll Anime of the Last 5 Years, Ranked"
+    },
+    {
+      "id": "fc3897dd25db44fd",
+      "headline": "25 Best Comic Strips Of All Time",
+      "summary": "Comic Book Resources highlights 25 notable comic strips across various genres, including humor, romance, and adventure storytelling within the medium.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-comic-strips-of-all-time/",
+      "published": "2026-12-11T04:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/02/10-best-comic-strips-of-all-time.jpg",
+      "sourceTitle": "25 Best Comic Strips Of All Time"
+    },
+    {
+      "id": "c9c1c22f1991c77f",
+      "headline": "10 Manga Where Unstoppable Heroes Lose Their Edge - Comic Book Resources",
+      "summary": "Comic Book Resources explores manga series where protagonists face significant challenges that diminish their strength and capabilities throughout their narratives.",
+      "category": "Manga",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkTW00R18wM3dhb1pYdm5tT3Q2WUFyZHpDX1o2dHlialEtTldEQ0wydWdaMnk3WXlra1RlTHNuUkd6dUVWcTBvcWtNMkZRT3dEY3ZwSmlDMFZhS1VXT1ZXdXFWSUNKTnRVeWhObmh6QVd3bFU?oc=5",
+      "published": "2026-12-11T04:15:12.000Z",
+      "image": "",
+      "sourceTitle": "10 Manga Where Unstoppable Heroes Lose Their Edge - Comic Book Resources"
+    },
+    {
+      "id": "8920f166bf1de991",
+      "headline": "One Piece Creator Eiichiro Oda Reveals Luffy's Grandmother",
+      "summary": "One Piece creator Eiichiro Oda has shared background details about Luffy's grandmother, expanding the character's family history.",
+      "category": "Creator",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-10/one-piece-creator-eiichiro-oda-reveals-luffy-grandmother/.244591",
+      "published": "2026-12-11T04:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY2/herald/203753/hy3vcjtawae2-ho.jpeg",
+      "sourceTitle": "One Piece Creator Eiichiro Oda Reveals Luffy's Grandmother"
+    },
     {
       "id": "33fb687412d7ba11",
       "headline": "Transformers Brings Back Optimus Prime's G1 Successor With New $100 Release",
@@ -1423,94 +1517,6 @@
       "published": "2026-12-06T21:00:11.000Z",
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/secrets-and-lies-2.jpg",
       "sourceTitle": "Forgotten Godzilla Spin-Off Series Officially Returns, But With A Catch"
-    },
-    {
-      "id": "a5cbe8e1838dcf88",
-      "headline": "4 Weakest Masters of the Universe Weapons, Ranked by Power",
-      "summary": "Comic Book Resources examines the least powerful armaments available to Masters of the Universe characters, contrasting them with iconic weapons like the legendary Sword of Power.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/weakest-masters-of-the-universe-weapons-ranked-list/",
-      "published": "2026-12-06T21:00:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/tri-klops-masters-of-the-universe.jpg",
-      "sourceTitle": "4 Weakest Masters of the Universe Weapons, Ranked by Power"
-    },
-    {
-      "id": "28d8c8ae9f1da7b1",
-      "headline": "5 Anime to Watch If You Love One Piece's Marineford Arc",
-      "summary": "Comic Book Resources identifies five anime series that capture the emotional intensity characteristic of One Piece's pivotal Marineford Arc, offering similar storytelling depth for fans seeking comparable viewing experiences.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-anime-for-one-piece-marineford-arc-fans/",
-      "published": "2026-12-06T20:15:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/one-piece-s-marineford-arc.jpg",
-      "sourceTitle": "5 Anime to Watch If You Love One Piece's Marineford Arc"
-    },
-    {
-      "id": "1063def40da2442e",
-      "headline": "Dragon Ball Super: Beerus Episode 9 Review",
-      "summary": "The ninth installment of Dragon Ball Super: Beerus' Golden Frieza Saga remake is considered the weakest episode thus far, while also introducing a continuity issue absent from the original 2015 series.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/dragon-ball-super-beerus-episode-9-review/",
-      "published": "2026-12-06T20:05:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/7a705416-a5e0-4a68-bc28-c0ef17755c12.jpg",
-      "sourceTitle": "Dragon Ball Super: Beerus Episode 9 Review"
-    },
-    {
-      "id": "43785da6b20fbaad",
-      "headline": "Because I, the True Saint, was Banished, that Country is Done For! Volumes 1-6 Manga Review",
-      "summary": "A six-volume manga series about a banished saint offers an accessible narrative, though it may not appeal to readers fatigued by saint-themed storylines.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/because-i-the-true-saint-was-banished-that-country-is-done-for/volumes-1-6/.244409",
-      "published": "2026-12-06T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQC/cms/review.2/244409/because-i-the-true-saint.png.jpg",
-      "sourceTitle": "Because I, the True Saint, was Banished, that Country is Done For! Volumes 1-6 Manga Review"
-    },
-    {
-      "id": "0d032a7b8226b75d",
-      "headline": "Undead Unluck Anime Season 2 to Air in 2028",
-      "summary": "The official website for Yoshifumi Tozuka's Undead Unluck anime has revealed an early teaser visual for its second season, scheduled to premiere in 2028.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
-      "published": "2026-12-06T15:18:12.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/244524/visual06-full.jpg",
-      "sourceTitle": "Undead Unluck Anime Season 2 to Air in 2028"
-    },
-    {
-      "id": "801d34beedd07b02",
-      "headline": "Delhi Comic Con 2026: From superhero booths to cosplay, highlights from the festival | Lifestyle News - Hindustan Times",
-      "summary": "Delhi Comic Con 2026 featured superhero booths and cosplay performances at the festival, highlighting the event's entertainment offerings.",
-      "category": "Events",
-      "source": "Anime Cosplay Trends",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaWl1Yi02NTVNM0RnMHp1ZG8wZE84M2RhaU8tNHhhbzE5NWlzSHV3UFh1eXBtTUFVT1BkaC1kdWNJWUltYl9LZnhxc3M1NkR3cGE2NnVreV9qWnF3eEJZLTZjT2JhT3dKbUVJREs5TmF6dlU4a2RnM1dfbTBWMUdNTU5YXzV0TUpoVUI2XzRXTkZVazV1YWJUOWZOQUVjOEJVWndqemdZQkJLdkNkT0tfU1JUUmdIY2FSa0dncjc1Y2ZTaV9IRTI3MXVhZllmejkxNGhjaUtBQ0YtOG5U0gHiAUFVX3lxTE83UFZGV095VV9lOWpOYkRyNXJ0dFNfLU5iUk1XdDJ0cW8xcEFjS0lXRDIxLWNySTNhMnVpUkF4QWxYblBsV1BvUWJ4UHNlVEZhdy01QnR1cHotYnFXUmd2bWZ5LXYwZ1h3enR0Mkt1LXZ2LXVZaHlVSXRMeWhlMmp2bEtyb2dVVlByQWswTzdDRjFIZzFBS1pqOFRRd0VEdy1UUHBYbENfbk9xRVhXREdlRE11QVNPU2VOVkZNWXRFTjJxNFFmTEpLUS0yVFNvUFo4R2hLdHVTblpoQmpKU3ppY3c?oc=5",
-      "published": "2026-12-06T14:29:43.000Z",
-      "image": "",
-      "sourceTitle": "Delhi Comic Con 2026: From superhero booths to cosplay, highlights from the festival | Lifestyle News - Hindustan Times"
-    },
-    {
-      "id": "4d009451d1e9b7d6",
-      "headline": "Cover Corporation Invests in Korean Virtual Idol Agency VRECORD",
-      "summary": "Cover Corporation has invested in VRECORD, a Korean virtual idol agency whose group MW:MEU maintains a YouTube following exceeding 200,000 subscribers.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/cover-corporation-invests-in-korean-virtual-idol-agency-vrecord/.244465",
-      "published": "2026-12-06T14:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLG/cms/news.10/244465/hxzl2jgagaauehz.jfif.jpeg",
-      "sourceTitle": "Cover Corporation Invests in Korean Virtual Idol Agency VRECORD"
-    },
-    {
-      "id": "e8142d7c471aecc2",
-      "headline": "The Fledgling Demon Lord's Starter Shop Anime Reveals More Cast, Theme Songs, January 4 Debut",
-      "summary": "The Fledgling Demon Lord's Starter Shop anime announced additional cast members and theme songs ahead of its January 4 premiere, with Satoshi Hino voicing demon Jabara.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523",
-      "published": "2026-12-06T12:48:15.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKG/youtube/zhjpTiaaC8U.jpg",
-      "sourceTitle": "The Fledgling Demon Lord's Starter Shop Anime Reveals More Cast, Theme Songs, January 4 Debut"
     }
   ]
 }
