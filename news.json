@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-14T04:09:30.060Z",
+  "updated": "2026-12-14T15:28:40.613Z",
   "skipped": [
+    "15ddc9849a29043c",
     "5b77be87027847a2",
     "89d136257fb91fad",
     "7fb8489015e667c4",
@@ -224,6 +225,138 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "b6767459f4de9801",
+      "headline": "10 New Anime of 2026 Worth Watching",
+      "summary": "Comic Book Resources highlights 10 original anime series from 2026 that have captured audience attention alongside returning titles this year.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/new-anime-2026-worth-watching/",
+      "published": "2026-12-14T15:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/mv5bzte5ztq1ymqtztm1oc00yzzmlthkyjetzdq4yzizyta2ndbjxkeyxkfqcgc-_v1_-1.jpg",
+      "sourceTitle": "10 New Anime of 2026 Worth Watching"
+    },
+    {
+      "id": "96ef7674a55a99ae",
+      "headline": "Transformers Brings Back 2 Forgotten '80s Characters With New $80 Release",
+      "summary": "Takara Tomy's Missing Link line introduces two vintage Transformers characters through repaints of classic figures, available in a new $80 release set.",
+      "category": "Industry",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/transformers-missing-link-hubcap-bug-bite-release/",
+      "published": "2026-12-14T15:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/transformers-missing-link-vs.jpg",
+      "sourceTitle": "Transformers Brings Back 2 Forgotten '80s Characters With New $80 Release"
+    },
+    {
+      "id": "a2d5620069573ea3",
+      "headline": "Sorry, But Batman: The Killing Joke Was Always Canon",
+      "summary": "Batman: The Killing Joke held canonical status within DC continuity, with overlooked details providing context for its placement in official storyline.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/batman-the-killing-joke-was-always-canon/",
+      "published": "2026-12-14T15:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/11/the-killing-joker.jpg",
+      "sourceTitle": "Sorry, But Batman: The Killing Joke Was Always Canon"
+    },
+    {
+      "id": "9ea8c0fd8c543c56",
+      "headline": "Cyberpunk TCG: How Projekt CD Red and WeirdCo Are Changing The Game",
+      "summary": "Projekt CD Red and WeirdCo have partnered to create a trading card game based on the Cyberpunk universe, incorporating dice mechanics and faction-based gameplay centered around Night City contracts.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/cyberpunk-tcg-preview-weirdco-cd-projekt-red/",
+      "published": "2026-12-14T14:59:36.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/cyberpunk-tcg-cards-display.webp",
+      "sourceTitle": "Cyberpunk TCG: How Projekt CD Red and WeirdCo Are Changing The Game"
+    },
+    {
+      "id": "0e53e2e2b5c406ed",
+      "headline": "Man of Tomorrow Star Confirms Filming Returns 4 Months After Wrap",
+      "summary": "Frank Grillo has confirmed that the Superman film Man of Tomorrow is conducting reshoots to film additional scenes, four months after initial production wrapped.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/man-of-tomorrow-frank-grillo-additional-filming-december/",
+      "published": "2026-12-14T14:50:54.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/man-of-tomorrow-lex-luthor-dcu-warsuit-james-gunn.jpg",
+      "sourceTitle": "Man of Tomorrow Star Confirms Filming Returns 4 Months After Wrap"
+    },
+    {
+      "id": "45634d68823fa764",
+      "headline": "&#039;Houkago Kitaku Biyori&#039; Reveals Main Cast, Staff, Teaser Promo",
+      "summary": "The television adaptation of Mai Matsuda's manga has announced its main cast and production staff, with a teaser video now available. The series launches in April on Japanese networks.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75055299?_location=rss",
+      "published": "2026-12-14T11:26:40.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797247493-36bfc4cc6c83af2c60110b24772ce32e.jpeg",
+      "sourceTitle": "&#039;Houkago Kitaku Biyori&#039; Reveals Main Cast, Staff, Teaser Promo"
+    },
+    {
+      "id": "300eec23d6d63200",
+      "headline": "&#039;Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made&#039; Unveils Supporting Cast Pair",
+      "summary": "The official website for the anime adaptation of Haka Tokura and Shin Arakawa's action fantasy manga revealed additional cast members on Monday.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75055087?_location=rss",
+      "published": "2026-12-14T09:15:14.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797239635-5f0efad969e62e0c8e9c2bc35da1528f.jpeg",
+      "sourceTitle": "&#039;Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made&#039; Unveils Supporting Cast Pair"
+    },
+    {
+      "id": "65bd3dfb47bc8238",
+      "headline": "Anjo the Mischievous Gal Anime Adaptation Announced - Crunchyroll",
+      "summary": "Crunchyroll has announced an anime adaptation of the manga series Anjo the Mischievous Gal, bringing the story to the streaming platform.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVZZdGxhaHdqUUhwVnNpWGY5UEdNLTRaZ0t3cUE5c2pNVFVyQ2xTa05hZ3I4RWJGVDZ2dDBjMThxZGZqNGJzcFNSSTQ4OXpiVXpEWnRMb3VjelpZc0JtQ0tXS0oxWVhGTUNQR2I3NThtOV83dGVDblhVY1Z6dU94NmNUOVUzNE50YV8xb2Fzb0ZNWW1NVnFfSWdLYXc2TzJ1WE5idw?oc=5",
+      "published": "2026-12-14T07:24:00.000Z",
+      "image": "",
+      "sourceTitle": "Anjo the Mischievous Gal Anime Adaptation Announced - Crunchyroll"
+    },
+    {
+      "id": "6fd2446e7e2575c2",
+      "headline": "Jujutsu Kaisen Brings Back Yuji, Yuta and More With 7 New Designer Releases - Comic Book Resources",
+      "summary": "Jujutsu Kaisen merchandise expands with seven new designer collaborations featuring characters including Yuji and Yuta.",
+      "category": "Other",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5U080dlNTNWs3RjhGYXlnekFYa2FxemdZWEc3b25DUFVzVU9EZ0NucEZ4TVpzV0ZIQkNXbEtZbjBkS2lVZVM0MTdsdFRXeE5vMXNOY25JMjdqdHhfdE1jNUdoNUw3MkdCeGNLcmx2bjU3N1E?oc=5",
+      "published": "2026-12-14T04:00:11.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen Brings Back Yuji, Yuta and More With 7 New Designer Releases - Comic Book Resources"
+    },
+    {
+      "id": "014181e2753952e7",
+      "headline": "Ultimate Exorcist Kiyoshi Manga Announces Anime Adaptation - Final Weapon",
+      "summary": "The manga series Ultimate Exorcist Kiyoshi is receiving an anime adaptation titled Final Weapon.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEpjOXBpOUN1S3JxRG1rQUFLRzRpZXMtT0MwQmVnMGgzSjBQNEJPTzhLRk5TbVZLU29GRXloZk9SMW1ubjhXN1Z5LXVWclZISXFfYkF1bjQ3eVhmYS1tMHZTcXhZME9fejhwdzRUelNWek9uR2QwaDI3RlNoaGpjczhMWnRBVldSc21qLQ?oc=5",
+      "published": "2026-12-13T21:53:48.000Z",
+      "image": "",
+      "sourceTitle": "Ultimate Exorcist Kiyoshi Manga Announces Anime Adaptation - Final Weapon"
+    },
+    {
+      "id": "8fa268599e32c71d",
+      "headline": "Thirsty Waters Premium Tea House becomes Junes Cafe this Summer as part of the Persona 30th Anniversary Celebration - Ga",
+      "summary": "Thirsty Waters Premium Tea House will transform into Junes Cafe this summer as part of the Persona franchise's 30th anniversary celebration.",
+      "category": "Events",
+      "source": "Anime Expo News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNWNjQjZwNm9JOWJfNTBrajh3Qm1sU19TWm9QSjdtRmJJMTB1aVNtdnhPcmpObGVLa0NJV1BTUG1rM3gtNGVCWWRHalptWlU0X2Vla2h6UzY4T3g1NXFHRENuanRrdnBNeWo5TXBRN2hEbEp3M0pXX1pNNGo4bnhiMHluNzJwQVh6eDktRzg5b3lGZ0xsbVRBRnh0N2JGWExMQ2kyZlh1ZHhNSDRlaFE1V3JFM1J3c3NxN2VjWldtaFJPMldybjEzV3J3OHBlLXotSUFLYThNV0NyRS1CRUNKd9IB4AFBVV95cUxQNWNjQjZwNm9JOWJfNTBrajh3Qm1sU19TWm9QSjdtRmJJMTB1aVNtdnhPcmpObGVLa0NJV1BTUG1rM3gtNGVCWWRHalptWlU0X2Vla2h6UzY4T3g1NXFHRENuanRrdnBNeWo5TXBRN2hEbEp3M0pXX1pNNGo4bnhiMHluNzJwQVh6eDktRzg5b3lGZ0xsbVRBRnh0N2JGWExMQ2kyZlh1ZHhNSDRlaFE1V3JFM1J3c3NxN2VjWldtaFJPMldybjEzV3J3OHBlLXotSUFLYThNV0NyRS1CRUNKdw?oc=5",
+      "published": "2026-12-12T12:47:19.000Z",
+      "image": "",
+      "sourceTitle": "Thirsty Waters Premium Tea House becomes Junes Cafe this Summer as part of the Persona 30th Anniversary Celebration - Gaming Age"
+    },
+    {
+      "id": "cf99a89913437781",
+      "headline": "One Piece Finally Takes a Striking Lead in Japan’s Top Manga Race Before 2027 - FandomWire",
+      "summary": "One Piece has secured a leading position in Japan's manga rankings ahead of 2027, according to recent reports tracking the industry's top performing series.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMXU1R095WTZrUnNMaVNaaFVKQjQwbWRzVHduc3ZQM1gxdXNIbDF6MEEydGFud210dHBfMTZXaG1PTmlfX3BWMXRESDNJVnhlSDZmcWRldllOc3hfdmdXbUh5ejk4WEo2X3BB?oc=5",
+      "published": "2026-12-11T18:16:13.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Finally Takes a Striking Lead in Japan’s Top Manga Race Before 2027 - FandomWire"
+    },
     {
       "id": "32319eeed2787e09",
       "headline": "Spy x Family Studio's New Anime Movie Officially Gets Global Netflix Release Date",
@@ -1411,138 +1544,6 @@
       "published": "2026-12-10T15:00:00.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/this-week-in-anime/244617/lucas-02.jpg",
       "sourceTitle": "This Week in Anime - A (Visual) Novel Idea"
-    },
-    {
-      "id": "76e5fb528f3eb9b0",
-      "headline": "Gobble up the glory: Meet the winners of the 2026 Cleveland Turkey Trot costume contest - Fresh Water Cleveland",
-      "summary": "The 2026 Cleveland Turkey Trot featured a costume competition, with winners announced from the festive event held in Cleveland.",
-      "category": "Cosplay",
-      "source": "Cosplay Contest News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHo0dWdBSUFoREREN3c3dHcxUkduQWxXb2hmN0sweVJ2N0tHcVdZanJSbTZBUnkxZnNkU3RlbDRvYnExelhpSUdPY1lXYXF4RFBSYlJ0LVVFbmdvTXdicTFrb3g3QjBoQzVTMnNnS00xY243WEhaXzBBTms1cmRpSUlGdkxqQzN1aFEyZWhIZXp1MTF3cXBsNko0MmpNblUxRzJtcGpnZTdrTk1YeGtMVWtrZXBMU3RGYnBKNzZsdlREY1RZaDZyMnZkQjlzNmNSV0IwdjhZbnFDYTRqa1E4OA?oc=5",
-      "published": "2026-12-10T14:49:37.000Z",
-      "image": "",
-      "sourceTitle": "Gobble up the glory: Meet the winners of the 2026 Cleveland Turkey Trot costume contest - Fresh Water Cleveland"
-    },
-    {
-      "id": "957c0744b6aec49a",
-      "headline": "10 Classic Sports Anime That Are Unwatchable Today",
-      "summary": "A retrospective examines ten beloved sports anime from the past that present challenges for modern audiences seeking to watch them today.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/classic-sports-anime-unwatchable-today/",
-      "published": "2026-12-10T14:15:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/the-first-slam-dunk-ryota-on-the-court.jpg",
-      "sourceTitle": "10 Classic Sports Anime That Are Unwatchable Today"
-    },
-    {
-      "id": "817c125d4c65cdf9",
-      "headline": "The World's Strongest Witch ‒ Episode 10",
-      "summary": "In episode 10 of The World's Strongest Witch, protagonist Lorna finds unconventional success despite bending the rules, delivering entertainment through her resourceful approach to challenges.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-10/.244644",
-      "published": "2026-12-10T13:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC9/cms/episode-review.5/244644/world-s-strongest-witch-ep-10-review-image.jpg",
-      "sourceTitle": "The World's Strongest Witch ‒ Episode 10"
-    },
-    {
-      "id": "0405c9c022a51ca5",
-      "headline": "Godzilla Minus Zero Falls to #3, Chiikawa Anime Film to #4 in Japan",
-      "summary": "Godzilla Minus One dropped to third place at the Japanese box office, while the Chiikawa anime film claimed fourth. A live-action adaptation debuted at fifth.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-10/godzilla-minus-zero-falls-to-no.3-chiikawa-anime-film-to-no.4-in-japan/.244590",
-      "published": "2026-12-10T13:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g82/cms/news.9/239467/bafkreieus7mvngxcunaow4evfcbc7skdfjw4wy5w4mmtqdxj6alchyvpie.webp",
-      "sourceTitle": "Godzilla Minus Zero Falls to #3, Chiikawa Anime Film to #4 in Japan"
-    },
-    {
-      "id": "679c8fb57f40032f",
-      "headline": "Reincarnated as a Sword Season 2 ‒ Episode 11",
-      "summary": "The latest episode of Reincarnated as a Sword maintains the series' signature battle formula, with both sides evenly matched, pushing all participants to heighten their performance.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-11/.244642",
-      "published": "2026-12-10T12:33:40.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/episode-review.5/244642/raas2111.jpg",
-      "sourceTitle": "Reincarnated as a Sword Season 2 ‒ Episode 11"
-    },
-    {
-      "id": "8f9eaebb0e2213c5",
-      "headline": "Though I Am an Inept Villainess TV Anime Reveals New Opening Theme, More Cast, January 10 Debut for 2nd Part",
-      "summary": "The second season of the anime adaptation of \"Though I Am an Inept Villainess\" premieres January 10, with three new cast members joining the production alongside a newly revealed opening theme.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
-      "published": "2026-12-10T12:14:01.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFA/youtube/XSNbpXDBms0.jpg",
-      "sourceTitle": "Though I Am an Inept Villainess TV Anime Reveals New Opening Theme, More Cast, January 10 Debut for 2nd Part"
-    },
-    {
-      "id": "ecce076a2aeeb0c4",
-      "headline": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai",
-      "summary": "Toshiki Kumagai has been cast as Prince Alec in the upcoming Seven Sleeping Beauties anime, scheduled for 2027.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-10/seven-sleeping-beauties-anime-casts-toshiki-kumagai/.244652",
-      "published": "2026-12-10T11:46:39.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG1/cms/news.10/244652/seven.jpg",
-      "sourceTitle": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai"
-    },
-    {
-      "id": "296ace4a03c87083",
-      "headline": "&#039;Futsutsuka na Akujo dewa Gozaimasu ga Part 2&#039; Reveals Additional Cast, Opening Theme, Main Promo",
-      "summary": "The anime adaptation of \"Though I Am an Inept Villainess\" has announced additional cast members, an opening theme song, and a promotional video for its second part.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75040837?_location=rss",
-      "published": "2026-12-10T10:47:17.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796899349-78c7eda9cc1927978b662c3992deeac9.jpeg",
-      "sourceTitle": "&#039;Futsutsuka na Akujo dewa Gozaimasu ga Part 2&#039; Reveals Additional Cast, Opening Theme, Main Promo"
-    },
-    {
-      "id": "ae2fbcc793ab5740",
-      "headline": "Long Beach Comic Con 2026 Opens With Pokémon, Power Rangers and Tmnt Reunion - IMDb",
-      "summary": "Long Beach Comic Con 2026 will feature appearances from Pokémon, Power Rangers, and a TMNT reunion as part of its opening programming.",
-      "category": "Events",
-      "source": "Comic Con Events",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wTW1FNDNWVERzMnpMUEJyYl8xcHdNdlNQLUM3LVN1ZWxzQ1VuNE9wYV91RzdRWWZoRkd1MWRmMVdFbkFYcUhtN3ZKMEFnMGlmYVMyMFNTbnZpMEloNkc2NGtn?oc=5",
-      "published": "2026-12-10T09:55:05.000Z",
-      "image": "",
-      "sourceTitle": "Long Beach Comic Con 2026 Opens With Pokémon, Power Rangers and Tmnt Reunion - IMDb"
-    },
-    {
-      "id": "08e67ff820e7ba5b",
-      "headline": "&#039;Nabe ni Tama wo Ukenagara&#039; Reveals Additional Cast, Staff, Theme Songs, Main Promo",
-      "summary": "The television adaptation of Juntarou Aoki and Shin Moriyama's manga has unveiled additional cast and staff details, along with theme songs and promotional materials.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75040710?_location=rss",
-      "published": "2026-12-10T09:33:54.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796895193-6cf8568e076c4c77b7bb5a00a0049172.jpeg",
-      "sourceTitle": "&#039;Nabe ni Tama wo Ukenagara&#039; Reveals Additional Cast, Staff, Theme Songs, Main Promo"
-    },
-    {
-      "id": "c9606e606f6601f4",
-      "headline": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation - Anime News Network",
-      "summary": "Author Midori Yūma's light novel series Maydare Tensei Monogatari is receiving an anime adaptation, according to Anime News Network.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWjJPdThSWkdBZWk2NUp2OVBPc2dvQ3h0V0JFTXE5anRPc1BBY0N5YkpCZG5rR2NOeEhMcEVzU2x3N19QeGloMDM0NEROOVpmS01MN01tOUJQMlphXzB1TmppWGNManFmbjFHZ2RNMy01QnY2b0k5d0JDRXJLN283VDFCVHZJOU03ZkxsMUJSX1dYcUhITVFFdXhqZlVCdUk2MHpYQXlhMm0wcm9EZ25jMV9jVnFxQmU3bDQ1dzNWaw?oc=5",
-      "published": "2026-12-10T07:51:26.000Z",
-      "image": "",
-      "sourceTitle": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation - Anime News Network"
-    },
-    {
-      "id": "3a932faa77d9dbf0",
-      "headline": "&#039;30-sai made Doutei dato Mahoutsukai ni Nareru Rashii&#039; Creator Begins New Manga in January 2027",
-      "summary": "Yuu Toyota, creator of the romantic comedy Cherry Magic, will launch a new manga series in January 2027, as announced via social media on November 30.",
-      "category": "Creator",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75040348?_location=rss",
-      "published": "2026-12-10T05:12:31.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796879492-fbe35335642194611b269106a3336157.jpeg",
-      "sourceTitle": "&#039;30-sai made Doutei dato Mahoutsukai ni Nareru Rashii&#039; Creator Begins New Manga in January 2027"
     }
   ]
 }
