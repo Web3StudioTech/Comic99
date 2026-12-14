@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-13T14:19:21.521Z",
+  "updated": "2026-12-14T04:09:30.060Z",
   "skipped": [
+    "5b77be87027847a2",
+    "89d136257fb91fad",
+    "7fb8489015e667c4",
+    "0a9e424779ed0abf",
+    "69e55646dd3e44e5",
+    "607ff8d24cff72e5",
+    "583bb7d73f2084a6",
     "e324b102f93d2cd0",
     "7ecf28aca8365da9",
     "4daaf9a87953e580",
@@ -217,6 +224,149 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "32319eeed2787e09",
+      "headline": "Spy x Family Studio's New Anime Movie Officially Gets Global Netflix Release Date",
+      "summary": "CloverWorks and Netflix have set a global release date for three anime films from the studio. The movies will become available on the streaming platform later this month.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/spy-x-family-studio-new-anime-movie-netflix-release-date/",
+      "published": "2026-12-14T04:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/grotesqque.jpg",
+      "sourceTitle": "Spy x Family Studio's New Anime Movie Officially Gets Global Netflix Release Date"
+    },
+    {
+      "id": "079ef795eae4104b",
+      "headline": "3 Most Unwatchable Studio Ghibli Movies of All Time, Ranked",
+      "summary": "Comic Book Resources ranks three Studio Ghibli films as the least watchable in the studio's catalog, claiming they diminish the overall quality of its otherwise acclaimed body of work.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/most-unwatchable-studio-ghibli-movies-of-all-time/",
+      "published": "2026-12-14T03:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/09/earwig2.jpg",
+      "sourceTitle": "3 Most Unwatchable Studio Ghibli Movies of All Time, Ranked"
+    },
+    {
+      "id": "724fba1dc96beb87",
+      "headline": "Gundam's Legendary '80s Mecha Designer Returns With New $30 Release",
+      "summary": "A new $30 art book reimagines Mobile Suit Gundam mecha across different continuities as cute \"MS Girl\" character designs, offering fans a fresh take on the franchise's iconic mechanical units.",
+      "category": "Manga",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/gundam-mika-akitaka-mecha-girl-artbook/",
+      "published": "2026-12-14T03:00:22.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/videoframe_37829.png",
+      "sourceTitle": "Gundam's Legendary '80s Mecha Designer Returns With New $30 Release"
+    },
+    {
+      "id": "e0bb607d4cc595ec",
+      "headline": "Zeikin de Katta Hon Anime's Teaser Unveils Cast, Staff, April Debut",
+      "summary": "A comedy anime about librarians featuring voice actors KENN, Ai Kayano, and Katsuyuki Konishi will premiere in April, according to a newly released teaser.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747",
+      "published": "2026-12-13T23:58:56.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG6/youtube/2FdMIPG-POg.jpg",
+      "sourceTitle": "Zeikin de Katta Hon Anime's Teaser Unveils Cast, Staff, April Debut"
+    },
+    {
+      "id": "c2be52d4bb8558c0",
+      "headline": "Why fans are still waiting on news about Komi Can't Communicate Season 3 after the manga ended - Legit.ng",
+      "summary": "Fans await Season 3 confirmation for the Netflix anime adaptation following the original manga's conclusion.",
+      "category": "Anime",
+      "source": "Netflix Anime",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkFCMGd5VWp5Y0h2alJLQUFaTFJlb25YRTgxeUhqLWVnaXMzOVR4TFhpOU5fNjZDR2U4QU5rZEs5TDFnbnJkUUtXYzVNSndYeXV2QkY4R280TGpMdDhidDhpcHZQUHF5T2VtYVItZS1KYnlnTVM1MUJhYmplVk10c19zM1NPcWJONlJ2cTJydzdWNG5hcnBaVFp2Rmh0cEVVWFNNRHZfRU5NZHJsaHdEbk1uY0c?oc=5",
+      "published": "2026-12-13T21:37:32.000Z",
+      "image": "",
+      "sourceTitle": "Why fans are still waiting on news about Komi Can't Communicate Season 3 after the manga ended - Legit.ng"
+    },
+    {
+      "id": "3f2c35591f5d0ac9",
+      "headline": "Aoashi Omnibus Volume 2 Manga Review",
+      "summary": "The second omnibus volume of Aoashi sports manga offers engaging storytelling, though the English localization has drawn criticism for its quality issues.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/aoashi-omnibus-volume-2/manga/.243885",
+      "published": "2026-12-13T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQ7/cms/review.2/243885/ao-ashi-2-cover.jpg",
+      "sourceTitle": "Aoashi Omnibus Volume 2 Manga Review"
+    },
+    {
+      "id": "1fffd01d42e70315",
+      "headline": "&#039;Zeikin de Katta Hon&#039; Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
+      "summary": "NBCUniversal Entertainment Japan announced the main cast and staff for the upcoming television anime adaptation of \"Books Bought with Tax,\" alongside a teaser visual and promotional video. The series is scheduled to premiere in Spring 2027.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75052059?_location=rss",
+      "published": "2026-12-13T15:28:49.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797175514-0785a201f0994cf8f01dadf8a1ed67d5.jpeg",
+      "sourceTitle": "&#039;Zeikin de Katta Hon&#039; Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut"
+    },
+    {
+      "id": "89feaa8367e0b09f",
+      "headline": "Manga &#039;Exorcist no Kiyoshi-kun&#039; Gets TV Anime",
+      "summary": "TOHO animation has announced a television adaptation of Shouichi Usui's action fantasy manga. The series originally debuted as a one-shot in Weekly Shounen Jump.",
+      "category": "Adaptation",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75052038?_location=rss",
+      "published": "2026-12-13T15:21:20.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797175235-f8ac4f5455e54f22b28a567efb09473e.jpeg",
+      "sourceTitle": "Manga &#039;Exorcist no Kiyoshi-kun&#039; Gets TV Anime"
+    },
+    {
+      "id": "1b64c55950e79062",
+      "headline": "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa",
+      "summary": "The upcoming second season of Red Cat Ramen has announced its voice cast, with Hayami and Shiori Izawa joining to voice characters Ushimitsumaru and Tetra respectively, ahead of the January 10 premiere.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
+      "published": "2026-12-13T15:05:11.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/cms/news.10/244743/ramen1.jpg",
+      "sourceTitle": "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa"
+    },
+    {
+      "id": "7e2d6da6228e4f32",
+      "headline": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime",
+      "summary": "Shoichi Usui's manga series about an exorcist with a fear of demons, which debuted in June 2024, is being adapted into a television anime.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
+      "published": "2026-12-13T15:03:39.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFI/cms/news.10/244733/kiyoshi.jpg",
+      "sourceTitle": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime"
+    },
+    {
+      "id": "317e9771a1cfebf5",
+      "headline": "Comments | #004 | Hizuki of the Ginza Patrol - Hitsuji Gondaira - MANGA Plus by SHUEISHA",
+      "summary": "The fourth chapter of \"Hizuki of the Ginza Patrol\" by Hitsuji Gondaira is now available on Manga Plus, the free manga platform by Shueisha.",
+      "category": "Manga",
+      "source": "Manga Plus News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xNTNmeXg0U05pQzNEcnd1M0ZPSWktZTFQRmhnNUlQQkN1a1hNa203aTlod0pkMlAwelZvbjFCTy1Sa3RxTUp5MDZVN05nd3VrNThvVExkc2xkMUFpblE?oc=5",
+      "published": "2026-12-12T22:10:17.000Z",
+      "image": "",
+      "sourceTitle": "Comments | #004 | Hizuki of the Ginza Patrol - Hitsuji Gondaira - MANGA Plus by SHUEISHA"
+    },
+    {
+      "id": "70abe918429d0ea7",
+      "headline": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
+      "summary": "The Gacha Girls Corps TV anime has released a second promotional video and revealed its ending theme, performed by Norl Fanya, Estel, and Shisuha Alvy.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
+      "published": "2026-12-11T10:07:34.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDF/youtube/Pm2ch7HuRtQ.jpg",
+      "sourceTitle": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song"
+    },
+    {
+      "id": "2e14277cc5d8c5e8",
+      "headline": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
+      "summary": "Hikaru Nakamura's manga series will receive a television anime adaptation arriving in 2027, with voice actors Kazuki Ura and Yuichi Nakamura starring in the comedy production by Liden Films.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+      "published": "2026-12-11T09:27:49.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGF/youtube/Zp-ccE0UBpc.jpg",
+      "sourceTitle": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027"
+    },
     {
       "id": "068f14345b1b1a23",
       "headline": "10 Greatest Sailor Moon Magical Items and Transformation Wands, Ranked",
@@ -1393,149 +1543,6 @@
       "published": "2026-12-10T05:12:31.000Z",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796879492-fbe35335642194611b269106a3336157.jpeg",
       "sourceTitle": "&#039;30-sai made Doutei dato Mahoutsukai ni Nareru Rashii&#039; Creator Begins New Manga in January 2027"
-    },
-    {
-      "id": "00c0d81d3cfc6f51",
-      "headline": "Tales of Reincarnation in Maydare: This World's Worst Witch Anime Adaptation Announced - Crunchyroll",
-      "summary": "Crunchyroll has announced an anime adaptation of \"Tales of Reincarnation in Maydare: This World's Worst Witch,\" bringing the fantasy series to the streaming platform.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVLRUcxVk85Ylp4eDlaQk5qclltSXVVMWxMVlZ2M3h0SUhGZVRfakQyV2dPZXZDYWU0bUZIcVM5Yzh6THIzNmExenBoMWpSRTVVYkJHajktSVI0TkZqMFVBdC0xT0UxT0hNWjJyVkJ3dzhQekhhcXRZWnRBc3YyODZ4MnVEVm02ZUFvMGUzZF9reDB6TjNEY1NXeU9JMkZwQUZOZW1EQlRtU3RacWhDX0dSY2JWLUNrTTRjMHhlM1RhQ2k4dUpMaHNMY21pMUZ4?oc=5",
-      "published": "2026-12-10T04:03:00.000Z",
-      "image": "",
-      "sourceTitle": "Tales of Reincarnation in Maydare: This World's Worst Witch Anime Adaptation Announced - Crunchyroll"
-    },
-    {
-      "id": "d3a8247976e03178",
-      "headline": "Light Novel &#039;Maydare Tensei Monogatari&#039; Receives Anime Adaptation",
-      "summary": "Kadokawa has announced an anime adaptation of Midori Yuuma's light novel about reincarnation. The announcement includes a commemorative visual by illustrator Esora Amaichi.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75040162?_location=rss",
-      "published": "2026-12-10T04:00:39.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796875126-ab514073c8accb1b8aaf6798464b784d.jpeg",
-      "sourceTitle": "Light Novel &#039;Maydare Tensei Monogatari&#039; Receives Anime Adaptation"
-    },
-    {
-      "id": "f31bcce09eae049b",
-      "headline": "\"Taskbar & Dragons,\" a \"Puzzle & Dragons\" spin-off, lets you play easily in the corner of your PC screen! Early Access b",
-      "summary": "A puzzle game spin-off launches into early access on Steam, designed for casual play in a compact PC window format.",
-      "category": "Industry",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDhpTjhzUWE1N0hGSXFjZWhZWVU1QTNRNU9LUGd5cmFXN25wMENrQ3RjQXM2ZGowVnhCS3g4TXhJS3k5bnVfWVViYTRUQzloaXFPLWt2VURhNkNZRUFnNzR0Q3JBN2UxWnlYYXNPZTdlc1RiSUZBNWp5TU54VE5fMW5n0gGCAUFVX3lxTE00OGlOOHNRYTU3SEZJcWNlaFlZVTVBM1E1T0tQZ3lyYVc3bnAwQ2tDdGNBczZkajBWeEJLeDhNeElLeTludV9ZVWJhNFRDOWhpcU8ta3ZVRGE2Q1lFQWc3NHRDckE3ZTFaeVhhc09lN2VzVGJJRkE1anlNTnhUTl8xbmc?oc=5",
-      "published": "2026-12-08T01:20:50.000Z",
-      "image": "",
-      "sourceTitle": "\"Taskbar & Dragons,\" a \"Puzzle & Dragons\" spin-off, lets you play easily in the corner of your PC screen! Early Access begins on Steam on December 23. - Saiga NAK"
-    },
-    {
-      "id": "8ec33a2ec2fb6830",
-      "headline": "Comic Con Kolkata Announced, Scheduled for March 6–7, 2027 - IGN India",
-      "summary": "Comic Con Kolkata will take place March 6–7, 2027, expanding the comic convention circuit to India's eastern region.",
-      "category": "Events",
-      "source": "Comic Con Events",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFFoY1BabXV2bUZqQldpUlZnQnpSeElrTmhLakJETXdZNWN0bXAwUVcxOHdCd0h2R044WUo4MzJCc214UUtEVFpUTUlPbENyaHZuYzdWYy1xV01kakxOVm9TRnpiMWwxWFplOTJpelBJUmJ3TFdsaDU2bXE2Y2lBUncyanJlX09kMUxYUVRyN091Vm5Qd2pETUJsZWY2Mk0?oc=5",
-      "published": "2026-12-10T03:54:08.000Z",
-      "image": "",
-      "sourceTitle": "Comic Con Kolkata Announced, Scheduled for March 6–7, 2027 - IGN India"
-    },
-    {
-      "id": "fa51086ce370062c",
-      "headline": "17 Years Later, Scar's Best Fullmetal Alchemist Line Hits Harder Than Ever",
-      "summary": "A decade and a half after its release, Fullmetal Alchemist: Brotherhood continues resonating through its memorable dialogue, with Scar's contributions standing out as particularly impactful storytelling moments.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/scar-best-fullmetal-alchemist-quote/",
-      "published": "2026-12-10T03:45:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/scar-fullmetal-alchemist-brotherhood-showing-his-tattooed-arm.jpg",
-      "sourceTitle": "17 Years Later, Scar's Best Fullmetal Alchemist Line Hits Harder Than Ever"
-    },
-    {
-      "id": "01bdb30bcb26d8f3",
-      "headline": "Best Fantasy Anime Ever Made, Ranked",
-      "summary": "Comic Book Resources ranks the top fantasy anime series, identifying five standout titles within the genre.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-fantasy-anime-ever-made-ranked/",
-      "published": "2026-12-10T03:15:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/the-adventuring-party-in-record-of-lodoss-war.jpg",
-      "sourceTitle": "Best Fantasy Anime Ever Made, Ranked"
-    },
-    {
-      "id": "5087c692d02e8c67",
-      "headline": "Vinland Saga Officially Returns With 6 Exclusive New Releases",
-      "summary": "Vinland Saga merchandise has expanded with six new exclusive releases available for fans of the historical anime series.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/vinland-saga-crunchyroll-ludwig-gigguk-collection/",
-      "published": "2026-12-10T03:00:21.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/vinland-saga-officially-returns-with-6-exclusive-new-releases.jpg",
-      "sourceTitle": "Vinland Saga Officially Returns With 6 Exclusive New Releases"
-    },
-    {
-      "id": "7e6c9a7838a862a3",
-      "headline": "Michael Caine's 8 Greatest Batman Movie Quotes, Ranked",
-      "summary": "Sir Michael Caine's portrayal of Alfred Pennyworth in Christopher Nolan's trilogy produced several iconic lines that resonated with audiences throughout the film series.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/michael-caine-alfred-pennyworth-quotes-list/",
-      "published": "2026-12-10T03:00:21.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/frbxiixx4nl01.jpg",
-      "sourceTitle": "Michael Caine's 8 Greatest Batman Movie Quotes, Ranked"
-    },
-    {
-      "id": "87ed853b9a8f1b10",
-      "headline": "Anime World Offers Condolences After Kanon, Air, Clannad Writer Jun Maeda's Death, Part II",
-      "summary": "The anime community mourns the passing of Jun Maeda, the writer behind beloved series including Kanon, Air, and Clannad. Creators, artists, and fans have shared their condolences.",
-      "category": "Creator",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-09/anime-world-offers-condolences-after-kanon-air-clannad-writer-jun-maeda-death-part-ii/.244625",
-      "published": "2026-12-10T02:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG7/cms/interest.3/244622/maeda-jun-may-2018.jpg",
-      "sourceTitle": "Anime World Offers Condolences After Kanon, Air, Clannad Writer Jun Maeda's Death, Part II"
-    },
-    {
-      "id": "ebc7d119d45b27c2",
-      "headline": "Anjo the Mischievous Gal Manga Has Anime in the Works",
-      "summary": "Yūichi Katō's comedy manga following a boy meeting a trendy girl classmate is being adapted into an anime series.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-09/anjo-the-mischievous-gal-manga-has-anime-in-the-works/.244639",
-      "published": "2026-12-10T01:40:19.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF6/encyc/A32101-2183269547.1707921145.jpg",
-      "sourceTitle": "Anjo the Mischievous Gal Manga Has Anime in the Works"
-    },
-    {
-      "id": "5c0c46d81c6f2611",
-      "headline": "Tsumiki Ogami's Not-So-Ordinary Life Manga Gets TV Anime in 2027",
-      "summary": "Miyu Morishita's boy-meets-werewolf-girl comedy manga is receiving a television anime adaptation set for 2027, featuring voice actors May Tachibana and Shūichirō Umeda, produced by A-1 Pictures.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-09/tsumiki-ogami-not-so-ordinary-life-manga-gets-tv-anime-in-2027/.244638",
-      "published": "2026-12-10T01:14:34.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/youtube/eDZv3v3qkvY.jpg",
-      "sourceTitle": "Tsumiki Ogami's Not-So-Ordinary Life Manga Gets TV Anime in 2027"
-    },
-    {
-      "id": "0060b0b129d74c37",
-      "headline": "Even the Student Council Has Its Holes! ‒ Episode 9",
-      "summary": "The ninth episode of \"Even the Student Council Has Its Holes!\" features a zoo visit tailored to a character's personal interests, offering a thoughtful slice-of-life narrative.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-9/.244637",
-      "published": "2026-12-10T00:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQM/cms/episode-review.5/244637/ss-2026-12-08-22-56-13-677.jpg",
-      "sourceTitle": "Even the Student Council Has Its Holes! ‒ Episode 9"
-    },
-    {
-      "id": "37c08fd9321b9be4",
-      "headline": "Tsumiki Ogami's Not-So-Ordinary Life TV Anime Announced for 2027 - Crunchyroll",
-      "summary": "Crunchyroll has announced a television anime adaptation of Tsumiki Ogami's Not-So-Ordinary Life, set to premiere in 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnYwalJZaGhITU14aFM2SGIyemxNaFFzMTZHSDZ1MVdscGIySk12V0RScjNGWUx2R3FLSkUzRWxUTGFUQm1QVEw3ZnBic1B3V3p1aktsOV85dUVfU1paQjlOd3htUnMtZmxuamZ6eS1mWnRfWk8xTWtwRzBubkpOaTJycnB1R0dhVnRkT0lfbzQ0T1RyeHNsN0JmSUFSZUdVeVB1NXpGSXh3dloz?oc=5",
-      "published": "2026-12-09T23:37:00.000Z",
-      "image": "",
-      "sourceTitle": "Tsumiki Ogami's Not-So-Ordinary Life TV Anime Announced for 2027 - Crunchyroll"
     }
   ]
 }
