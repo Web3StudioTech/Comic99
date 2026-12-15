@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-15T10:35:50.419Z",
+  "updated": "2026-12-15T20:09:26.358Z",
   "skipped": [
+    "ba8f82ab4c84f47f",
+    "9183a98c1c4cb83d",
     "2c6abcba92dee577",
     "b2958c048294e4b9",
     "15ddc9849a29043c",
@@ -227,6 +229,226 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "6a75c60f4a8659fe",
+      "headline": "Overgeared ‒ Episode 12",
+      "summary": "The latest episode of Overgeared emphasizes humor within its gaming fantasy narrative, delivering entertainment that appeals to fans of the genre.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/overgeared/episode-12/.244793",
+      "published": "2026-12-15T19:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/244793/overgeared-3.png.jpg",
+      "sourceTitle": "Overgeared ‒ Episode 12"
+    },
+    {
+      "id": "af0f1c9fae4525e2",
+      "headline": "Matt Dinniman Officially Confirms Title Of New Release Coming After Dungeon Crawler Carl Book 9",
+      "summary": "Matt Dinniman has announced the title of his next project following the completion of Dungeon Crawler Carl Book 9, signaling his transition away from the long-running sci-fi fantasy series.",
+      "category": "Creator",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/matt-dinniman-new-book-reveal-beasts-of-the-bright-grove/",
+      "published": "2026-12-15T19:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/dungeon-crawler-carl-official-artwork.jpg",
+      "sourceTitle": "Matt Dinniman Officially Confirms Title Of New Release Coming After Dungeon Crawler Carl Book 9"
+    },
+    {
+      "id": "821a0a6b669aaa72",
+      "headline": "Avengers: Doomsday: Paul Rudd Forgot His Own Movie",
+      "summary": "Paul Rudd tests his Marvel Cinematic Universe knowledge in a playful segment that references his appearance in Anchorman 2, connecting his comedy film past to his current superhero role.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/video/avengers-doomsday-paul-rudd-forgot-his-own-movie/",
+      "published": "2026-12-15T19:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/paul-rudd.png",
+      "sourceTitle": "Avengers: Doomsday: Paul Rudd Forgot His Own Movie"
+    },
+    {
+      "id": "2b4bb2eae48d4736",
+      "headline": "10 Best Martial Arts Anime Ever Made, Ranked",
+      "summary": "Comic Book Resources ranks the ten greatest martial arts anime series ever created, highlighting the genre's enduring significance within anime storytelling.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-martial-arts-anime-ever-made-ranked/",
+      "published": "2026-12-15T19:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/03/hajime-no-ippo-ippo-training.jpg",
+      "sourceTitle": "10 Best Martial Arts Anime Ever Made, Ranked"
+    },
+    {
+      "id": "c417a5dc3a552aae",
+      "headline": "Disney's Gargoyles Brings Its Classic Stories Roaring Back for a New Era",
+      "summary": "A collectible tied to the classic animated series is now available as enthusiasts await updates on a potential revival of the beloved show.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/disney-gargoyles-brings-classic-stories-back-for-new-era/",
+      "published": "2026-12-15T19:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/disney-s-gargoyles-at-their-castle.jpg",
+      "sourceTitle": "Disney's Gargoyles Brings Its Classic Stories Roaring Back for a New Era"
+    },
+    {
+      "id": "f403cd9a0a1ffac2",
+      "headline": "Legendary '90s Space Western Brings Back Its Iconic Gunslinger With New $176 Release",
+      "summary": "A beloved 1990s anime space Western is releasing a collectible figure of its main character, priced at $176, targeting fans and collectors.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/trigun-vash-the-stampede-figzero-figure-2027/",
+      "published": "2026-12-15T19:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/an-interstellar-seed-ship-in-trigun-stargaze.jpg",
+      "sourceTitle": "Legendary '90s Space Western Brings Back Its Iconic Gunslinger With New $176 Release"
+    },
+    {
+      "id": "5f6ef2f0b751843d",
+      "headline": "Ranma ½ Season 3 ‒ Episode 11",
+      "summary": "The latest episode of Ranma ½ Season 3 explores themes of emotional maturity and romantic readiness through its main character's development and relationships.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-11/.244760",
+      "published": "2026-12-15T18:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN0/cms/episode-review.5/244760/ranma-11.5.png.jpg",
+      "sourceTitle": "Ranma ½ Season 3 ‒ Episode 11"
+    },
+    {
+      "id": "c35e8c8fd4ab6dd7",
+      "headline": "GKIDS to Screen Chiikawa Anime Film in N. America on April 9",
+      "summary": "GKIDS will distribute the Chiikawa animated film across North America on April 9, with an English-subtitled trailer now available. The movie follows characters on a mermaid island adventure.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-15/gkids-to-screen-chiikawa-anime-film-in-n-america-on-april-9/.244815",
+      "published": "2026-12-15T17:45:32.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/youtube/W_NVKr9aSTk.jpg",
+      "sourceTitle": "GKIDS to Screen Chiikawa Anime Film in N. America on April 9"
+    },
+    {
+      "id": "a240c0feccbced52",
+      "headline": "Firefly Wedding ‒ Episode 10",
+      "summary": "Episode 10 of Firefly Wedding explores feminist perspectives through Asagiri's storyline, examining societal views on sex work and its cultural implications.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/firefly-wedding/episode-10/.244757",
+      "published": "2026-12-15T17:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHB/cms/episode-review.5/244757/screenshot-2026-12-13-164735.png.jpg",
+      "sourceTitle": "Firefly Wedding ‒ Episode 10"
+    },
+    {
+      "id": "725c90b82d634c5f",
+      "headline": "Final Love Live! Nijigasaki High School Idol Club Anime Film Streams Main Trailer",
+      "summary": "The upcoming Love Live! Nijigasaki High School Idol Club film has released its main trailer. Theater screenings will feature rotating opening and ending sequences across different showings.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-15/final-love-live-nijigasaki-high-school-idol-club-anime-film-streams-main-trailer/.244813",
+      "published": "2026-12-15T17:00:24.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJB/youtube/WQ-oxD6IuGM.jpg",
+      "sourceTitle": "Final Love Live! Nijigasaki High School Idol Club Anime Film Streams Main Trailer"
+    },
+    {
+      "id": "66b2e87d484ead82",
+      "headline": "Nia Liston: The Merciless Maiden Volumes 5-8 Light Novel Review",
+      "summary": "Nia Liston: The Merciless Maiden volumes 5-8 continues following its protagonist, a young martial arts champion who has achieved widespread fame despite her elementary school age.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-5-8/.243823",
+      "published": "2026-12-15T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI2/cms/review.2/243823/nia-liston-merciless-maiden-volume-5-cover-art.jpg",
+      "sourceTitle": "Nia Liston: The Merciless Maiden Volumes 5-8 Light Novel Review"
+    },
+    {
+      "id": "6171a5f44deffb48",
+      "headline": "&#039;Bai Ri Cheng Wang&#039; Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo",
+      "summary": "The Chinese web anime Crowned in a Hundred Days has revealed its Japanese voice cast, theme songs, and promotional video ahead of its January 7 premiere under the Japanese title Ore ga 100-nichi de Ou ni Naru.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75058888?_location=rss",
+      "published": "2026-12-15T16:24:23.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797351660-e9d3218890bf86dfbfd5fcb4859cb631.jpeg",
+      "sourceTitle": "&#039;Bai Ri Cheng Wang&#039; Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo"
+    },
+    {
+      "id": "b95f245b9d4abf9c",
+      "headline": "Muse Malaysia Brings Merchandise, Photo Ops & Exclusive Freebies To Comic Fiesta 2026 - THE MAGIC RAIN",
+      "summary": "Muse Malaysia will participate in Comic Fiesta 2026, offering merchandise, photo opportunities, and exclusive giveaways at the event.",
+      "category": "Events",
+      "source": "Malaysia ACG Events",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSHpmUmlJWm9ZVmZ0eXplNWZsVnI0VjlNZnFabWxzYWJEZHRSU0dNaDRHT0NSalQ5VGl2ZUdlMEt3VTRPanBGY0RDTnZfUHNya1YtdXUzSjl2QTBRa1hUbDAxaFlaSWlzOGhGTDVfUmRlaVUxMmNtemk0cS1EN0JsOFl6QURPc2dURHNmQXhZbVBKc3NGTHh0ZG1rQlRzWGp3M1VLekhLa3h4b1g0aVVxWmJfb0VLekU?oc=5",
+      "published": "2026-12-15T16:06:37.000Z",
+      "image": "",
+      "sourceTitle": "Muse Malaysia Brings Merchandise, Photo Ops & Exclusive Freebies To Comic Fiesta 2026 - THE MAGIC RAIN"
+    },
+    {
+      "id": "fc8e6fc19c8598db",
+      "headline": "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki Game Launches on iOS, Android in Spring 2027 - Anime News Network",
+      "summary": "A mobile action game based on the Demon Slayer franchise will release on iOS and Android during spring 2027.",
+      "category": "Anime",
+      "source": "Demon Slayer News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlM2VzdJNDZtb08wbkNNSU0tNU5veTJKVXdaTmJaNUVIUFBKeVFLVUdQRFo3dW9jUi16R0UtU0hsQzRDQjlfQklsbHNxQVJWYl9OSnZFVFN4ZHZSekxzaGV3RWRLems0Q1ZMY0N6dl9xWDdLczJ5clg1VmJfY2pVNlZ2U2pVczBUWkNuSVN5LVB4WGhMQTNLN3lCOF8wZG8tZzI1bWJuVFM3TjVJRjNOMThOVDdiSzE3QUtMa2VBNWxVRU8yLTN4UktWNF9rbWtIWndjQXg3UzUzUFVnR2c?oc=5",
+      "published": "2026-12-15T16:00:56.000Z",
+      "image": "",
+      "sourceTitle": "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki Game Launches on iOS, Android in Spring 2027 - Anime News Network"
+    },
+    {
+      "id": "bb0943661d165bb3",
+      "headline": "Sakamoto Days Creator Draws Ichigo, Deku, Asta and Yuji for New Shonen Jump Battle Manga Award - Anime Corner",
+      "summary": "The creator of Sakamoto Days has contributed artwork featuring characters from multiple popular shonen series for a new Jump battle manga award initiative.",
+      "category": "Creator",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGJ1RFdMQjd4c2k1SnZBNHJZbzlOSTV6cW01TzNZUGxEREZtRVlOeHJPYzllazNGc0dTalVYUVdSYnozVFVFdEMwcElYU0EtaUlrM3BvcWJub3RlU1hDdjdxcmpLOTBzWjRpMW0tZmVoY2l5UW9VVnZtc1RNbmplQnh0Z0tZWk1kaUcxNXRMUFhsdHdxNVFBNUZaTWw4UkE0Zmh3cXM0U0Q4SlFkZmZFOU5RY3QyeGs?oc=5",
+      "published": "2026-12-15T15:29:47.000Z",
+      "image": "",
+      "sourceTitle": "Sakamoto Days Creator Draws Ichigo, Deku, Asta and Yuji for New Shonen Jump Battle Manga Award - Anime Corner"
+    },
+    {
+      "id": "31197b005d15aaab",
+      "headline": "Bay Area Nerd Events This Weekend: December 17th to December 20th, 2026 - 8Bit/Digi",
+      "summary": "The Bay Area is hosting nerd-focused events from December 17-20, 2026, featuring 8Bit/Digi programming for enthusiasts in the region.",
+      "category": "Events",
+      "source": "Collectible Events",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUZUSnZTZ1g3TERBWGN4d1Q5NWRTemhGRmJtaVBJVmx3cm13VDlrd2VTeXFMcGh6QVNUWXNUQVZFYklrV0MzUzZDb2JUeVpvM2FGdXNpQzFsSzBhQ284Wkd2TGNYQjhtbVVDRDdvcHBpWmdBWmlZaTVLaU9BUm03eg?oc=5",
+      "published": "2026-12-15T14:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Bay Area Nerd Events This Weekend: December 17th to December 20th, 2026 - 8Bit/Digi"
+    },
+    {
+      "id": "d1d21da1fbce7f1e",
+      "headline": "&#039;Juuheisou-gata Joshikousei&#039; Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut",
+      "summary": "The anime adaptation of neco's Heavily Armed High School Girls multimedia franchise announced its main cast, staff, opening theme, and visual ahead of its Spring 2027 premiere.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75058237?_location=rss",
+      "published": "2026-12-15T11:18:18.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797333262-6543b85bd772d6a25a517cb9a5cc7cd2.jpeg",
+      "sourceTitle": "&#039;Juuheisou-gata Joshikousei&#039; Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut"
+    },
+    {
+      "id": "119ee792f68f46b9",
+      "headline": "Jujutsu Kaisen & Chainsaw Man Studio Teases Jump Festa 2027 Reveals With Hype Trailer - Watch Now - ComicBook.com",
+      "summary": "MAPPA studio has released a promotional trailer ahead of Jump Festa 2027, teasing upcoming announcements related to Jujutsu Kaisen and Chainsaw Man.",
+      "category": "Events",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2hSYzZzV0Y2R2ltNW1NNlc0Z3hEWHk3Ny1aWlI0ZW9rQllhcEZ5VnNORldXeVBMZ2tNVUx0cGdJS2Jvd2tVNW9oQkU5X0FKbVRRaTFwMTNvV0k3d1IydlN3UHREZzd2ZE9FMGdVR0J5M3ktUmFZRmlNUnJ6eDhJM2Z1cl9fZGQwR0N5dm95UElnVE53NWViSzhLbzVWaHB4ZVN1UlpLVmY3NEJnMVJNVnBWdnhRVVdaVHJ1cHZNNDR1eVhmc1E?oc=5",
+      "published": "2026-12-14T21:27:24.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen & Chainsaw Man Studio Teases Jump Festa 2027 Reveals With Hype Trailer - Watch Now - ComicBook.com"
+    },
+    {
+      "id": "2ce54d17853c89b2",
+      "headline": "Jujutsu Kaisen’s Strongest Disciple Manga Officially Confirms Anime Adaptation - FandomWire",
+      "summary": "A spin-off manga from the Jujutsu Kaisen franchise has received an official anime green light, expanding the series' multimedia presence.",
+      "category": "Adaptation",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM2RFdW5KWkx6UkY3bTU2MW9tRG5Dd0wwNDhEVEJrZWFJWVJfb1JtUlZHeDJ3YlhZYkpEWE04ZXc3Tlh4R0RvMlp4bmdDV09namRFMmw2STlBZ2dHb3ZzRno4aGY1VDNEWl9sU3JncTdtTExEbno4ck1IUW9zczBzb0Jnb0pjQ2py?oc=5",
+      "published": "2026-12-14T12:32:21.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen’s Strongest Disciple Manga Officially Confirms Anime Adaptation - FandomWire"
+    },
+    {
+      "id": "bf762d0732e33b24",
+      "headline": "16 Best Chinese Anime, Ranked - Comic Book Resources",
+      "summary": "Comic Book Resources has compiled a ranked list of the most notable Chinese animated series, highlighting standout works from the donghua animation industry.",
+      "category": "Anime",
+      "source": "Donghua Animation",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HM3E4M1JXV29TWG5KQVE4Z3h3eVVMWUZWQVZJckc0bkdlcTlVaUlZZGI0WlhwWllVek5qTzdlUjltWEU4RlU2LTBpazFxdXE2bGRoNVh6VFUtSWs?oc=5",
+      "published": "2026-12-14T01:15:00.000Z",
+      "image": "",
+      "sourceTitle": "16 Best Chinese Anime, Ranked - Comic Book Resources"
+    },
     {
       "id": "cc4fec2da8ace327",
       "headline": "New &#039;Digimon&#039; TV Anime &#039;Digimon Ao no Akashi&#039; Reveals Main Cast, Staff, Main Promo, Spring 2027 Debu",
@@ -1326,226 +1548,6 @@
       "published": "2026-12-11T19:15:53.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY0/youtube/r0YiGg2e15Q.jpg",
       "sourceTitle": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast"
-    },
-    {
-      "id": "6fefb70aca196371",
-      "headline": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
-      "summary": "A new anime adaptation following the romantic behaviors of real penguins is set to premiere in April 2027, with trailer, visual, cast, and staff details now revealed.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
-      "published": "2026-12-11T17:58:27.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH2/cms/news.10/244703/sumida-penguin-renai-hakusho.webp",
-      "sourceTitle": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins"
-    },
-    {
-      "id": "08f386944473f38a",
-      "headline": "&#039;Arcanadea&#039; Announces Supporting Cast, Staff, Theme Songs",
-      "summary": "The Arcanadea anime adaptation has revealed its supporting cast and theme songs ahead of its January 10 premiere on TV Asahi's NUMAnimation block.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75044831?_location=rss",
-      "published": "2026-12-11T16:34:00.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797006663-298dce39cfa16b4f7c550c63fe800e15.jpeg",
-      "sourceTitle": "&#039;Arcanadea&#039; Announces Supporting Cast, Staff, Theme Songs"
-    },
-    {
-      "id": "ca67dc8a03f55a81",
-      "headline": "MCD: Magical Crime Department - Daisuke Miyata - MANGA Plus by SHUEISHA",
-      "summary": "Daisuke Miyata's new series about a magical crime department is now available through MANGA Plus by Shueisha's digital platform.",
-      "category": "Manga",
-      "source": "Manga Plus News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNcTYzd1Q0eVRoU2FKTFVCbkxpczVFYm9XcEszNzhfT0IzVzFrclNtNUJLa1BiN1pCRWlQRlpCSm5xODdHOXpfS0ZZa3lzM1F2YW93Z0JzRVJaQQ?oc=5",
-      "published": "2026-12-11T14:55:03.000Z",
-      "image": "",
-      "sourceTitle": "MCD: Magical Crime Department - Daisuke Miyata - MANGA Plus by SHUEISHA"
-    },
-    {
-      "id": "cfc25932d1799359",
-      "headline": "Jujutsu Kaisen Strongest Culling Game Sorcerers Assemble for 12 New Official Releases - Essential Japan",
-      "summary": "Jujutsu Kaisen releases 12 new official merchandise items featuring characters from the Culling Game arc, expanding the franchise's product lineup.",
-      "category": "Other",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlRueW9UT3hQcWJhaDZXQ204Rkg5WkNlZzM2clNfSzFsWG5xX2FLS3FjWkpVZ0tDVEdvdTFpLWVmVEk0aFBub0RaUkN1eGFtTXdJLXVxNXZ6OUhFT3M4WVVVdjQtb3JVbWw2dzM1WnVRWFBlTHZ0eDRaQ0FTQWVNbXBoUEhPY2FHeHRoWjJLcUhKUmg4MS1UV3prblpzN0k5SFd2dHFoNUdaaHktX2FUSG5NSEhVb1A3UjRB?oc=5",
-      "published": "2026-12-11T04:19:00.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Strongest Culling Game Sorcerers Assemble for 12 New Official Releases - Essential Japan"
-    },
-    {
-      "id": "0e902ba1d8d0b823",
-      "headline": "Must-Read Manga of 2026 - Publishers Weekly",
-      "summary": "Publishers Weekly has compiled a list of recommended manga titles for 2026, highlighting standout works from the year.",
-      "category": "Manga",
-      "source": "Manhua News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblZUWUJFLWVFWDF3RnZLRzNMdl9Gb2JHTDR5Ym8yeElhVkFnbDBNVnB4RmpmRldFNjVWNWxZSEhBVldDYVdMX0tETmVEZzVHT3JvQVg5RmFhX2dzTF9faHhZcW5jQlZmQXVMYk54TVFfejFob1FFWEd3b0dveEpfMXJLZEFSODg5TFhzMWFheVNHcjIwTVNfWWNXYlZSU1p0bGhGeHRoRXBjOFBpblE?oc=5",
-      "published": "2026-12-09T15:04:29.000Z",
-      "image": "",
-      "sourceTitle": "Must-Read Manga of 2026 - Publishers Weekly"
-    },
-    {
-      "id": "f52a0fb85e023df6",
-      "headline": "Ultra-Violent Breakout Comic Chainkata Gets Historic Reprinting",
-      "summary": "An action-oriented comic titled Chainkata is being given a historic reprint, marking a rare distinction for the series.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/chainkata-1-and-2-get-historic-reprinting/",
-      "published": "2026-12-11T16:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/chainkata-chainsaw-header.jpg",
-      "sourceTitle": "Ultra-Violent Breakout Comic Chainkata Gets Historic Reprinting"
-    },
-    {
-      "id": "fe715f1be4b60bba",
-      "headline": "10 Anime Series Since 2000 That Still Set the Standard, Ranked",
-      "summary": "Comic Book Resources ranks ten anime releases from the 2000s onward, highlighting series like Mushishi and Fullmetal Alchemist: Brotherhood as defining works that continue to influence the medium's standards.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-anime-since-2000-set-standard/",
-      "published": "2026-12-11T16:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/characters-prepare-for-battle-in-fullmetal-alchemist-brotherhood.jpg",
-      "sourceTitle": "10 Anime Series Since 2000 That Still Set the Standard, Ranked"
-    },
-    {
-      "id": "847f320833bf891f",
-      "headline": "Transformers Brings Back Megatron's Most Powerful Armada Form With New $100 Release",
-      "summary": "A new Takara release of a Megatron action figure offers an anime-accurate design based on his appearance from 2002's Transformers: Armada, available at a $100 price point.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/transformers-megatron-armada-burning-release/",
-      "published": "2026-12-11T16:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/transformers-burning-megatron.jpg",
-      "sourceTitle": "Transformers Brings Back Megatron's Most Powerful Armada Form With New $100 Release"
-    },
-    {
-      "id": "3dc9fe6bfa91820a",
-      "headline": "Keanu Reeves Returns to Cyberpunk in Netflix’s New 8-Episode Series",
-      "summary": "Netflix is developing an eight-episode series set in the Cyberpunk universe, featuring the return of a character from the video game franchise.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/netflix-cyberpunk-night-city-stories/",
-      "published": "2026-12-11T15:43:38.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/night-city-stories-logo-header.jpg",
-      "sourceTitle": "Keanu Reeves Returns to Cyberpunk in Netflix’s New 8-Episode Series"
-    },
-    {
-      "id": "c194e06253ccedc1",
-      "headline": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
-      "summary": "The Arcanadea TV anime will premiere January 9 with additional cast members Yoko Hikasa, Ryōtarō Okiayu, and Tomokazu Sugita confirmed. Theme song artists have also been announced.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
-      "published": "2026-12-11T15:42:09.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/cms/news.10/244701/arcanadea-cast.jpg",
-      "sourceTitle": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere"
-    },
-    {
-      "id": "8e0b7e7b51a4d203",
-      "headline": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January",
-      "summary": "The horror anthology series Yamishibai: Japanese Ghost Stories is set to continue with an 18th season, alongside a PC game launching in January.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/yamishibai-japanese-ghost-stories-anime-gets-18th-season-pc-game-in-january/.244700",
-      "published": "2026-12-11T15:08:55.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFN/cms/news.10/244700/kv-4.jpg",
-      "sourceTitle": "Yamishibai: Japanese Ghost Stories Anime Gets 18th Season, PC Game in January"
-    },
-    {
-      "id": "55dc3db65fb2acfa",
-      "headline": "Understanding Xenoblade Chronicles",
-      "summary": "Nintendo's Xenoblade Chronicles franchise explores intricate narratives and expansive worlds, distinguishing itself through thematic complexity compared to other titles in the publisher's portfolio.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/feature/2026-12-11/understanding-xenoblade-chronicles/.237052",
-      "published": "2026-12-11T14:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g58/cms/feature/237052/07.jpg",
-      "sourceTitle": "Understanding Xenoblade Chronicles"
-    },
-    {
-      "id": "6b40185b13f6a6dc",
-      "headline": "Suikoden: The Anime ‒ Episode 10",
-      "summary": "The tenth episode of the Suikoden anime adaptation explores themes of time management and daily life through its narrative.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-10/.244687",
-      "published": "2026-12-11T13:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/cms/episode-review.5/244687/suikoden10.png.jpg",
-      "sourceTitle": "Suikoden: The Anime ‒ Episode 10"
-    },
-    {
-      "id": "2b344ae8aaf6801f",
-      "headline": "FX Fighter Kurumi-chan ‒ Episode 11",
-      "summary": "Episode 11 of FX Fighter Kurumi-chan features character dynamics, with reviewers noting contrasting personalities between two cast members in the series.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-11/.244674",
-      "published": "2026-12-11T12:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI4/cms/episode-review.5/244674/fxfk111.jpg",
-      "sourceTitle": "FX Fighter Kurumi-chan ‒ Episode 11"
-    },
-    {
-      "id": "3a148de046066c03",
-      "headline": "Naruto and Sasuke Voice Actors Confirmed for 2026 Reunion in Official 2-Day Event - FandomWire",
-      "summary": "The original voice actors for Naruto and Sasuke will reunite at an official two-day event scheduled for 2026.",
-      "category": "Events",
-      "source": "Naruto Boruto News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5URDVycUdXYzNVMUlocUlmWTlXUWgwZEI3MmhvZmV0VHZVcl85dlYtWVhjVVptMFdubGlQaFc0bVVETzd5OVh1YS1hX2tDNzhxZXA2OXRTMFRLbEY4UlVoUElLaTFxNElDbTZ0UmN2eERSV0JoZF96LWVtaURMUFU?oc=5",
-      "published": "2026-12-11T10:27:52.000Z",
-      "image": "",
-      "sourceTitle": "Naruto and Sasuke Voice Actors Confirmed for 2026 Reunion in Official 2-Day Event - FandomWire"
-    },
-    {
-      "id": "0647617d2c840543",
-      "headline": "Black Night Parade Anime Adaptation Announced for 2027 - Crunchyroll",
-      "summary": "Crunchyroll has announced an anime adaptation of Black Night Parade scheduled for 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSmluOS04Yy1zS3dEOEhIemZma0l5czJ0QkR3RW9QQVdmMDNjNi1DbEROcm1DRVBBTFNBZHBab1BRSXQyUkVNVlUxWVpCc0lib2NONFJ5c0JLSldFaHZXU1dxZHNXTUoxN1dQSXBUOEJ1WlZaM0xwbWxIbWQ2dmFiWnhIangwS3FodFlDUzd5dnlwTTZQSmhMM2g3d3FhcXltNmtieDVFNWdhSjJVRzFFZkJHQTltTzg3Uktvckhmam5fdEIxVFAzcjVvaVVkN3FJ?oc=5",
-      "published": "2026-12-11T10:23:27.000Z",
-      "image": "",
-      "sourceTitle": "Black Night Parade Anime Adaptation Announced for 2027 - Crunchyroll"
-    },
-    {
-      "id": "9730ac060f1d8c29",
-      "headline": "&#039;Ore to Yuu-nii!&#039; Reveals Additional Cast, Staff, Opening Theme, Main Promo",
-      "summary": "The anime adaptation of Miyuki Nakayama's boys love manga will debut on Tokyo MX in January. The production revealed additional cast members, staff details, opening theme, and promotional materials.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75043911?_location=rss",
-      "published": "2026-12-11T09:41:49.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796981991-5ba7ac96c53af8ce9cb46147660d747c.jpeg",
-      "sourceTitle": "&#039;Ore to Yuu-nii!&#039; Reveals Additional Cast, Staff, Opening Theme, Main Promo"
-    },
-    {
-      "id": "1747696b088db875",
-      "headline": "Manga &#039;Black Night Parade&#039; Gets TV Anime in 2027",
-      "summary": "Good Smile Company has announced a television anime adaptation of Hikaru Nakamura's Black Night Parade manga, set to premiere in 2027. The studio has revealed the main cast and staff alongside promotional materials.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75043889?_location=rss",
-      "published": "2026-12-11T09:20:14.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796980749-28da98f957da811f6882f53e8001750a.jpeg",
-      "sourceTitle": "Manga &#039;Black Night Parade&#039; Gets TV Anime in 2027"
-    },
-    {
-      "id": "5353acfc8ae84ef1",
-      "headline": "A Reincarnated Witch Spells Doom Anime Adaptation Announced for 2027 - Crunchyroll",
-      "summary": "Crunchyroll has announced an anime adaptation of \"A Reincarnated Witch Spells Doom,\" set to premiere in 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOam5EUlc4V1dnUHZzOUR5djdzVG05aGhicmF4X2pPUnpac09jTGd6ZS1uRi1YOWlkUGNRWjU5VVk2UWQ3RENRcGFXR3E1WldRZ2IzN05OYW8wVmdsUUk1aXhzQmJJWC1uYkl6SjlqM3hPT1VzakNxVkZueTFCOFBzdXB1bVAyR3VSTEo4ZFA3MS1JeDR1V2NTMFFFc0JnbjdKeENvQ2o2MEZLdXdpSFZhdi1aTjZwUHo1Q1NvcXhmcTdMal9LU1FxUjdIdnplSkkwSjJna2pR?oc=5",
-      "published": "2026-12-11T09:01:00.000Z",
-      "image": "",
-      "sourceTitle": "A Reincarnated Witch Spells Doom Anime Adaptation Announced for 2027 - Crunchyroll"
-    },
-    {
-      "id": "357395151bb4e505",
-      "headline": "Manga &#039;Tensei Majo wa Horobi wo Tsugeru&#039; Receives TV Anime Adaptation in 2027",
-      "summary": "Kadokawa has announced a television anime adaptation of the manga series by Tail Yuzuhara and sora, set to premiere in 2027. The studio revealed the official website alongside main staff details and promotional artwork.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75043506?_location=rss",
-      "published": "2026-12-11T09:00:03.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796966918-b16ae4c2cf6983ead559012d4140b7a6.jpeg",
-      "sourceTitle": "Manga &#039;Tensei Majo wa Horobi wo Tsugeru&#039; Receives TV Anime Adaptation in 2027"
     }
   ]
 }
