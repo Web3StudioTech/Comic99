@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-14T15:28:40.613Z",
+  "updated": "2026-12-15T10:35:50.419Z",
   "skipped": [
+    "2c6abcba92dee577",
+    "b2958c048294e4b9",
     "15ddc9849a29043c",
     "5b77be87027847a2",
     "89d136257fb91fad",
@@ -225,6 +227,215 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "cc4fec2da8ace327",
+      "headline": "New &#039;Digimon&#039; TV Anime &#039;Digimon Ao no Akashi&#039; Reveals Main Cast, Staff, Main Promo, Spring 2027 Debu",
+      "summary": "Toei Animation unveiled cast and staff details for the upcoming Digimon television series Digimon Ao no Akashi, set to premiere in Spring 2027 on Fuji Television.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75058168?_location=rss",
+      "published": "2026-12-15T10:20:08.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797329949-48ff3cb16562de8b3094fdc71b687def.jpeg",
+      "sourceTitle": "New &#039;Digimon&#039; TV Anime &#039;Digimon Ao no Akashi&#039; Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut"
+    },
+    {
+      "id": "b0e43486be6c7257",
+      "headline": "Necromancer Isekai Anime Streams Teaser",
+      "summary": "A new isekai anime featuring a necromancer protagonist is set to premiere in 2027, following a character's journey from abandoned villager to imperial favor.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
+      "published": "2026-12-15T08:02:15.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHO/youtube/9dLKNxWn7ro.jpg",
+      "sourceTitle": "Necromancer Isekai Anime Streams Teaser"
+    },
+    {
+      "id": "9fd01a266a5acbf6",
+      "headline": "Hong Kong Comics Support Programme Returns to Comic Fiesta 2026 With 17 Renowned Artists - THE MAGIC RAIN",
+      "summary": "The Hong Kong Comics Support Programme will participate in Comic Fiesta 2026, bringing 17 established artists to the Malaysian event.",
+      "category": "Events",
+      "source": "Malaysia ACG Events",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXZMT29vZGdBLWtMU1plN055M2lKUk5OeVZvTElEcTBHZlFFNXNDNHo0VThGMDNzWF9rcUtOeElYZmVOajJ2blJCQmpEcGtqWkxLeHVzYXNxZTEyaXlwZXR6dWJqOUJpX3VPZGFhNkE1dnY5d2VRTThKZm5aNWRuWjFmbUY0NWtZZXc5QXlaYTJLQVJHV18zcXJna3NUczBUREI1eTBLSEhKSHl4Uk13TWt6M05PZl9ZUWJPV1htSQ?oc=5",
+      "published": "2026-12-15T07:49:10.000Z",
+      "image": "",
+      "sourceTitle": "Hong Kong Comics Support Programme Returns to Comic Fiesta 2026 With 17 Renowned Artists - THE MAGIC RAIN"
+    },
+    {
+      "id": "204d9f80e5e654c0",
+      "headline": "Resident Evil's Original Claire Redfield Is 'Pissed' About the Code Veronica Remake Trailer",
+      "summary": "The original voice actor of Claire Redfield has expressed dissatisfaction with the character's appearance in the upcoming Code Veronica remake trailer.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/resident-evil-code-veronica-remake-claire-voice/",
+      "published": "2026-12-15T04:55:46.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/resident-evil-code-veronica.jpg",
+      "sourceTitle": "Resident Evil's Original Claire Redfield Is 'Pissed' About the Code Veronica Remake Trailer"
+    },
+    {
+      "id": "379685c22365153d",
+      "headline": "Studio Ghibli's 4,200-Piece LEGO Set Returns for a Second Round With Major Milestone",
+      "summary": "LEGO has relaunched a 4,200-piece Studio Ghibli set on LEGO Ideas, featuring builds from acclaimed films including Spirited Away and Kiki's Delivery Service.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/studio-ghibli-4200-piece-lego-set-10k-milestone/",
+      "published": "2026-12-15T04:55:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/studio-ghibli-fans-get-one-step-closer-to-official-lego-set.jpg",
+      "sourceTitle": "Studio Ghibli's 4,200-Piece LEGO Set Returns for a Second Round With Major Milestone"
+    },
+    {
+      "id": "2c065b2615aebc0d",
+      "headline": "10 Best Life Lessons Calvin & Hobbes Taught Us",
+      "summary": "A retrospective examines the enduring moral lessons embedded within the classic comic strip about two unlikely friends and their shared adventures.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-life-lessons-calvin-hobbes-comics/",
+      "published": "2026-12-15T04:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/09/Calvin-and-Hobbes-having-fun_making-faces_-exploring.jpg",
+      "sourceTitle": "10 Best Life Lessons Calvin & Hobbes Taught Us"
+    },
+    {
+      "id": "014021dddbee069b",
+      "headline": "All 18 Pokémon Types, Ranked By Total Number",
+      "summary": "A new ranking examines how the eighteen elemental classifications in Pokémon are distributed across different species, revealing significant variation in representation among the creature types.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/every-pokemon-type-ranked-by-total-number-of-pokemon/",
+      "published": "2026-12-15T04:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/12/all-18-pok-mon-types-ranked-by-strength.jpg",
+      "sourceTitle": "All 18 Pokémon Types, Ranked By Total Number"
+    },
+    {
+      "id": "9091ff6f343019ec",
+      "headline": "Uru Okabe Teases Yajin Game Based on Manga",
+      "summary": "Creator Uru Okabe has announced a video game adaptation of the manga Yajin, with the game continuing the original story upon its 2028 release.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/uru-okabe-teases-yajin-game-based-on-manga/.244748",
+      "published": "2026-12-15T03:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN4/cms/news.7/214016/yajin.jpg.png.jpg",
+      "sourceTitle": "Uru Okabe Teases Yajin Game Based on Manga"
+    },
+    {
+      "id": "61b39c5641f51a5a",
+      "headline": "Demon Slayer Trio Serve Your Orders as Figures in McDonald's Uniforms",
+      "summary": "McDonald's has partnered with Demon Slayer to create collectible figures of main characters dressed in fast-food worker uniforms.",
+      "category": "Other",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-14/demon-slayer-trio-serve-your-orders-as-figures-in-mcdonald-uniforms/.244776",
+      "published": "2026-12-15T02:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/youtube/mClkSt2HJlg.jpg",
+      "sourceTitle": "Demon Slayer Trio Serve Your Orders as Figures in McDonald's Uniforms"
+    },
+    {
+      "id": "00bcddb5eb8aca77",
+      "headline": "The Walking Dead Franchise Orders 2-Season Anime Series",
+      "summary": "The Walking Dead franchise has greenlit a two-season anime series set in Japan during a zombie outbreak, with production taking place locally.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-walking-dead-franchise-orders-2-season-anime-series/.244790",
+      "published": "2026-12-15T01:15:18.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIY/cms/news.10/244790/walkingdead.jpg",
+      "sourceTitle": "The Walking Dead Franchise Orders 2-Season Anime Series"
+    },
+    {
+      "id": "d419d32a04c1961f",
+      "headline": "Jujutsu Kaisen, One Piece Manga Rank on NYT December Bestseller List",
+      "summary": "Jujutsu Kaisen's first volume secured a spot on The New York Times' monthly Graphic Books and Manga bestseller list, ranking at number seven.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-14/jujutsu-kaisen-one-piece-manga-rank-on-nyt-december-bestseller-list/.244779",
+      "published": "2026-12-15T01:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g5E/herald/203849/jjk-1.jpg",
+      "sourceTitle": "Jujutsu Kaisen, One Piece Manga Rank on NYT December Bestseller List"
+    },
+    {
+      "id": "9bbbf630d571d7e3",
+      "headline": "2026 Anime Expo draws thousands, boosts cosplay, panels and big industry announcements - KBAK",
+      "summary": "The 2026 Anime Expo attracted large crowds and featured costume competitions, discussion panels, and significant announcements from industry figures.",
+      "category": "Events",
+      "source": "Anime Expo News",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbkhKSC1UclpCaDR3a0J4VFQ3OGRvUjV6U2dhWTV6MF8wV1VxenZYa3ZyMFNrMUNOU1VXeEs2MVRvY3hCWTJDRkJTdXB4UG0wTkhzbE4yS1B3YzJCOVdlZ09zZlFPUjNkV1dHQ092RWZOV1dwcngxLWZaMVR1eENUR2FSbG5zdWV6T0NlMDZHM0MwM3Q3NVlyTjMwTjVPQTJENS0wdzB1VUJLczkzcE1nSEJYeHJmb3kwMUJvWU1aUVBjWmNyWDNJNUp5cE5lRTRjb25ramt6eXJHVzlub1lnZktGYWJHMmpyWEFHRVpUSHQ3a3JmczVnZ0dTcEV1YnBET3R1RktLU3RCcWo1Z2RUZ1ZaNThLaWNfT3VUSFFXV0ZUWlV0Mkd5T3pzVVpSZFc5WjdXMnFuTUxTYk9QQ1lENW1zS0E1RkgyM3RkcUYwRzQ?oc=5",
+      "published": "2026-12-15T00:19:08.000Z",
+      "image": "",
+      "sourceTitle": "2026 Anime Expo draws thousands, boosts cosplay, panels and big industry announcements - KBAK"
+    },
+    {
+      "id": "918c6af6f31cf1c0",
+      "headline": "Jujutsu Kaisen Ranks #3 on Bookscan's November Adult Graphic Novel List in U.S.",
+      "summary": "Jujutsu Kaisen placed third on Bookscan's November adult graphic novel rankings in the U.S., alongside 15 other manga titles including One Piece and Witch Hat Atelier.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-ranks-no.3-on-bookscan-november-adult-graphic-novel-list-in-u.s/.244775",
+      "published": "2026-12-15T00:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.9/233176/81tmhlrlejl._sl1500_.jpg",
+      "sourceTitle": "Jujutsu Kaisen Ranks #3 on Bookscan's November Adult Graphic Novel List in U.S."
+    },
+    {
+      "id": "5765c6706b32b2f5",
+      "headline": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027 - Anime News Network",
+      "summary": "The Jujutsu Kaisen manga will receive its sixth stage play adaptation, scheduled for April 2027. This marks another theatrical expansion for the popular series.",
+      "category": "Adaptation",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2Z2WWhDSlhESlBPN0E1NnlhcF9HN2lWNzN3NVVidmt3RjJIN2swZlNNTGRGRXZFVE0tOFlfU0hrQ2tzTFlJbXdfcFEzRktUVVhGZGZ0SEttdVBwUWN1T181YjQ1YmZiZXlwX1IzdmVsczhkcjVuOEtyV1FjdnItanZhM3ZzSHF6MkxvVFVOczdzSWRpem5Qb2lpdTdyTkZFWk9XenRiUGt3cFpOZjFZQQ?oc=5",
+      "published": "2026-12-14T20:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027 - Anime News Network"
+    },
+    {
+      "id": "ea7379dbd15428b9",
+      "headline": "Web Manga &#039;Fantasy Bishoujo Juniku Ojisan to&#039; Concludes Serialization",
+      "summary": "The web manga following an ordinary man reincarnated as a fantasy beauty has concluded its serialization after more than eight years and 277 chapters. Creator Yuu Tsurusaki announced plans for an epilogue.",
+      "category": "Manga",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75055936?_location=rss",
+      "published": "2026-12-14T17:08:27.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797267890-b82fe5edfed7ff1f3418c18bd278ebed.jpeg",
+      "sourceTitle": "Web Manga &#039;Fantasy Bishoujo Juniku Ojisan to&#039; Concludes Serialization"
+    },
+    {
+      "id": "a48da18bd7caa1ad",
+      "headline": "Spring Storm and Monster TV Anime Announced for 2027 - Crunchyroll",
+      "summary": "Crunchyroll has announced television anime adaptations of Spring Storm and Monster scheduled for 2027.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkh1Um51RFhXbjhWNWJYTHBOcjN0U3o4SUNuMXRXOEl0ZDhUc3g0b19JcFdXTC1DOXRoTXpzeWNIM3NZT3M0b0g1eWZnWUpHamlDS1J5SHFUR0k1UExHbXdPQVdZb1FNUXQtRTBuVlEwWjhNVzdaWi1FM1lBQllzUVBpRjJIdjRXSEllUWlsbm1HNHlsV1ZjSU5jUzdlSWR2OHRhYXlR?oc=5",
+      "published": "2026-12-14T16:21:00.000Z",
+      "image": "",
+      "sourceTitle": "Spring Storm and Monster TV Anime Announced for 2027 - Crunchyroll"
+    },
+    {
+      "id": "757aa50721a7e7c4",
+      "headline": "Cosplay, gaming + more: Your guide to Kami-Con, Feb. 12–14, 2027 [SAVE NOW] - Bham Now",
+      "summary": "Kami-Con is scheduled for February 12–14, 2027, and will feature cosplay, gaming, and additional entertainment activities. Early registration is now available.",
+      "category": "Events",
+      "source": "Cosplay Contest News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGVrTEJZMGU3WlZxZjFER2I0OTdpSnFOSzNaQjk1MDJ1aDRjUTFZWWdWeTJrN2dPUkVUTXFZUjhhaWFCOGFGNGxmWktsZXBGWFFqRWdLdDhUNmhaYVNoSEZMQS1FbUsxZHowdzJkSmc5N2FCQm5fNEp0TW8wRVRjX3UyWk5lVk9DT3JRRkV3bTYxWFVsaGFNd2N3dmtoTWc?oc=5",
+      "published": "2026-12-14T15:58:50.000Z",
+      "image": "",
+      "sourceTitle": "Cosplay, gaming + more: Your guide to Kami-Con, Feb. 12–14, 2027 [SAVE NOW] - Bham Now"
+    },
+    {
+      "id": "c57ecd0b8daf7693",
+      "headline": "Manga &#039;Haru no Arashi to Monster&#039; Gets TV Anime in 2027",
+      "summary": "Kadokawa announced a television anime adaptation of Mitsubashi Miyuki's manga, set to premiere in 2027. The studio revealed the main cast, staff, and promotional materials via an official website.",
+      "category": "Adaptation",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75055758?_location=rss",
+      "published": "2026-12-14T15:35:10.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797262450-e8802360565affdd36bf8082ab19aa6f.jpeg",
+      "sourceTitle": "Manga &#039;Haru no Arashi to Monster&#039; Gets TV Anime in 2027"
+    },
+    {
+      "id": "051c48249c31894d",
+      "headline": "“Kiyoshi-kun, the Evil-Exorcist” to Get a TV Anime Adaptation! Teaser Trailer to Be Released on December 19! - コラボカフェ",
+      "summary": "The manga series \"Kiyoshi-kun, the Evil-Exorcist\" is being adapted into a television anime. A teaser trailer will debut on December 19.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVJHNXM1UnhLM0ZZOWpoczB4ajdxTXJYemVqaU9QSjV3Zm9vY2R1MEk2eXJGdkFwSkEzb29OSzdFUUlieFVrVTBJUWdhRkwtZ3MxRkdQME9jYkU0X2RwQUFKc0N1bDlxeHIxcXVvTUEtTDhLMUJBYjk2UDhqN2xhYkY0TkpSbmcwZ2hz?oc=5",
+      "published": "2026-12-14T11:50:29.000Z",
+      "image": "",
+      "sourceTitle": "“Kiyoshi-kun, the Evil-Exorcist” to Get a TV Anime Adaptation! Teaser Trailer to Be Released on December 19! - コラボカフェ"
+    },
     {
       "id": "b6767459f4de9801",
       "headline": "10 New Anime of 2026 Worth Watching",
@@ -1335,215 +1546,6 @@
       "published": "2026-12-11T09:00:03.000Z",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796966918-b16ae4c2cf6983ead559012d4140b7a6.jpeg",
       "sourceTitle": "Manga &#039;Tensei Majo wa Horobi wo Tsugeru&#039; Receives TV Anime Adaptation in 2027"
-    },
-    {
-      "id": "97529358dddfbb75",
-      "headline": "Apparent Persona 6 Protagonist Appears!? Special Video Celebrating the Persona Series' 30th Anniversary Released - Saiga",
-      "summary": "Atlus released a special video marking 30 years of the Persona franchise, which appears to feature a new protagonist character, potentially hinting at an upcoming installment.",
-      "category": "Anime",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ON3Roei1VVkJ0LVR3UjlsNHNkRDJGNG5qeWNON1NWbmJlRzgyaDZIbFFDSHlfQnB5OVJsSnRKN3NSQUdwaV8xbVFUcGo1eXktaUdhUmwwemZZN1lYdGhXcXN5eF8wdGpLdERxRjVSSdIBb0FVX3lxTE5ON3Roei1VVkJ0LVR3UjlsNHNkRDJGNG5qeWNON1NWbmJlRzgyaDZIbFFDSHlfQnB5OVJsSnRKN3NSQUdwaV8xbVFUcGo1eXktaUdhUmwwemZZN1lYdGhXcXN5eF8wdGpLdERxRjVSSQ?oc=5",
-      "published": "2026-12-11T08:49:20.000Z",
-      "image": "",
-      "sourceTitle": "Apparent Persona 6 Protagonist Appears!? Special Video Celebrating the Persona Series' 30th Anniversary Released - Saiga NAK"
-    },
-    {
-      "id": "97dfc60e4f2d5692",
-      "headline": "&#039;Yami Shibai&#039; 18th Season Announced for Winter 2027",
-      "summary": "TV Tokyo has announced an 18th season of the horror anime series Yami Shibai, set to premiere in Winter 2027. The upcoming installment will focus on a \"Learning\" theme and features newly revealed staff, cast, and theme song information.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75043839?_location=rss",
-      "published": "2026-12-11T08:41:56.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796978387-10e766d20e35d8d63de8d4113164cd46.jpeg",
-      "sourceTitle": "&#039;Yami Shibai&#039; 18th Season Announced for Winter 2027"
-    },
-    {
-      "id": "4523f2644f6fc9b6",
-      "headline": "Cyberpunk 2077 Game Gets Animated Anthology Series on Netflix in 2027 - Anime News Network",
-      "summary": "Netflix is developing an animated anthology series based on the Cyberpunk 2077 video game, set to premiere in 2027.",
-      "category": "Adaptation",
-      "source": "Netflix Anime",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUlFvQlNQSFowc2tJYzNva0gxQ21QTTdHMkRDLUZvMk5wSXBMUExDTmtOWlVtYlIzWFBkanp2TUVRYWVwdEFfVUw5SW5KVE13Nk5nanZoWlE0eXpYLV8yVkk2XzVSLUZvNjFwOXRjMFVKVXRjZHBNdDU5Vi13X3RoNzU4Qi1kWk05cVVVQmpKbnZzZThmWFlSS3N1TjlsT0c4RXoyVTdCTGpLMEdiNHpPdndUb2hRVEJZbGNjaFZsUE9WclFpZkVzRzhR?oc=5",
-      "published": "2026-12-11T07:52:30.000Z",
-      "image": "",
-      "sourceTitle": "Cyberpunk 2077 Game Gets Animated Anthology Series on Netflix in 2027 - Anime News Network"
-    },
-    {
-      "id": "47da75c62a6e6c4d",
-      "headline": "K-Pop Manga Girl Crush Returns With Volume 6 as TV Anime Remains in Development - news.anibu.jp",
-      "summary": "The K-Pop manga series returns with a new volume while its television anime adaptation continues development.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1U3BLTVExWC11aWlteUFjUkJhZ2JiSnRlTVlDMW8tOUc4VTU3bWtLeHljNE05c1JCQWJHUWU2cEV4V1JJTUdzRHRpcTBOZjFOZlczdQ?oc=5",
-      "published": "2026-12-11T05:00:10.000Z",
-      "image": "",
-      "sourceTitle": "K-Pop Manga Girl Crush Returns With Volume 6 as TV Anime Remains in Development - news.anibu.jp"
-    },
-    {
-      "id": "0ddf59daffb78b1d",
-      "headline": "Comic Market 109 (Winter Comiket 2026) - Metropolis Japan",
-      "summary": "Comic Market 109 will take place during winter 2026 in Tokyo, Japan, continuing the biannual doujinshi and fan culture event's legacy.",
-      "category": "Events",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GVlRlQ2dDU2tQN1JCcFlJUFpTZjZwNUt6eFhFSW1ub0FPWnJPcmJCRmFWQ0ltNEoxYVdDTV9FcXJSTGRnM2l0QmtnQV9BSnhmWDR5X1YyTnlEX2U4S21EUEpYMmkyby1ycU5fcWdtWnM?oc=5",
-      "published": "2026-12-11T03:45:30.000Z",
-      "image": "",
-      "sourceTitle": "Comic Market 109 (Winter Comiket 2026) - Metropolis Japan"
-    },
-    {
-      "id": "9b19f0490d6e1b70",
-      "headline": "Tales of Reincarnation in Maydare Light Novel Series Announces Anime Adaptation - Final Weapon",
-      "summary": "The Maydare light novel series is receiving an anime adaptation titled Final Weapon, bringing its reincarnation narrative to screen.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazZKSEgxM05UNnp1bFdEWFpsV0E1X0Z5S19KUXk2eXJ0dE1sVi1hT0lxV1dTNWlPMldJbG16MnJmUHJqYXRQT3NpWXhseDhZYVZHSUtJWmVKcXRqd1NoV0NsanB5V3RUa2oyMXN4eXJXNGlaRng4eGNnc0M1ZHhKdEVVQnl0QWtXd2xPdkt3SDJQdWpPWVpINlhyQTdIOS10QVJTYnQxZF9EVmxrLWhsdldLMkNFZw?oc=5",
-      "published": "2026-12-10T19:01:05.000Z",
-      "image": "",
-      "sourceTitle": "Tales of Reincarnation in Maydare Light Novel Series Announces Anime Adaptation - Final Weapon"
-    },
-    {
-      "id": "639704467a5c12a4",
-      "headline": "5 San Diego Comic Con announcements we expect this weekend - Mashable",
-      "summary": "Mashable reports on anticipated announcements from this weekend's San Diego Comic Con gathering, highlighting five major reveals expected during the event.",
-      "category": "Events",
-      "source": "Comic Con Events",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkhaSS1ZTnkxYjBrNURjU00zYlFxa3ZzYjRSR3owMTdVRTRnTjB0OXZhT0U2S3FoMzh2WXpUdlBPaXpDelktRG9maFN1Q2VMMVZldVRJdjRUZjRySDRQMUVBY1lKMnp1ckdYbEVHLWt1ZmZ0N3JBMjA0aUpFZVBHbmJoTUpCV3hYSzFJTA?oc=5",
-      "published": "2026-12-10T16:34:34.000Z",
-      "image": "",
-      "sourceTitle": "5 San Diego Comic Con announcements we expect this weekend - Mashable"
-    },
-    {
-      "id": "8ff100825c08cc94",
-      "headline": "Tsumiki Ogami’s Not-So-Ordinary Life Anime Adaptation Announced - Final Weapon",
-      "summary": "An anime adaptation has been announced for Tsumiki Ogami's manga series. The project is titled Final Weapon.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa01OdnVTX2ZBX0tZREw5QUQ1MDl3MVRPZ0hUZ3Z5SmZoU3lvdmYyamxfaE10STZhTzd2aHpnd21mYlphLU1HMk55R0Q0aWtXeDZILWY1YnBCdnlfcFpmYXczdnYxWG9WdHNIN0Jwbm1JYTBpa0lrQlJwalVoSU9zQUZob0tpR05EeHV1WmdJZTVzMVFKdDVXTVVpUFNzWWs?oc=5",
-      "published": "2026-12-10T04:00:22.000Z",
-      "image": "",
-      "sourceTitle": "Tsumiki Ogami’s Not-So-Ordinary Life Anime Adaptation Announced - Final Weapon"
-    },
-    {
-      "id": "cd1fd559b71c5e28",
-      "headline": "Persona 6 Game Gives 1st Look at Character in Short Video",
-      "summary": "Atlus released a first glimpse of a character for the upcoming Persona title through a short video. The game is scheduled for multiple platforms including PlayStation 5, Xbox consoles, Nintendo Switch 2, and PC.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/persona-6-game-gives-1st-look-at-character-in-short-video/.244684",
-      "published": "2026-12-11T05:48:22.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD7/cms/news.10/244684/p6.jfif.jpeg",
-      "sourceTitle": "Persona 6 Game Gives 1st Look at Character in Short Video"
-    },
-    {
-      "id": "a6289788d790a517",
-      "headline": "Legendary Capcom Game Returns 9 Years Later With New Game",
-      "summary": "Capcom's Ace Attorney series is returning after a nine-year hiatus with a new installment that has already garnered positive reception from fans.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/ace-attorney-official-return-new-game/",
-      "published": "2026-12-11T05:40:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/capcom-official-logo.jpg",
-      "sourceTitle": "Legendary Capcom Game Returns 9 Years Later With New Game"
-    },
-    {
-      "id": "10e5229f39a677f5",
-      "headline": "Capcom Reveals Ace Attorney: Next Chapter Game",
-      "summary": "Capcom has announced a new installment in the Ace Attorney franchise, with series creator Shu Takumi directing and writing the upcoming game.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/capcom-reveals-ace-attorney-next-chapter-game/.244685",
-      "published": "2026-12-11T05:01:01.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/cms/news.10/244685/screenshot-2026-12-11-134809.png.jpg",
-      "sourceTitle": "Capcom Reveals Ace Attorney: Next Chapter Game"
-    },
-    {
-      "id": "f5e32e00499c32d3",
-      "headline": "Jojo's Bizarre Adventure Joins Round1 USA in New Collaboration",
-      "summary": "JoJo's Bizarre Adventure has partnered with Round1 USA for a new collaboration, expanding an existing partnership that continues to roll out across the country.",
-      "category": "Events",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-10/jojo-bizarre-adventure-joins-round1-usa-in-new-collaboration/.244680",
-      "published": "2026-12-11T04:59:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/interest.3/244680/jojo-roun-1-usa-2026.jpg",
-      "sourceTitle": "Jojo's Bizarre Adventure Joins Round1 USA in New Collaboration"
-    },
-    {
-      "id": "a580282158b4add3",
-      "headline": "Best Crunchyroll Anime of the Last 5 Years, Ranked",
-      "summary": "Crunchyroll has released seven standout anime titles from the past five years, ranked by quality and impact on the streaming platform.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-crunchyroll-anime-last-5-years-ranked/",
-      "published": "2026-12-11T04:45:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/coco-ink.jpg",
-      "sourceTitle": "Best Crunchyroll Anime of the Last 5 Years, Ranked"
-    },
-    {
-      "id": "fc3897dd25db44fd",
-      "headline": "25 Best Comic Strips Of All Time",
-      "summary": "Comic Book Resources highlights 25 notable comic strips across various genres, including humor, romance, and adventure storytelling within the medium.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-comic-strips-of-all-time/",
-      "published": "2026-12-11T04:30:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/02/10-best-comic-strips-of-all-time.jpg",
-      "sourceTitle": "25 Best Comic Strips Of All Time"
-    },
-    {
-      "id": "c9c1c22f1991c77f",
-      "headline": "10 Manga Where Unstoppable Heroes Lose Their Edge - Comic Book Resources",
-      "summary": "Comic Book Resources explores manga series where protagonists face significant challenges that diminish their strength and capabilities throughout their narratives.",
-      "category": "Manga",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkTW00R18wM3dhb1pYdm5tT3Q2WUFyZHpDX1o2dHlialEtTldEQ0wydWdaMnk3WXlra1RlTHNuUkd6dUVWcTBvcWtNMkZRT3dEY3ZwSmlDMFZhS1VXT1ZXdXFWSUNKTnRVeWhObmh6QVd3bFU?oc=5",
-      "published": "2026-12-11T04:15:12.000Z",
-      "image": "",
-      "sourceTitle": "10 Manga Where Unstoppable Heroes Lose Their Edge - Comic Book Resources"
-    },
-    {
-      "id": "8920f166bf1de991",
-      "headline": "One Piece Creator Eiichiro Oda Reveals Luffy's Grandmother",
-      "summary": "One Piece creator Eiichiro Oda has shared background details about Luffy's grandmother, expanding the character's family history.",
-      "category": "Creator",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-10/one-piece-creator-eiichiro-oda-reveals-luffy-grandmother/.244591",
-      "published": "2026-12-11T04:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY2/herald/203753/hy3vcjtawae2-ho.jpeg",
-      "sourceTitle": "One Piece Creator Eiichiro Oda Reveals Luffy's Grandmother"
-    },
-    {
-      "id": "33fb687412d7ba11",
-      "headline": "Transformers Brings Back Optimus Prime's G1 Successor With New $100 Release",
-      "summary": "A new Rodimus Prime collectible priced at $100 has been announced, marking the character's return four decades after appearing in The Transformers: The Movie.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/transformers-g1-rodimus-prime-100-release/",
-      "published": "2026-12-10T15:00:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/transformers-rodimus-prime.jpg",
-      "sourceTitle": "Transformers Brings Back Optimus Prime's G1 Successor With New $100 Release"
-    },
-    {
-      "id": "df879375e19685cf",
-      "headline": "The Best Far Side Comics About Dating and Romance, Ranked",
-      "summary": "Gary Larson's The Far Side explores the comedic side of relationships through the cartoonist's distinctive humor, examining how love and courtship play out in his comic strip.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-far-side-comics-about-dating-and-romance-ranked/",
-      "published": "2026-12-10T15:00:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/the-best-far-side-comics-about-dating-and-romance.jpg",
-      "sourceTitle": "The Best Far Side Comics About Dating and Romance, Ranked"
-    },
-    {
-      "id": "a38127257da64b07",
-      "headline": "This Week in Anime - A (Visual) Novel Idea",
-      "summary": "Visual novels served as a major source material for anime before the rise of web novel adaptations in recent seasons.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-09/.244617",
-      "published": "2026-12-10T15:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/this-week-in-anime/244617/lucas-02.jpg",
-      "sourceTitle": "This Week in Anime - A (Visual) Novel Idea"
     }
   ]
 }
