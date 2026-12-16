@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-16T12:12:15.487Z",
+  "updated": "2026-12-16T21:32:01.301Z",
   "skipped": [
+    "cadebb114f7170c2",
+    "feeb81b4ed51a0dd",
+    "35fb84662e249fc9",
+    "6cc6b19b46740cdf",
+    "5e345ac1a3a0f077",
+    "47530e35f2d5600a",
     "a3b9156b4842f8e2",
     "d79437d02bf4b348",
     "a1266757f431762a",
@@ -235,6 +241,160 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "d3d6e758b7dbaed1",
+      "headline": "10 Anime Series From the 1990s That Are 10/10, No Notes",
+      "summary": "Comic Book Resources highlights ten standout anime series from the 1990s that achieved widespread popularity. The decade produced influential works across multiple genres that resonated with global audiences.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/perfect-90s-anime-series-no-notes/",
+      "published": "2026-12-16T21:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/neon_genesis_evangelion_end_of_desktop_2616x2626_hd_wallpaper_1035766-1.jpg",
+      "sourceTitle": "10 Anime Series From the 1990s That Are 10/10, No Notes"
+    },
+    {
+      "id": "e9a6b3255a937b4d",
+      "headline": "Chama Launches New Manga Based on Shinkoshoto's Light Novels",
+      "summary": "Chama has launched a manga adaptation of Shinkoshoto's light novel series. The serialization began this week.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
+      "published": "2026-12-16T21:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBG/cms/news.10/244871/hzfnc3xbaaakpxf.jpg",
+      "sourceTitle": "Chama Launches New Manga Based on Shinkoshoto's Light Novels"
+    },
+    {
+      "id": "47587cccb5bf85b8",
+      "headline": "Koei Tecmo Announces Romance of the Three Kingdoms 15 Game",
+      "summary": "Koei Tecmo has unveiled the latest installment in its long-running strategy game series to mark four decades since the franchise's debut.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/koei-tecmo-announces-romance-of-the-three-kingdoms-15-game/.244852",
+      "published": "2026-12-16T20:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/CEGn9zHFN-w.jpg",
+      "sourceTitle": "Koei Tecmo Announces Romance of the Three Kingdoms 15 Game"
+    },
+    {
+      "id": "d57100dc0e35c0a8",
+      "headline": "K Manga Adds Aging Villainess Seeks Precious Grandchild Manga",
+      "summary": "K Manga has added a new series by Reach Asō to its platform. The manga, which features a villainess character seeking a grandchild, debuted on April 3.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
+      "published": "2026-12-16T19:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g76/cms/news.10/244842/hzk5h-xbiaazl-y.jpg",
+      "sourceTitle": "K Manga Adds Aging Villainess Seeks Precious Grandchild Manga"
+    },
+    {
+      "id": "29d3837034c4984c",
+      "headline": "Author Haruka Kaburagi Dies",
+      "summary": "Author Haruka Kaburagi has passed away. The writer's novel series will conclude following their death.",
+      "category": "Creator",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/author-haruka-kaburagi-dies/.244868",
+      "published": "2026-12-16T18:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFA/cms/news.10/244868/majingoroshi-no-kikan-y-sha-gendai-dungeon-demo-mus-suru.webp",
+      "sourceTitle": "Author Haruka Kaburagi Dies"
+    },
+    {
+      "id": "904de2ed902722c9",
+      "headline": "Is It Wrong to Try to Pick Up Girls in a Dungeon? Volume 20 Novel Review",
+      "summary": "Volume 20 of the dungeon-themed light novel series explores the concept of heroism as a central theme, deepening this ongoing narrative element throughout the story.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon/volume-20/.243525",
+      "published": "2026-12-16T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYK/cms/review.2/243525/danmachi-novel-20.jpg",
+      "sourceTitle": "Is It Wrong to Try to Pick Up Girls in a Dungeon? Volume 20 Novel Review"
+    },
+    {
+      "id": "06d5a6c738aed6d3",
+      "headline": "Even the Student Council Has Its Holes! ‒ Episode 10",
+      "summary": "The tenth episode of \"Even the Student Council Has Its Holes!\" focuses on character moments set against the backdrop of a casual ramen restaurant visit.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-10/.244867",
+      "published": "2026-12-16T16:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gII/cms/episode-review.5/244867/ss-2026-12-16-02-30-01-249.jpg",
+      "sourceTitle": "Even the Student Council Has Its Holes! ‒ Episode 10"
+    },
+    {
+      "id": "be3fbd0794ee70d5",
+      "headline": "Manga &#039;Midori no Makibao&#039; Gets New Anime for Spring 2027",
+      "summary": "A new anime adaptation of the sports comedy manga \"Midori no Makibao\" will premiere in Spring 2027, coinciding with the series' 30th anniversary. The original manga ran in Weekly Shounen Jump starting in 1994.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75061644?_location=rss",
+      "published": "2026-12-16T16:05:26.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797436997-7ed8fd4de83ebc9284ab5e7f4ba6a508.jpeg",
+      "sourceTitle": "Manga &#039;Midori no Makibao&#039; Gets New Anime for Spring 2027"
+    },
+    {
+      "id": "35bbec4398a81176",
+      "headline": "Ochikobore Eji Minarai no Shonen. (Jitsu wa) Saikyo Saiaku no Assassin Anime Announced - Crunchyroll",
+      "summary": "Crunchyroll has announced an anime adaptation of the manga series following a young apprentice assassin with contrasting abilities.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV1pwU3BNc1MwRzdUcTdvZVNTRDNaV25PZ3NUZ2xKN3N4cGx6SnZfdTVodW1xeVZuQ29oMXZBY0JmYVFHaktSRXJ3cVJEMTFVckV3U1RMbUxHNTUxWjhyTzJLZXd3ZnlTeWQySFBGTm9MTUhXNUhSUERBOFVicjBUZ2d0VTJvOVpMMU5reDdFV2hLNmZxbFUxMV9ZamIyN1pPV3Y1WjNHVTR2OWo5eDYwSWp6V1B0cW5IeTFYbzZCOXMzLVdWcDdvVVl2ZUpiNGs?oc=5",
+      "published": "2026-12-16T14:19:00.000Z",
+      "image": "",
+      "sourceTitle": "Ochikobore Eji Minarai no Shonen. (Jitsu wa) Saikyo Saiaku no Assassin Anime Announced - Crunchyroll"
+    },
+    {
+      "id": "389abe0c5e0b8bf8",
+      "headline": "One Piece Chapter 1202 Spoilers & Manga Plot Leaks - Yahoo",
+      "summary": "Spoilers and plot details have emerged for the latest chapter of the long-running shonen series One Piece, offering fans early insights into upcoming story developments.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTWwwVVJqSUxQa29BNmhCU2V6U2Z5eVlSaENCUklaYS1lQ1NOOF9QX2RjRVpKSFB4VWlTVThZcTQyVTFBY2JjUHdHWmJTZEozdk5SN1NqMGVNRVlFMWpjcFRMcFB1RFJ4RXJYVXlYQmFadk83WG1rTEl3ZzBKclFKZnEwR2MtMy1SdTJhUlhJVTdrbzZQMWM4X0dR?oc=5",
+      "published": "2026-12-16T09:54:57.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Chapter 1202 Spoilers & Manga Plot Leaks - Yahoo"
+    },
+    {
+      "id": "6920a47e11277885",
+      "headline": "One Piece Chapter 1202 Release Date, Time & Where to Read - Yahoo",
+      "summary": "The latest chapter of the ongoing One Piece series is approaching its release, with information available regarding its publication date, time, and reading platforms.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3pEanNEdjhzTm1XX3BnZEdNZS1wLWxCdnQzTjFBeEFpeUkwY3A4dnZFeW1zanJ1VkNUODlxWlE0ZFJWdjUzWWttRW1vT215b3hoWXh6cWFtNEdPdXU4MF9OaF9TQ3kzbnZ4YmRSQm5GUmdfa1hmbFRucVJSamlaaU1XeEM1T1RyMkJob1JpTjJjdDRzekhsNA?oc=5",
+      "published": "2026-12-16T06:47:00.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Chapter 1202 Release Date, Time & Where to Read - Yahoo"
+    },
+    {
+      "id": "b7d2108bf133b7ec",
+      "headline": "One Piece Chapter 1202 Reveals Brook’s Strongest Form to Fight Imu - IMDb",
+      "summary": "The latest chapter of One Piece introduces a powerful new form for Brook as he prepares to confront Imu, the series' primary antagonist.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YYThtMWpkWTRoYnp5NVNlU1l1UXk5c1UzV0VVYWxVNzlwOThtZTdsRm5NVFhGV1JGbXlfaXhUVEJjbC00ejc3MFVFeFgyUGxPN3lybzJ3TnlRREVTdmtMRUNWYTlCY1U?oc=5",
+      "published": "2026-12-15T18:12:22.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Chapter 1202 Reveals Brook’s Strongest Form to Fight Imu - IMDb"
+    },
+    {
+      "id": "4c8bf24da4d83c96",
+      "headline": "One Piece Chapter 1202 Reveals Brook’s Strongest Form to Fight Imu - FandomWire",
+      "summary": "The latest chapter of One Piece introduces a powerful new transformation for Brook as the character prepares to confront Imu in battle.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMDN6cEpmalBhN0NRZHBlYm9ObzFOWDRyR0c5V25rbklJbjBMWEFIOC14eFZfTk5nVG5jWlREcEZPcEh0cXY0QXNuZVBaNGpsWl9SRmh1UjJsMHkyTzV6b25LaVpSdGlTUEhTcS1xQWdfQjV3cHdRMzMxWlJ0Z2hCN3FLdw?oc=5",
+      "published": "2026-12-15T17:05:25.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Chapter 1202 Reveals Brook’s Strongest Form to Fight Imu - FandomWire"
+    },
+    {
+      "id": "2c024252d94b7ac9",
+      "headline": "One Piece Confirms Its Final Chapter Release Date for 2026 - ComicBook.com",
+      "summary": "The long-running manga series One Piece has announced its conclusion will occur in 2026, according to reports from ComicBook.com.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTlyeUttU09FcldYQjBWekhJLS1vSC1JUm9FQXp4UlltaXIzZnRBbHI0WnlYMTdYcHcxcUxIS2ZldWdfYk1EYXVkN2JhZURHX0tJN2QxVnVSUlJkZUNuaDVaSjJfZ3VtdmNvVW9zQnhXMmVJUWZURHktZzV2elRYZHAxaFhsejFZd0Y5ZTFCNEltTTQ0c1Zr?oc=5",
+      "published": "2026-12-15T15:04:00.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Confirms Its Final Chapter Release Date for 2026 - ComicBook.com"
+    },
     {
       "id": "af404bcb6a272262",
       "headline": "Sailor Moon Meets Hades in Gorgeous New Action RPG Coming January 2027",
@@ -1400,160 +1560,6 @@
       "published": "2026-12-13T06:04:59.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLG/youtube/KM5nCIwvmbQ.jpg",
       "sourceTitle": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video"
-    },
-    {
-      "id": "5b38fa2af14f1913",
-      "headline": "Ore to Yu Nii!! TV Anime's Main Promo Video Reveals More Cast, Opening Theme Song, January 10 Debut",
-      "summary": "The upcoming TV anime adaptation of Ore to Yu Nii!! will premiere January 10. The main promotional video unveils additional cast members and reveals that Masayoshi Ōishi performs the opening theme featuring Riinu.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
-      "published": "2026-12-11T16:43:11.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEC/youtube/gVausulga54.jpg",
-      "sourceTitle": "Ore to Yu Nii!! TV Anime's Main Promo Video Reveals More Cast, Opening Theme Song, January 10 Debut"
-    },
-    {
-      "id": "4c5cc9a8d0222c22",
-      "headline": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
-      "summary": "The second promotional video for \"I Got a Cheat Skill in Another World\" Season 2 has revealed its opening and ending theme performers. Leo Ieiri and RIM will perform the songs, with the season debuting January 12.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
-      "published": "2026-12-11T11:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG3/encyc/A38844-2960053606.1792061772.jpg",
-      "sourceTitle": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut"
-    },
-    {
-      "id": "3fbbc666c9fcf8f6",
-      "headline": "Experience the World of Detective Conan at Universal Studios Japan in 2027",
-      "summary": "Universal Studios Japan will feature a Detective Conan experience in 2027, where visitors can solve three mysteries throughout the theme park.",
-      "category": "Events",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-12/experience-the-world-of-detective-conan-at-universal-studios-japan-in-2027/.244719",
-      "published": "2026-12-13T04:59:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/cms/interest.3/244719/conan-usj-2027-new-kv.jpg",
-      "sourceTitle": "Experience the World of Detective Conan at Universal Studios Japan in 2027"
-    },
-    {
-      "id": "957e42860f56dc94",
-      "headline": "5 Masterpiece Anime Like Jujutsu Kaisen, But Better",
-      "summary": "Comic Book Resources highlights five anime series that rival or exceed Jujutsu Kaisen in quality, offering alternatives for fans seeking comparable action-driven storytelling.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/masterpiece-anime-like-jujutsu-kaisen-but-better-list/",
-      "published": "2026-12-13T04:45:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/videoframe_49408.png",
-      "sourceTitle": "5 Masterpiece Anime Like Jujutsu Kaisen, But Better"
-    },
-    {
-      "id": "a7454e10509f1887",
-      "headline": "15 Surprisingly Dark Comic Strips From Fan Favorite Series",
-      "summary": "Several beloved comic strips, including Peanuts and Garfield, have featured surprisingly dark humor alongside series already known for edgy comedy like The Far Side and Bloom County.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/surprisingly-dark-comic-strips-from-fan-favorite-series/",
-      "published": "2026-12-13T04:30:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/04/10-surprisingly-dark-comic-strips-from-fan-favorite-series.jpg",
-      "sourceTitle": "15 Surprisingly Dark Comic Strips From Fan Favorite Series"
-    },
-    {
-      "id": "72d9180e8a9787ae",
-      "headline": "8 Most Unwatchable Superhero Movies, Ranked",
-      "summary": "Comic Book Resources ranks eight superhero films across Marvel, DC, and beyond that audiences may want to avoid, covering adaptations that failed to resonate with fans.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/unwatchable-superhero-movies-list/",
-      "published": "2026-12-13T04:10:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/chris-hemsworth-as-thor-in-love-and-thunder.jpg",
-      "sourceTitle": "8 Most Unwatchable Superhero Movies, Ranked"
-    },
-    {
-      "id": "9764eeab3c1604d5",
-      "headline": "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels",
-      "summary": "Avocado House Imprint has acquired licensing rights to four light novels, including titles such as Caring for a Corpse and Laplace's Movement, expanding its publishing catalog.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727",
-      "published": "2026-12-13T03:04:25.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDE/cms/news.10/244727/9798855422719-higashino-laplace-s-movement-novel-hb.jpg",
-      "sourceTitle": "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels"
-    },
-    {
-      "id": "320059ee8efa24c7",
-      "headline": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall",
-      "summary": "Titan Manga is canceling its initial print run and releasing a retranslated version next fall following concerns about the translation quality of the Five Star Stories series.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/titan-manga-replaces-its-initial-five-star-stories-run-with-retranslated-edition-next-fall/.244726",
-      "published": "2026-12-13T01:20:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIL/cms/news.9/237605/5ss-vol1-front-cvr.jpg",
-      "sourceTitle": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall"
-    },
-    {
-      "id": "d5ba8652c362f2e8",
-      "headline": "Jujutsu Kaisen Invites Fans to Spend the Night Inside the Culling Game With Huge New Official Hotel Collab - Essential J",
-      "summary": "Jujutsu Kaisen has partnered with a hotel to offer fans an immersive experience themed around the series' Culling Game storyline, allowing guests to spend the night at the official collaboration venue.",
-      "category": "Events",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLU1JZUp1OWl1Q2t6MUpJc1J1NjVYYXlvdGExcTJDS1ZPR0M5QXlESER3YlZsMUdtT3U1X2FPbFhMUDhOQ0VUa2haNjNXLXdRdkF0VTc2Y3hTT3phWDd6YmVETnRPMy05eXFWZDdTNmk0RnY1WUtHQWtfc3Y0cEUzeE95ZHJsVGZHdTJtY1hQTm00eDhhWTZkSTM4RHZKN2FEejFsbERHamRmM1dOaENDejg3alZiem9yTEFTb0IxdnB2VzJZb2FZem1WTUs1QksyWC1wOG4tWQ?oc=5",
-      "published": "2026-12-12T22:56:00.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Invites Fans to Spend the Night Inside the Culling Game With Huge New Official Hotel Collab - Essential Japan"
-    },
-    {
-      "id": "bdb62bd9050beb90",
-      "headline": "&#039;Marronnier Oukoku no Shichinin no Kishi&#039; Unveils Supporting Cast",
-      "summary": "The television adaptation of Nao Iwamoto's manga has revealed its supporting cast following its October premiere on NHK E.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75048919?_location=rss",
-      "published": "2026-12-12T17:41:11.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797097203-78da810f46c7a8ec3bd34e30a0e7c963.jpeg",
-      "sourceTitle": "&#039;Marronnier Oukoku no Shichinin no Kishi&#039; Unveils Supporting Cast"
-    },
-    {
-      "id": "39c07a49a37535ae",
-      "headline": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked Chapters 1-8 Manga Review",
-      "summary": "The first eight chapters of this zombie manga blend offensive content with compelling storytelling, delivering a mixed reading experience across the series' early installments.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked/chapters-1-8/.244565",
-      "published": "2026-12-12T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY0/cms/review.2/244565/world-full-of-zombies.png.jpg",
-      "sourceTitle": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked Chapters 1-8 Manga Review"
-    },
-    {
-      "id": "fa70c6778a13cfe1",
-      "headline": "Koei Tecmo Reveals Comiket 109 Merchandise Lineup Featuring Atelier Karia, Atelier Sophie, Atelier Ryza 3, Blue Reflecti",
-      "summary": "Koei Tecmo will showcase merchandise from multiple game franchises at Comiket 109, including titles from the Atelier series, Blue Reflection, and Dynasty Warriors: Origins.",
-      "category": "Events",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeTktNnU3alhhTkN4MzRTT19vcHJTMDkxaXhBLTNGMjRLamd1ODRPMkxZdXo3bDZ4MW5ibllBZnV1djNBWUlHN2hJTWRrb3ZySjlsZDYzTHg1NDJwYmNUOC1PWF9NaUhsaWVuTUs2azlRb3ptaFRWc1VPeFFoRW0zRXE4TWtzSk14TTNSMjFEZ3hwRUZnM0JVY2l0RmlaMzh3?oc=5",
-      "published": "2026-12-12T16:35:39.000Z",
-      "image": "",
-      "sourceTitle": "Koei Tecmo Reveals Comiket 109 Merchandise Lineup Featuring Atelier Karia, Atelier Sophie, Atelier Ryza 3, Blue Reflection, and Dynasty Warriors: Origins - Noisy Pixel"
-    },
-    {
-      "id": "3b0ead016ed9023e",
-      "headline": "Girl meets Rock! TV Anime Announced for July 2027 - Crunchyroll",
-      "summary": "Crunchyroll has announced a television anime adaptation of Girl meets Rock!, set to premiere in July 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb21OMzhYdDhZVlpmakVLQVlpWHhqY0tZenFmc1JOeEVGUExHTTNldzRUZTNybUdTbGlDQldmMm96WVlERGFkR1R4YklRNXAtUVdOOE8tRmdiWlhXb3g2Ui1FZ0hfeW5VbHVmUVRlQW5sQnFxMExUb2tjNUNrRGZyTVM3Y29lemlMa2NxYlpvSjlNVFZMNmhTRVpzREljaEdo?oc=5",
-      "published": "2026-12-12T15:25:00.000Z",
-      "image": "",
-      "sourceTitle": "Girl meets Rock! TV Anime Announced for July 2027 - Crunchyroll"
-    },
-    {
-      "id": "edae7af5871ae110",
-      "headline": "Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists",
-      "summary": "The second season of Yaiba: Samurai Legend will premiere January 9, with a newly released promotional video and ending theme performed by HoneyWorks meets Pekora Usada.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
-      "published": "2026-12-12T07:58:10.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/youtube/tvlnX7dBve0.jpg",
-      "sourceTitle": "Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists"
     }
   ]
 }
