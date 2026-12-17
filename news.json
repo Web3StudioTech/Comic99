@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-16T21:32:01.301Z",
+  "updated": "2026-12-17T07:01:04.032Z",
   "skipped": [
+    "02c300bed1992680",
+    "a519c52f3cbf7cc1",
+    "321ae42774469c15",
     "cadebb114f7170c2",
     "feeb81b4ed51a0dd",
     "35fb84662e249fc9",
@@ -241,6 +244,160 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "a7f80ee26f9c5f1e",
+      "headline": "Makoto Shinkai Announces &#039;Mado&#039; Anime Movie for 2027",
+      "summary": "Makoto Shinkai announced a new anime film titled Mado at a Tokyo press conference Thursday. TOHO is handling production and distribution, with casting and additional details revealed through an official website.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75063464?_location=rss",
+      "published": "2026-12-17T05:46:32.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797486327-ad1cbb5eef5db6e60c8cfbd106eabc26.jpeg",
+      "sourceTitle": "Makoto Shinkai Announces &#039;Mado&#039; Anime Movie for 2027"
+    },
+    {
+      "id": "60da312aeb6a8e48",
+      "headline": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening",
+      "summary": "Renowned director Makoto Shinkai has announced a new film scheduled for 2027, featuring Kurumi Inagaki as the lead character Inaho.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
+      "published": "2026-12-17T05:46:11.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIU/cms/news.10/244913/mado.jpg",
+      "sourceTitle": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening"
+    },
+    {
+      "id": "42573a3db5277ec8",
+      "headline": "Now That We Draw Anime Reveals January 2027 Streaming Schedule and Cast Special - news.anibu.jp",
+      "summary": "The upcoming anime series \"Now That We Draw\" has announced its January 2027 streaming schedule alongside a cast special program.",
+      "category": "Anime",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xQkt6bzhJaVBIaHFXd1hMRHNMQUhNQmJ0VEdWQmhVanZNRE1mYTh2WExyY01PSEhPWU9tbG5pdjdMM1lpZHBldVZBa29FMUZlYW1MdQ?oc=5",
+      "published": "2026-12-17T05:00:22.000Z",
+      "image": "",
+      "sourceTitle": "Now That We Draw Anime Reveals January 2027 Streaming Schedule and Cast Special - news.anibu.jp"
+    },
+    {
+      "id": "8ab1c4fcf674fccd",
+      "headline": "Galaxy Express 999 Celebrated With Next Film's Visual & GODIEGO Rock Band's Cover",
+      "summary": "An upcoming film in the Galaxy Express 999 franchise is being promoted through new visual artwork and a rock cover by GODIEGO.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679",
+      "published": "2026-12-17T04:59:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY5/cms/interest.3/244679/galaxy-express-999-visual-2026.jpg",
+      "sourceTitle": "Galaxy Express 999 Celebrated With Next Film's Visual & GODIEGO Rock Band's Cover"
+    },
+    {
+      "id": "81aeb5a0c862340b",
+      "headline": "Legendary '90s Space Western Returns in July With New $77 Release",
+      "summary": "A classic 1990s space western is receiving a new collectible release this July priced at $77, featuring the character Vash the Stampede.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/trigun-vash-the-stampede-statue-release/",
+      "published": "2026-12-17T04:55:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/an-interstellar-seed-ship-in-trigun-stargaze.jpg",
+      "sourceTitle": "Legendary '90s Space Western Returns in July With New $77 Release"
+    },
+    {
+      "id": "fc821a49012e5fc3",
+      "headline": "&#039;Omae, Tanuki ni Naranee ka?&#039; Announces Main Cast Pair, Summer 2027 Premiere",
+      "summary": "The anime adaptation of Tomo Nagawa's manga will premiere in July 2027, with its main voice cast and first key visual now officially revealed.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75063379?_location=rss",
+      "published": "2026-12-17T04:32:39.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797481927-014ad02bc5683e92ec81ea8c83853de3.jpeg",
+      "sourceTitle": "&#039;Omae, Tanuki ni Naranee ka?&#039; Announces Main Cast Pair, Summer 2027 Premiere"
+    },
+    {
+      "id": "07824bb4234fd725",
+      "headline": "20 Greatest Batman Quotes From The Comics",
+      "summary": "Comic Book Resources highlights memorable dialogue from Batman's comic book history, showcasing the Dark Knight's serious nature and memorable words throughout the medium.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-batman-quotes-from-the-comics/",
+      "published": "2026-12-17T04:30:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/12/20-greatest-batman-quotes-from-the-comics-1.jpg",
+      "sourceTitle": "20 Greatest Batman Quotes From The Comics"
+    },
+    {
+      "id": "5adc0cd8b5477520",
+      "headline": "Street Fighter 6's Chun-Li Dances With Star Detective Precure!'s Cure Answer",
+      "summary": "Street Fighter 6's characters have reciprocated poses with Precure!'s Cure Answer and Cure Mystique, following the magical girls' earlier Street Fighter recreations.",
+      "category": "Other",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-16/street-fighter-6-chun-li-dances-with-star-detective-precure-s-cure-answer/.244862",
+      "published": "2026-12-17T04:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/youtube/5GuqOgRcqBI.jpg",
+      "sourceTitle": "Street Fighter 6's Chun-Li Dances With Star Detective Precure!'s Cure Answer"
+    },
+    {
+      "id": "4055ac7ca593c914",
+      "headline": "5 Overpowered Anime Heroes Stronger Than Sung Jinwoo",
+      "summary": "Solo Leveling's protagonist grows increasingly strong throughout the series, yet several anime characters surpass him in raw power levels.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/op-anime-heroes-stronger-than-sung-jinwoo-list/",
+      "published": "2026-12-17T04:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/e64da5b4-6e85-4c17-963a-c5bef70ab965-2-1.jpg",
+      "sourceTitle": "5 Overpowered Anime Heroes Stronger Than Sung Jinwoo"
+    },
+    {
+      "id": "65a0f7283961864b",
+      "headline": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
+      "summary": "Kei Toume, creator of \"Sing Yesterday for Me,\" has launched a new manga series featuring Aranagi-sama. The work expands on a one-shot story originally published in 2016.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
+      "published": "2026-12-17T03:41:30.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/news.10/244910/aranagisama.jpg",
+      "sourceTitle": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga"
+    },
+    {
+      "id": "8fc05fcd53c1b4b0",
+      "headline": "Real Account's Okushō Launches Duel Masters Loop Manga",
+      "summary": "Okushō, creator of Real Account, has launched a new Duel Masters manga following a protagonist who travels through time from 2027 to the card game's 2002 debut.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
+      "published": "2026-12-17T03:37:24.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/244907/duelmastersloop.jpg",
+      "sourceTitle": "Real Account's Okushō Launches Duel Masters Loop Manga"
+    },
+    {
+      "id": "a632d871e92734bf",
+      "headline": "'Would you like to be a tanuki?' TV Anime Unveils Main Cast Members, July 2027 Debut",
+      "summary": "Nippon Animation has revealed the main cast for an upcoming TV series, with Shōgo Yano and Sayumi Suzushiro set to star. The show is scheduled to premiere in July 2027.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
+      "published": "2026-12-17T03:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD4/cms/news.10/244855/tanuki.png.jpg",
+      "sourceTitle": "'Would you like to be a tanuki?' TV Anime Unveils Main Cast Members, July 2027 Debut"
+    },
+    {
+      "id": "8f71d554cef4bb45",
+      "headline": "5th Hong Kong Comics Support Programme Returns to Comic Fiesta 2026 - Mini Me Insights",
+      "summary": "The Hong Kong Comics Support Programme returns for its fifth iteration at Comic Fiesta 2026, continuing to showcase regional comic talent at the Malaysian event.",
+      "category": "Events",
+      "source": "Malaysia ACG Events",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZS1VYWlaRG0yNlZfakFQWFZiTGsxRU9Id19xQ3ZEdVhmTzlkTmNHeV8yeTF1c1BkOVZMZk5yZV9Jdkt6Rk5yNWJsUDRKZTVFX1Qwc3dudWZpMklRMzdJMDRidElKbm9JbkJzZ0pWOExmcEpiSHNBNWxnSmkydUJjeUY0TnFpOS1jVVYzQ1BtT25ya29iZ1hKOVVjQmpvWFhkMW95M21YVUxjMXNhTXdr?oc=5",
+      "published": "2026-12-17T00:19:05.000Z",
+      "image": "",
+      "sourceTitle": "5th Hong Kong Comics Support Programme Returns to Comic Fiesta 2026 - Mini Me Insights"
+    },
+    {
+      "id": "a2f100980726749a",
+      "headline": "Jujutsu Kaisen’s Shibuya Incident Gets New Official Live-Action Adaptation in 2027 - Essential Japan",
+      "summary": "A live-action film adaptation of the Shibuya Incident arc from Jujutsu Kaisen is scheduled for release in 2027.",
+      "category": "Adaptation",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkVkZU0yRnM5MzY0R3NFQURQc1Joa296UW00VDBRYTRhQlpSNkZ0bF9GSW9vZmtQRFl6VHlUNHMyZWhCTUw3Rllfd1BBMmwtdGEyTTk4bUtWVk5jNWJISzFFM1BzUVdRMGRKUVBxeFZteUIxZlBsZUQzbGtYZ3pvVE1SVG5NWGtNSXZ6OW80ZVA2a0FOSzVFZ1ZFeUMxT01PT3B5emhtU1JtV2ZlTEdPeTJjNEg5Zw?oc=5",
+      "published": "2026-12-16T23:19:00.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen’s Shibuya Incident Gets New Official Live-Action Adaptation in 2027 - Essential Japan"
+    },
     {
       "id": "d3d6e758b7dbaed1",
       "headline": "10 Anime Series From the 1990s That Are 10/10, No Notes",
@@ -1406,160 +1563,6 @@
       "published": "2026-12-11T09:27:49.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGF/youtube/Zp-ccE0UBpc.jpg",
       "sourceTitle": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027"
-    },
-    {
-      "id": "068f14345b1b1a23",
-      "headline": "10 Greatest Sailor Moon Magical Items and Transformation Wands, Ranked",
-      "summary": "Comic Book Resources ranks the most iconic magical artifacts and transformation devices from Sailor Moon, highlighting how these tools empowered the Sailor Guardians through themes of love and friendship.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/sailor-moon-greatest-magical-items-transformation-wands-ranked/",
-      "published": "2026-12-13T14:15:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/aaaabcb4wmqau2bhmyijaceqjr1ma1jodgzepqx4algbhcb738qlbsfj5097ri0awlhd5cguwhkjexprzqaes-blryv4zsejkpnrrlvj-1.jpg",
-      "sourceTitle": "10 Greatest Sailor Moon Magical Items and Transformation Wands, Ranked"
-    },
-    {
-      "id": "efb5579ce002a871",
-      "headline": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk",
-      "summary": "Anime and pop culture fan communities have significantly expanded their presence across convention centers throughout Southeast Asia.",
-      "category": "Events",
-      "source": "Asia Cosplay News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMMEx6bHlvRVJQU1JyalM1VFZIcEJwNEpLbXBQeFBsSGVyTVZkWWR0bk1EQy1FV3VtRVZfRm9EZndjbDBhNll5NlIwdFhHemJvYkVINnVTVWpyd19jNVc5WlMzYVhQYldmS0RmNVc2X21xeURoelVQS0hIWno?oc=5",
-      "published": "2026-12-13T14:02:27.000Z",
-      "image": "",
-      "sourceTitle": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk"
-    },
-    {
-      "id": "efb5579ce002a871",
-      "headline": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk",
-      "summary": "Anime and pop culture fan communities have significantly expanded their presence across Southeast Asian convention centers, drawing substantial attendance to major events in the region.",
-      "category": "Events",
-      "source": "Asia Comic Events",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMMEx6bHlvRVJQU1JyalM1VFZIcEJwNEpLbXBQeFBsSGVyTVZkWWR0bk1EQy1FV3VtRVZfRm9EZndjbDBhNll5NlIwdFhHemJvYkVINnVTVWpyd19jNVc5WlMzYVhQYldmS0RmNVc2X21xeURoelVQS0hIWno?oc=5",
-      "published": "2026-12-13T14:02:27.000Z",
-      "image": "",
-      "sourceTitle": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk"
-    },
-    {
-      "id": "efb5579ce002a871",
-      "headline": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk",
-      "summary": "Anime and pop culture fan communities have significantly expanded their presence across Southeast Asian convention centers, drawing substantial attendance to regional events.",
-      "category": "Events",
-      "source": "ACG Asia Events",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMMEx6bHlvRVJQU1JyalM1VFZIcEJwNEpLbXBQeFBsSGVyTVZkWWR0bk1EQy1FV3VtRVZfRm9EZndjbDBhNll5NlIwdFhHemJvYkVINnVTVWpyd19jNVc5WlMzYVhQYldmS0RmNVc2X21xeURoelVQS0hIWno?oc=5",
-      "published": "2026-12-13T14:02:27.000Z",
-      "image": "",
-      "sourceTitle": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk"
-    },
-    {
-      "id": "efb5579ce002a871",
-      "headline": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk",
-      "summary": "Anime and pop culture fan communities have significantly expanded their presence across Southeast Asian convention centers, drawing substantial attendance to regional events.",
-      "category": "Events",
-      "source": "Malaysia ACG Events",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMMEx6bHlvRVJQU1JyalM1VFZIcEJwNEpLbXBQeFBsSGVyTVZkWWR0bk1EQy1FV3VtRVZfRm9EZndjbDBhNll5NlIwdFhHemJvYkVINnVTVWpyd19jNVc5WlMzYVhQYldmS0RmNVc2X21xeURoelVQS0hIWno?oc=5",
-      "published": "2026-12-13T14:02:27.000Z",
-      "image": "",
-      "sourceTitle": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk"
-    },
-    {
-      "id": "efb5579ce002a871",
-      "headline": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk",
-      "summary": "Anime and pop culture fan communities have become a major presence at convention centers throughout Southeast Asia, drawing significant attendance to regional events.",
-      "category": "Events",
-      "source": "Southeast Asia Anime",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMMEx6bHlvRVJQU1JyalM1VFZIcEJwNEpLbXBQeFBsSGVyTVZkWWR0bk1EQy1FV3VtRVZfRm9EZndjbDBhNll5NlIwdFhHemJvYkVINnVTVWpyd19jNVc5WlMzYVhQYldmS0RmNVc2X21xeURoelVQS0hIWno?oc=5",
-      "published": "2026-12-13T14:02:27.000Z",
-      "image": "",
-      "sourceTitle": "⛩️ How Anime and Pop Culture Fandoms took over Southeast Asia's convention centers 🍥 - The Southeast Asia Desk"
-    },
-    {
-      "id": "c931e0dfd7121136",
-      "headline": "The Princess Murders Comic Gets Incredible Update Following Release",
-      "summary": "The Princess Murders comic has received a significant update following its release.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/the-princess-murders-1-comic-reprinting/",
-      "published": "2026-12-13T13:00:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/the-princess-murders-variant-cover.jpg",
-      "sourceTitle": "The Princess Murders Comic Gets Incredible Update Following Release"
-    },
-    {
-      "id": "7618ba9978ee5910",
-      "headline": "UK Anime Conventions 2027: Dates by City - Japan Nakama",
-      "summary": "A comprehensive guide outlines anime conventions scheduled across various UK cities throughout 2027, providing fans with location and timing information for major events.",
-      "category": "Events",
-      "source": "Convention Schedule",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05MUw3VURfczVDQVdNSFFfaXFvcmo3V3EyVl8tZThkN0doaWlTNDhydUd4ZTFOUl85Mm0xRGsxZ3hVd1pJTW5BLVd2OXlQUmpkQklnV2IzZ3g1RmpseUVsOWZxVzJHMlQ4YkE?oc=5",
-      "published": "2026-12-13T11:56:45.000Z",
-      "image": "",
-      "sourceTitle": "UK Anime Conventions 2027: Dates by City - Japan Nakama"
-    },
-    {
-      "id": "26177ff6b9ff3e01",
-      "headline": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
-      "summary": "Asato Asato's Yaebuki Kikan novels are being adapted into a manga series illustrated by Monaga Iwazu, with the adaptation debuting on December 25.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
-      "published": "2026-12-13T11:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/244739/senmanjo.webp",
-      "sourceTitle": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation"
-    },
-    {
-      "id": "911d3f2d0ca29a90",
-      "headline": "&#039;Ramen Akaneko 2nd Season&#039; Reveals Additional Cast Pair",
-      "summary": "The anime adaptation of Angyaman's comedy manga will air its second season starting January 10 on TV Tokyo Network and affiliated channels, with additional voice cast members recently announced.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75051511?_location=rss",
-      "published": "2026-12-13T09:58:26.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797155819-00cc159d88230d39a6319e03ec0a1fce.jpeg",
-      "sourceTitle": "&#039;Ramen Akaneko 2nd Season&#039; Reveals Additional Cast Pair"
-    },
-    {
-      "id": "3c1234bf42992ef1",
-      "headline": "A Girl & Her Guard Dog Manga Resumes on January 13",
-      "summary": "The manga series \"A Girl & Her Guard Dog\" is returning from hiatus, with new chapters resuming publication on January 13.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
-      "published": "2026-12-13T09:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL0/cms/news.10/244736/guard.jpg",
-      "sourceTitle": "A Girl & Her Guard Dog Manga Resumes on January 13"
-    },
-    {
-      "id": "ec4651f40b0bda75",
-      "headline": "&#039;Matsurika Kanriden&#039; Reveals Supporting Cast Pair, Ending Theme, Second Promo",
-      "summary": "The television adaptation of Rinne Ishida's light novel has unveiled additional cast members, an ending theme, and a new promotional video ahead of its premiere.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75051384?_location=rss",
-      "published": "2026-12-13T08:50:15.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797151853-cbbb67a9462c01d1d12831376bd737f5.jpeg",
-      "sourceTitle": "&#039;Matsurika Kanriden&#039; Reveals Supporting Cast Pair, Ending Theme, Second Promo"
-    },
-    {
-      "id": "502b3c0541c61c7b",
-      "headline": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
-      "summary": "The romantic comedy anime will premiere January 7, with Asaka performing the ending theme.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
-      "published": "2026-12-13T06:39:41.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFA/cms/news.9/242138/animeisshikib2kv02-sho-b280.jpg",
-      "sourceTitle": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut"
-    },
-    {
-      "id": "2d01d3ed829c0499",
-      "headline": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
-      "summary": "The Matsurika Kanriden television anime announced additional cast members and an ending theme artist. The series begins January 5, with details shared in a new promotional video alongside fresh artwork.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
-      "published": "2026-12-13T06:04:59.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLG/youtube/KM5nCIwvmbQ.jpg",
-      "sourceTitle": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video"
     }
   ]
 }
