@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-18T06:24:59.140Z",
+  "updated": "2026-12-18T17:59:33.504Z",
   "skipped": [
+    "da5e919d01215a4b",
+    "a3f7105fc60781ab",
+    "dbfc9c7bed8acadc",
     "149c3de5d1298495",
     "3cdfb03d9f2d2c0e",
     "c7abb90994b2b246",
@@ -249,6 +252,182 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "4ff4cb2a4d87e011",
+      "headline": "10 Complete Anime Series That Are 10/10, No Notes",
+      "summary": "Comic Book Resources highlights ten finished anime series praised for their quality throughout their entire runs.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/complete-anime-series-flawless-no-notes/",
+      "published": "2026-12-18T17:18:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/cowboy-bebop-spike-makes-a-finger-gun.jpg",
+      "sourceTitle": "10 Complete Anime Series That Are 10/10, No Notes"
+    },
+    {
+      "id": "150503935a7d89fa",
+      "headline": "Avengers: Doomsday Spoiler-Filled Review",
+      "summary": "Comic Book Resources provides an in-depth analysis of Avengers: Doomsday, examining both its strengths and shortcomings for readers seeking detailed critical commentary.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/avengers-doomsday-spoiler-filled-review/",
+      "published": "2026-12-18T17:15:39.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doomposter.jpeg",
+      "sourceTitle": "Avengers: Doomsday Spoiler-Filled Review"
+    },
+    {
+      "id": "23cb880060b4ab42",
+      "headline": "Batman Launches His 'Justice Year' in DC's Official March 2027 Solicitations",
+      "summary": "DC Comics is releasing a new Batman series in March 2027 that explores his initial collaboration with other superheroes. The publisher has announced additional major titles in its latest solicitations.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/batman-justice-year-dc-march-2027-solicitations/",
+      "published": "2026-12-18T17:01:09.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/batman-justice-year-1-connecting-ross-header.jpg",
+      "sourceTitle": "Batman Launches His 'Justice Year' in DC's Official March 2027 Solicitations"
+    },
+    {
+      "id": "33d57458fec6fcd3",
+      "headline": "Winter 2027 Preview",
+      "summary": "MyAnimeList has compiled a comprehensive preview of anime titles arriving in Winter 2027, complete with promotional materials and trailers for the upcoming season.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75067521?_location=rss",
+      "published": "2026-12-18T16:24:09.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797610985-5d07074c7eb47d1486aac8c91812d95e.jpeg",
+      "sourceTitle": "Winter 2027 Preview"
+    },
+    {
+      "id": "08409abade8f7d86",
+      "headline": "Evangelion — All Four Rebuild Films Just Landed on Netflix | Anime Newswire - Howl.link",
+      "summary": "The complete collection of Rebuild of Evangelion films is now available to stream on Netflix, making the theatrical tetralogy accessible to a broader audience.",
+      "category": "Anime",
+      "source": "Netflix Anime",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpSFRhQ2k3SnVydGxHMDZaYlVqNU1jZk1pM3U0cGhNY0k4enppeTJ4TXVQeWQyZ3ByeFhV?oc=5",
+      "published": "2026-12-18T16:13:13.000Z",
+      "image": "",
+      "sourceTitle": "Evangelion — All Four Rebuild Films Just Landed on Netflix | Anime Newswire - Howl.link"
+    },
+    {
+      "id": "ca34f7182f748b20",
+      "headline": "&#039;7-nin no Nemurihime&#039; Reveals Additional Cast, Staff, Teaser Promo",
+      "summary": "The television anime adaptation of Lee Fiok's Seven Sleeping Beauties announced additional cast and staff members alongside a teaser promotional video. The series is set to premiere in April 2027 on TV Tokyo and affiliated stations.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75067044?_location=rss",
+      "published": "2026-12-18T11:42:45.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797593965-ff724fe08dcc8d6d09887bbab127b8cf.jpeg",
+      "sourceTitle": "&#039;7-nin no Nemurihime&#039; Reveals Additional Cast, Staff, Teaser Promo"
+    },
+    {
+      "id": "2b76d3833cf89f5f",
+      "headline": "What does it take to create the next Jujutsu Kaisen or My Hero Academia? Shonen Jump has a new answer - The Times of Ind",
+      "summary": "Shonen Jump explores the formula required to develop hit series comparable to major franchises like Jujutsu Kaisen and My Hero Academia.",
+      "category": "Industry",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWDRDNjBzSmQxQ1p1bzBtX2pOTFhEa2ZTVEtyS1o4VV9oOFJGVWduSGVBTVJZMHBYX3loamtJN0RmV3RSNGoybVcyU2lrdW5ZUGJQWmw0SGVzZ0V3aU91ZW5nYnBtQXlBcHNkbDFicU9oYkFWbjlFanpXMjlVbWZyRGNnd3ZPV1lRcnRnYll3YzJhWWM4R2pCV2R4YXlXX01zU2hQOU82TGpOdXhFT2Z3YkQ2QUNSYnIzTGxKY2tDMmJzS2VDUVVYZTRjZUdIenVZOUl6T2VKa2s2ajRzZ1Q4YlZoOVVJNWtrZkdud0xFOVQyT3BNVGxKUzNqeUV6SlpLOS1XM1ZZM1lHMmpnVVZB0gGUAkFVX3lxTE1iaWR6XzJWZXd5cFNKVTF4eGN3X280V3dZWlZqbmRzTWZ1OVR2UVQ0RngweTJ3TUhsamR4WkFkcWxGRGtIaTVqWHg5MC1TZ3hNX04zV1VGdE82Z083eDEwRFBtX1k0Y1JzYmZXWklPdUdUc0JyUlhIX0pxVjVzekNidTc4WFhqYVhQTExfakJlVDNFc3VlSVBPOVJabkVabXkxdzFCUmpkQWlWc2hwQWFBLXVEWm9sZUtwVVNtLUJ0dDFXa2xyVTJsOVV4eEFzS1FtbWExN1NBQjBQX1pQZVlVOGFUNFdaNzVJOUd3ODFoZzlxeGRtMzI2S3FBX3Q3ZVUycEtDa3YtV0VSNE5yb2xvamh1VA?oc=5",
+      "published": "2026-12-18T10:45:00.000Z",
+      "image": "",
+      "sourceTitle": "What does it take to create the next Jujutsu Kaisen or My Hero Academia? Shonen Jump has a new answer - The Times of India"
+    },
+    {
+      "id": "9834f2dbf2ad0dfd",
+      "headline": "&#039;Everyday Host Season 2&#039; Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
+      "summary": "The second season of the short anime adaptation of Gotounimo's 4-koma manga will debut January 14, 2027. The announcement includes new cast members, theme song details, and promotional materials.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75066938?_location=rss",
+      "published": "2026-12-18T10:06:13.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797588269-b5b86f84e013fe9d060a5d4522e9a10c.jpeg",
+      "sourceTitle": "&#039;Everyday Host Season 2&#039; Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut"
+    },
+    {
+      "id": "c9a79c10b7e89697",
+      "headline": "&#039;Kekkaishi no Ichirinka&#039; Reveals Supporting Cast, Ending Theme, Second Promo",
+      "summary": "The television anime adaptation of a romantic supernatural novel has unveiled its supporting cast, ending theme, and new promotional materials.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75066917?_location=rss",
+      "published": "2026-12-18T09:46:52.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797587139-0b93399556fe069ad10990379e361f54.jpeg",
+      "sourceTitle": "&#039;Kekkaishi no Ichirinka&#039; Reveals Supporting Cast, Ending Theme, Second Promo"
+    },
+    {
+      "id": "118803344874732a",
+      "headline": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video",
+      "summary": "A preview video has been released for an upcoming episode of Monogatari Off & Monster Season, with singer Eri Kitamura performing the opening theme for the installment scheduled to air December 31.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
+      "published": "2026-12-17T09:06:11.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/youtube/81NKxsWgdvM.jpg",
+      "sourceTitle": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video"
+    },
+    {
+      "id": "ccacad083d2e2e25",
+      "headline": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
+      "summary": "The Monster Strike franchise's upcoming anime adaptation has announced its ending theme performer. Kvi Baba will perform \"Shinu Kurai ni\" for the series.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
+      "published": "2026-12-17T09:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg",
+      "sourceTitle": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist"
+    },
+    {
+      "id": "6a0a06e832658771",
+      "headline": "Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC",
+      "summary": "The Trails Beyond the Horizon II game is coming to PS5, Switch 2, and PC in 2027. Remakes of earlier titles in the series are also in development.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
+      "published": "2026-12-17T08:53:40.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244918/logo.png.jpg",
+      "sourceTitle": "Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC"
+    },
+    {
+      "id": "a88c87b9cab1d60e",
+      "headline": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3",
+      "summary": "The Apothecary Diaries anime film debuted at the number two box office position, while Godzilla Minus Zero held third place and several other anime adaptations maintained their rankings.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810",
+      "published": "2026-12-17T07:58:58.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
+      "sourceTitle": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3"
+    },
+    {
+      "id": "14ae8ea815ae92f9",
+      "headline": "Gal Guardians: Servants of the Dark Game Gets Switch 2 Version in 2027",
+      "summary": "The action game Gal Guardians: Servants of the Dark is coming to Nintendo Switch 2 in 2027, featuring new local and online cooperative play modes.",
+      "category": "Other",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/gal-guardians-servants-of-the-dark-game-gets-switch-2-version-in-2027/.244823",
+      "published": "2026-12-17T01:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG5/youtube/4ExqhCJ_pa4.jpg",
+      "sourceTitle": "Gal Guardians: Servants of the Dark Game Gets Switch 2 Version in 2027"
+    },
+    {
+      "id": "e6956ecb51ccc290",
+      "headline": "Boruto: Two Blue Vortex Chapter 40 Officially Confirms the Truth About Himawari - Comic Book Resources",
+      "summary": "The latest chapter of Boruto: Two Blue Vortex reveals new information regarding Himawari's character, confirming details previously left uncertain in the ongoing series.",
+      "category": "Manga",
+      "source": "Naruto Boruto News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00M2ktSHYwam85bHBVN2VrMXBPRWk3T3c5UkRSZXJJQXE3UkY0YnZ6bTNhckpPdmZpWXBKUkszQUZiNHA4cmZKTEF2RWVHQmV5VTY0UTF1ZzNfcGl4WXluTXZUMlotRlhuOEVscWthUWJaZktlbWYtNw?oc=5",
+      "published": "2026-12-17T00:00:12.000Z",
+      "image": "",
+      "sourceTitle": "Boruto: Two Blue Vortex Chapter 40 Officially Confirms the Truth About Himawari - Comic Book Resources"
+    },
+    {
+      "id": "c08595db731b5551",
+      "headline": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
+      "summary": "Mari Okazaki's food-themed manga Suppli is continuing with a new one-shot collaboration featuring Uber Eats, set after the original story's conclusion.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
+      "published": "2026-12-17T00:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/news.10/244785/hzd4hyoawaaqpb.jpg",
+      "sourceTitle": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats"
+    },
     {
       "id": "d0c96bc22e1cf9cb",
       "headline": "Simu Liu's 132-Minute Martial Arts Fantasy Is a Global Streaming Hit 1 Day Before Return",
@@ -1392,182 +1571,6 @@
       "published": "2026-12-15T07:49:10.000Z",
       "image": "",
       "sourceTitle": "Hong Kong Comics Support Programme Returns to Comic Fiesta 2026 With 17 Renowned Artists - THE MAGIC RAIN"
-    },
-    {
-      "id": "204d9f80e5e654c0",
-      "headline": "Resident Evil's Original Claire Redfield Is 'Pissed' About the Code Veronica Remake Trailer",
-      "summary": "The original voice actor of Claire Redfield has expressed dissatisfaction with the character's appearance in the upcoming Code Veronica remake trailer.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/resident-evil-code-veronica-remake-claire-voice/",
-      "published": "2026-12-15T04:55:46.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/resident-evil-code-veronica.jpg",
-      "sourceTitle": "Resident Evil's Original Claire Redfield Is 'Pissed' About the Code Veronica Remake Trailer"
-    },
-    {
-      "id": "379685c22365153d",
-      "headline": "Studio Ghibli's 4,200-Piece LEGO Set Returns for a Second Round With Major Milestone",
-      "summary": "LEGO has relaunched a 4,200-piece Studio Ghibli set on LEGO Ideas, featuring builds from acclaimed films including Spirited Away and Kiki's Delivery Service.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/studio-ghibli-4200-piece-lego-set-10k-milestone/",
-      "published": "2026-12-15T04:55:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/studio-ghibli-fans-get-one-step-closer-to-official-lego-set.jpg",
-      "sourceTitle": "Studio Ghibli's 4,200-Piece LEGO Set Returns for a Second Round With Major Milestone"
-    },
-    {
-      "id": "2c065b2615aebc0d",
-      "headline": "10 Best Life Lessons Calvin & Hobbes Taught Us",
-      "summary": "A retrospective examines the enduring moral lessons embedded within the classic comic strip about two unlikely friends and their shared adventures.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-life-lessons-calvin-hobbes-comics/",
-      "published": "2026-12-15T04:30:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/09/Calvin-and-Hobbes-having-fun_making-faces_-exploring.jpg",
-      "sourceTitle": "10 Best Life Lessons Calvin & Hobbes Taught Us"
-    },
-    {
-      "id": "014021dddbee069b",
-      "headline": "All 18 Pokémon Types, Ranked By Total Number",
-      "summary": "A new ranking examines how the eighteen elemental classifications in Pokémon are distributed across different species, revealing significant variation in representation among the creature types.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/every-pokemon-type-ranked-by-total-number-of-pokemon/",
-      "published": "2026-12-15T04:15:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/12/all-18-pok-mon-types-ranked-by-strength.jpg",
-      "sourceTitle": "All 18 Pokémon Types, Ranked By Total Number"
-    },
-    {
-      "id": "9091ff6f343019ec",
-      "headline": "Uru Okabe Teases Yajin Game Based on Manga",
-      "summary": "Creator Uru Okabe has announced a video game adaptation of the manga Yajin, with the game continuing the original story upon its 2028 release.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/uru-okabe-teases-yajin-game-based-on-manga/.244748",
-      "published": "2026-12-15T03:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN4/cms/news.7/214016/yajin.jpg.png.jpg",
-      "sourceTitle": "Uru Okabe Teases Yajin Game Based on Manga"
-    },
-    {
-      "id": "61b39c5641f51a5a",
-      "headline": "Demon Slayer Trio Serve Your Orders as Figures in McDonald's Uniforms",
-      "summary": "McDonald's has partnered with Demon Slayer to create collectible figures of main characters dressed in fast-food worker uniforms.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-14/demon-slayer-trio-serve-your-orders-as-figures-in-mcdonald-uniforms/.244776",
-      "published": "2026-12-15T02:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/youtube/mClkSt2HJlg.jpg",
-      "sourceTitle": "Demon Slayer Trio Serve Your Orders as Figures in McDonald's Uniforms"
-    },
-    {
-      "id": "00bcddb5eb8aca77",
-      "headline": "The Walking Dead Franchise Orders 2-Season Anime Series",
-      "summary": "The Walking Dead franchise has greenlit a two-season anime series set in Japan during a zombie outbreak, with production taking place locally.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-walking-dead-franchise-orders-2-season-anime-series/.244790",
-      "published": "2026-12-15T01:15:18.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIY/cms/news.10/244790/walkingdead.jpg",
-      "sourceTitle": "The Walking Dead Franchise Orders 2-Season Anime Series"
-    },
-    {
-      "id": "d419d32a04c1961f",
-      "headline": "Jujutsu Kaisen, One Piece Manga Rank on NYT December Bestseller List",
-      "summary": "Jujutsu Kaisen's first volume secured a spot on The New York Times' monthly Graphic Books and Manga bestseller list, ranking at number seven.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-14/jujutsu-kaisen-one-piece-manga-rank-on-nyt-december-bestseller-list/.244779",
-      "published": "2026-12-15T01:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g5E/herald/203849/jjk-1.jpg",
-      "sourceTitle": "Jujutsu Kaisen, One Piece Manga Rank on NYT December Bestseller List"
-    },
-    {
-      "id": "9bbbf630d571d7e3",
-      "headline": "2026 Anime Expo draws thousands, boosts cosplay, panels and big industry announcements - KBAK",
-      "summary": "The 2026 Anime Expo attracted large crowds and featured costume competitions, discussion panels, and significant announcements from industry figures.",
-      "category": "Events",
-      "source": "Anime Expo News",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbkhKSC1UclpCaDR3a0J4VFQ3OGRvUjV6U2dhWTV6MF8wV1VxenZYa3ZyMFNrMUNOU1VXeEs2MVRvY3hCWTJDRkJTdXB4UG0wTkhzbE4yS1B3YzJCOVdlZ09zZlFPUjNkV1dHQ092RWZOV1dwcngxLWZaMVR1eENUR2FSbG5zdWV6T0NlMDZHM0MwM3Q3NVlyTjMwTjVPQTJENS0wdzB1VUJLczkzcE1nSEJYeHJmb3kwMUJvWU1aUVBjWmNyWDNJNUp5cE5lRTRjb25ramt6eXJHVzlub1lnZktGYWJHMmpyWEFHRVpUSHQ3a3JmczVnZ0dTcEV1YnBET3R1RktLU3RCcWo1Z2RUZ1ZaNThLaWNfT3VUSFFXV0ZUWlV0Mkd5T3pzVVpSZFc5WjdXMnFuTUxTYk9QQ1lENW1zS0E1RkgyM3RkcUYwRzQ?oc=5",
-      "published": "2026-12-15T00:19:08.000Z",
-      "image": "",
-      "sourceTitle": "2026 Anime Expo draws thousands, boosts cosplay, panels and big industry announcements - KBAK"
-    },
-    {
-      "id": "918c6af6f31cf1c0",
-      "headline": "Jujutsu Kaisen Ranks #3 on Bookscan's November Adult Graphic Novel List in U.S.",
-      "summary": "Jujutsu Kaisen placed third on Bookscan's November adult graphic novel rankings in the U.S., alongside 15 other manga titles including One Piece and Witch Hat Atelier.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-ranks-no.3-on-bookscan-november-adult-graphic-novel-list-in-u.s/.244775",
-      "published": "2026-12-15T00:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.9/233176/81tmhlrlejl._sl1500_.jpg",
-      "sourceTitle": "Jujutsu Kaisen Ranks #3 on Bookscan's November Adult Graphic Novel List in U.S."
-    },
-    {
-      "id": "5765c6706b32b2f5",
-      "headline": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027 - Anime News Network",
-      "summary": "The Jujutsu Kaisen manga will receive its sixth stage play adaptation, scheduled for April 2027. This marks another theatrical expansion for the popular series.",
-      "category": "Adaptation",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2Z2WWhDSlhESlBPN0E1NnlhcF9HN2lWNzN3NVVidmt3RjJIN2swZlNNTGRGRXZFVE0tOFlfU0hrQ2tzTFlJbXdfcFEzRktUVVhGZGZ0SEttdVBwUWN1T181YjQ1YmZiZXlwX1IzdmVsczhkcjVuOEtyV1FjdnItanZhM3ZzSHF6MkxvVFVOczdzSWRpem5Qb2lpdTdyTkZFWk9XenRiUGt3cFpOZjFZQQ?oc=5",
-      "published": "2026-12-14T20:00:00.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027 - Anime News Network"
-    },
-    {
-      "id": "ea7379dbd15428b9",
-      "headline": "Web Manga &#039;Fantasy Bishoujo Juniku Ojisan to&#039; Concludes Serialization",
-      "summary": "The web manga following an ordinary man reincarnated as a fantasy beauty has concluded its serialization after more than eight years and 277 chapters. Creator Yuu Tsurusaki announced plans for an epilogue.",
-      "category": "Manga",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75055936?_location=rss",
-      "published": "2026-12-14T17:08:27.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797267890-b82fe5edfed7ff1f3418c18bd278ebed.jpeg",
-      "sourceTitle": "Web Manga &#039;Fantasy Bishoujo Juniku Ojisan to&#039; Concludes Serialization"
-    },
-    {
-      "id": "a48da18bd7caa1ad",
-      "headline": "Spring Storm and Monster TV Anime Announced for 2027 - Crunchyroll",
-      "summary": "Crunchyroll has announced television anime adaptations of Spring Storm and Monster scheduled for 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkh1Um51RFhXbjhWNWJYTHBOcjN0U3o4SUNuMXRXOEl0ZDhUc3g0b19JcFdXTC1DOXRoTXpzeWNIM3NZT3M0b0g1eWZnWUpHamlDS1J5SHFUR0k1UExHbXdPQVdZb1FNUXQtRTBuVlEwWjhNVzdaWi1FM1lBQllzUVBpRjJIdjRXSEllUWlsbm1HNHlsV1ZjSU5jUzdlSWR2OHRhYXlR?oc=5",
-      "published": "2026-12-14T16:21:00.000Z",
-      "image": "",
-      "sourceTitle": "Spring Storm and Monster TV Anime Announced for 2027 - Crunchyroll"
-    },
-    {
-      "id": "757aa50721a7e7c4",
-      "headline": "Cosplay, gaming + more: Your guide to Kami-Con, Feb. 12–14, 2027 [SAVE NOW] - Bham Now",
-      "summary": "Kami-Con is scheduled for February 12–14, 2027, and will feature cosplay, gaming, and additional entertainment activities. Early registration is now available.",
-      "category": "Events",
-      "source": "Cosplay Contest News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGVrTEJZMGU3WlZxZjFER2I0OTdpSnFOSzNaQjk1MDJ1aDRjUTFZWWdWeTJrN2dPUkVUTXFZUjhhaWFCOGFGNGxmWktsZXBGWFFqRWdLdDhUNmhaYVNoSEZMQS1FbUsxZHowdzJkSmc5N2FCQm5fNEp0TW8wRVRjX3UyWk5lVk9DT3JRRkV3bTYxWFVsaGFNd2N3dmtoTWc?oc=5",
-      "published": "2026-12-14T15:58:50.000Z",
-      "image": "",
-      "sourceTitle": "Cosplay, gaming + more: Your guide to Kami-Con, Feb. 12–14, 2027 [SAVE NOW] - Bham Now"
-    },
-    {
-      "id": "c57ecd0b8daf7693",
-      "headline": "Manga &#039;Haru no Arashi to Monster&#039; Gets TV Anime in 2027",
-      "summary": "Kadokawa announced a television anime adaptation of Mitsubashi Miyuki's manga, set to premiere in 2027. The studio revealed the main cast, staff, and promotional materials via an official website.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75055758?_location=rss",
-      "published": "2026-12-14T15:35:10.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797262450-e8802360565affdd36bf8082ab19aa6f.jpeg",
-      "sourceTitle": "Manga &#039;Haru no Arashi to Monster&#039; Gets TV Anime in 2027"
-    },
-    {
-      "id": "051c48249c31894d",
-      "headline": "“Kiyoshi-kun, the Evil-Exorcist” to Get a TV Anime Adaptation! Teaser Trailer to Be Released on December 19! - コラボカフェ",
-      "summary": "The manga series \"Kiyoshi-kun, the Evil-Exorcist\" is being adapted into a television anime. A teaser trailer will debut on December 19.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVJHNXM1UnhLM0ZZOWpoczB4ajdxTXJYemVqaU9QSjV3Zm9vY2R1MEk2eXJGdkFwSkEzb29OSzdFUUlieFVrVTBJUWdhRkwtZ3MxRkdQME9jYkU0X2RwQUFKc0N1bDlxeHIxcXVvTUEtTDhLMUJBYjk2UDhqN2xhYkY0TkpSbmcwZ2hz?oc=5",
-      "published": "2026-12-14T11:50:29.000Z",
-      "image": "",
-      "sourceTitle": "“Kiyoshi-kun, the Evil-Exorcist” to Get a TV Anime Adaptation! Teaser Trailer to Be Released on December 19! - コラボカフェ"
     }
   ]
 }
