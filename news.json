@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-17T18:14:02.026Z",
+  "updated": "2026-12-18T06:24:59.140Z",
   "skipped": [
+    "149c3de5d1298495",
+    "3cdfb03d9f2d2c0e",
     "c7abb90994b2b246",
     "db4453042689e8ec",
     "d338d616f3d88b6d",
@@ -247,6 +249,116 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "d0c96bc22e1cf9cb",
+      "headline": "Simu Liu's 132-Minute Martial Arts Fantasy Is a Global Streaming Hit 1 Day Before Return",
+      "summary": "Simu Liu's martial arts fantasy film has become a streaming success, arriving one day before his return to another project.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/shang-chi-and-the-legend-of-the-ten-rings-fantasy-disney-plus-success-december-2026/",
+      "published": "2026-12-18T06:00:47.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/simu-liu-shang-chi-and-the-legend-of-the-ten-rings.jpg",
+      "sourceTitle": "Simu Liu's 132-Minute Martial Arts Fantasy Is a Global Streaming Hit 1 Day Before Return"
+    },
+    {
+      "id": "8f4110dd70aa9d25",
+      "headline": "Avengers: Doomsday Audience Score Doubles Its Rotten Tomatoes Critics Score",
+      "summary": "Audiences and critics have diverged significantly in their assessment of Avengers: Doomsday, with viewer ratings substantially outpacing professional reviews on Rotten Tomatoes.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/avengers-doomsday-audience-score-rotten-tomatoes/",
+      "published": "2026-12-18T04:46:25.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-reaching-out-in-avengers-doomsday.jpg",
+      "sourceTitle": "Avengers: Doomsday Audience Score Doubles Its Rotten Tomatoes Critics Score"
+    },
+    {
+      "id": "5f257dbb33f65532",
+      "headline": "10 Strongest Anime Kingdoms of All Time, Ranked By Power",
+      "summary": "A ranking examines the most formidable fictional militaries across anime series, evaluating their overall strength and capabilities throughout their respective narratives.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/strongest-anime-kingdoms-of-all-time-ranked/",
+      "published": "2026-12-18T04:45:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/07/lelouch.jpg",
+      "sourceTitle": "10 Strongest Anime Kingdoms of All Time, Ranked By Power"
+    },
+    {
+      "id": "eaa074c2f2c3f1ab",
+      "headline": "Daredevil's 10 Best Quotes From The Comics",
+      "summary": "Comic Book Resources explores the most impactful statements from Matt Murdock across Daredevil comics, highlighting how his carefully chosen words reflect his principles and inner struggles.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/daredevil-best-quotes-from-marvel-comics/",
+      "published": "2026-12-18T04:30:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/05/Daredevil-In-The-Rain.jpg",
+      "sourceTitle": "Daredevil's 10 Best Quotes From The Comics"
+    },
+    {
+      "id": "c31cdfb55872eb0e",
+      "headline": "The World's Strongest Witch ‒ Episode 11",
+      "summary": "The latest episode of this LitRPG series features a surprisingly effective comedic take on armor design tropes, subverting typical genre conventions with self-aware humor.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912",
+      "published": "2026-12-17T13:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI0/cms/episode-review.5/244912/strongest-witch-episode-11-review-image.png.jpg",
+      "sourceTitle": "The World's Strongest Witch ‒ Episode 11"
+    },
+    {
+      "id": "03004ff311c6405d",
+      "headline": "Reincarnated as a Sword Season 2 ‒ Episode 12",
+      "summary": "The second season finale of Reincarnated as a Sword demonstrates the series' evolution despite ongoing narrative challenges throughout its run.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-12/.244911",
+      "published": "2026-12-17T12:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCC/cms/episode-review.5/244911/raas2121.jpg",
+      "sourceTitle": "Reincarnated as a Sword Season 2 ‒ Episode 12"
+    },
+    {
+      "id": "c699a6a4ef67d6cd",
+      "headline": "BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer",
+      "summary": "The main trailer for BanG Dream! It's MyGo!!!!! and Ave Mujica anime has been released, showcasing both opening theme songs for the series.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924",
+      "published": "2026-12-17T11:40:52.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/news.10/244924/my-go-ave.jpg",
+      "sourceTitle": "BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer"
+    },
+    {
+      "id": "b60c14f3f62114ac",
+      "headline": "The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere",
+      "summary": "The Wrong Way to Use Healing Magic is returning for a second season in July 2027, with a new teaser trailer and visual unveiled. Voice actress Kikuko Inoue will take over the role of Rose, replacing the late Atsuko Tanaka.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870",
+      "published": "2026-12-17T11:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL9/cms/news.10/244870/first-visual.jpg",
+      "sourceTitle": "The Wrong Way to Use Healing Magic Season 2 Anime Unveils Teaser Trailer, Visual, July 2027 Premiere"
+    },
+    {
+      "id": "a8384d5ad3a49f35",
+      "headline": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer",
+      "summary": "An anime film titled Cherry and Virgin will premiere March 19 following its award wins at international film festivals including Fantasia and Nagoya.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
+      "published": "2026-12-17T10:05:45.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJE/youtube/MG3r0ryz1Rk.jpg",
+      "sourceTitle": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer"
+    },
+    {
+      "id": "c114e34d445654cc",
+      "headline": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
+      "summary": "Sakana Sakatsuki's manga series will receive a television adaptation at studio Ajiado, set to premiere in 2027, with Megumi Han in the cast.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
+      "published": "2026-12-17T09:40:47.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL5/cms/news.10/244922/star-tripper.jfif.jpeg",
+      "sourceTitle": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027"
+    },
     {
       "id": "8d232d318049c0c0",
       "headline": "Screen Awards 2026: Full List of Film, TV, & Anime Nominations Announced",
@@ -1456,116 +1568,6 @@
       "published": "2026-12-14T11:50:29.000Z",
       "image": "",
       "sourceTitle": "“Kiyoshi-kun, the Evil-Exorcist” to Get a TV Anime Adaptation! Teaser Trailer to Be Released on December 19! - コラボカフェ"
-    },
-    {
-      "id": "b6767459f4de9801",
-      "headline": "10 New Anime of 2026 Worth Watching",
-      "summary": "Comic Book Resources highlights 10 original anime series from 2026 that have captured audience attention alongside returning titles this year.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/new-anime-2026-worth-watching/",
-      "published": "2026-12-14T15:15:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/mv5bzte5ztq1ymqtztm1oc00yzzmlthkyjetzdq4yzizyta2ndbjxkeyxkfqcgc-_v1_-1.jpg",
-      "sourceTitle": "10 New Anime of 2026 Worth Watching"
-    },
-    {
-      "id": "96ef7674a55a99ae",
-      "headline": "Transformers Brings Back 2 Forgotten '80s Characters With New $80 Release",
-      "summary": "Takara Tomy's Missing Link line introduces two vintage Transformers characters through repaints of classic figures, available in a new $80 release set.",
-      "category": "Industry",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/transformers-missing-link-hubcap-bug-bite-release/",
-      "published": "2026-12-14T15:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/transformers-missing-link-vs.jpg",
-      "sourceTitle": "Transformers Brings Back 2 Forgotten '80s Characters With New $80 Release"
-    },
-    {
-      "id": "a2d5620069573ea3",
-      "headline": "Sorry, But Batman: The Killing Joke Was Always Canon",
-      "summary": "Batman: The Killing Joke held canonical status within DC continuity, with overlooked details providing context for its placement in official storyline.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/batman-the-killing-joke-was-always-canon/",
-      "published": "2026-12-14T15:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/11/the-killing-joker.jpg",
-      "sourceTitle": "Sorry, But Batman: The Killing Joke Was Always Canon"
-    },
-    {
-      "id": "9ea8c0fd8c543c56",
-      "headline": "Cyberpunk TCG: How Projekt CD Red and WeirdCo Are Changing The Game",
-      "summary": "Projekt CD Red and WeirdCo have partnered to create a trading card game based on the Cyberpunk universe, incorporating dice mechanics and faction-based gameplay centered around Night City contracts.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/cyberpunk-tcg-preview-weirdco-cd-projekt-red/",
-      "published": "2026-12-14T14:59:36.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/cyberpunk-tcg-cards-display.webp",
-      "sourceTitle": "Cyberpunk TCG: How Projekt CD Red and WeirdCo Are Changing The Game"
-    },
-    {
-      "id": "0e53e2e2b5c406ed",
-      "headline": "Man of Tomorrow Star Confirms Filming Returns 4 Months After Wrap",
-      "summary": "Frank Grillo has confirmed that the Superman film Man of Tomorrow is conducting reshoots to film additional scenes, four months after initial production wrapped.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/man-of-tomorrow-frank-grillo-additional-filming-december/",
-      "published": "2026-12-14T14:50:54.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/man-of-tomorrow-lex-luthor-dcu-warsuit-james-gunn.jpg",
-      "sourceTitle": "Man of Tomorrow Star Confirms Filming Returns 4 Months After Wrap"
-    },
-    {
-      "id": "45634d68823fa764",
-      "headline": "&#039;Houkago Kitaku Biyori&#039; Reveals Main Cast, Staff, Teaser Promo",
-      "summary": "The television adaptation of Mai Matsuda's manga has announced its main cast and production staff, with a teaser video now available. The series launches in April on Japanese networks.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75055299?_location=rss",
-      "published": "2026-12-14T11:26:40.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797247493-36bfc4cc6c83af2c60110b24772ce32e.jpeg",
-      "sourceTitle": "&#039;Houkago Kitaku Biyori&#039; Reveals Main Cast, Staff, Teaser Promo"
-    },
-    {
-      "id": "300eec23d6d63200",
-      "headline": "&#039;Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made&#039; Unveils Supporting Cast Pair",
-      "summary": "The official website for the anime adaptation of Haka Tokura and Shin Arakawa's action fantasy manga revealed additional cast members on Monday.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75055087?_location=rss",
-      "published": "2026-12-14T09:15:14.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797239635-5f0efad969e62e0c8e9c2bc35da1528f.jpeg",
-      "sourceTitle": "&#039;Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made&#039; Unveils Supporting Cast Pair"
-    },
-    {
-      "id": "65bd3dfb47bc8238",
-      "headline": "Anjo the Mischievous Gal Anime Adaptation Announced - Crunchyroll",
-      "summary": "Crunchyroll has announced an anime adaptation of the manga series Anjo the Mischievous Gal, bringing the story to the streaming platform.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVZZdGxhaHdqUUhwVnNpWGY5UEdNLTRaZ0t3cUE5c2pNVFVyQ2xTa05hZ3I4RWJGVDZ2dDBjMThxZGZqNGJzcFNSSTQ4OXpiVXpEWnRMb3VjelpZc0JtQ0tXS0oxWVhGTUNQR2I3NThtOV83dGVDblhVY1Z6dU94NmNUOVUzNE50YV8xb2Fzb0ZNWW1NVnFfSWdLYXc2TzJ1WE5idw?oc=5",
-      "published": "2026-12-14T07:24:00.000Z",
-      "image": "",
-      "sourceTitle": "Anjo the Mischievous Gal Anime Adaptation Announced - Crunchyroll"
-    },
-    {
-      "id": "6fd2446e7e2575c2",
-      "headline": "Jujutsu Kaisen Brings Back Yuji, Yuta and More With 7 New Designer Releases - Comic Book Resources",
-      "summary": "Jujutsu Kaisen merchandise expands with seven new designer collaborations featuring characters including Yuji and Yuta.",
-      "category": "Other",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5U080dlNTNWs3RjhGYXlnekFYa2FxemdZWEc3b25DUFVzVU9EZ0NucEZ4TVpzV0ZIQkNXbEtZbjBkS2lVZVM0MTdsdFRXeE5vMXNOY25JMjdqdHhfdE1jNUdoNUw3MkdCeGNLcmx2bjU3N1E?oc=5",
-      "published": "2026-12-14T04:00:11.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Brings Back Yuji, Yuta and More With 7 New Designer Releases - Comic Book Resources"
-    },
-    {
-      "id": "014181e2753952e7",
-      "headline": "Ultimate Exorcist Kiyoshi Manga Announces Anime Adaptation - Final Weapon",
-      "summary": "The manga series Ultimate Exorcist Kiyoshi is receiving an anime adaptation titled Final Weapon.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEpjOXBpOUN1S3JxRG1rQUFLRzRpZXMtT0MwQmVnMGgzSjBQNEJPTzhLRk5TbVZLU29GRXloZk9SMW1ubjhXN1Z5LXVWclZISXFfYkF1bjQ3eVhmYS1tMHZTcXhZME9fejhwdzRUelNWek9uR2QwaDI3RlNoaGpjczhMWnRBVldSc21qLQ?oc=5",
-      "published": "2026-12-13T21:53:48.000Z",
-      "image": "",
-      "sourceTitle": "Ultimate Exorcist Kiyoshi Manga Announces Anime Adaptation - Final Weapon"
     }
   ]
 }
