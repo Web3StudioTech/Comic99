@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-18T17:59:33.504Z",
+  "updated": "2026-12-19T06:02:13.027Z",
   "skipped": [
+    "0a5aa3b55efdf3dd",
+    "01291c2702271d8d",
     "da5e919d01215a4b",
     "a3f7105fc60781ab",
     "dbfc9c7bed8acadc",
@@ -252,6 +254,160 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "8eccf0e1c2a44f4f",
+      "headline": "Fallout Team Partners With Xbox to Adapt Another Iconic RPG Into a TV Series",
+      "summary": "The creative team behind the Fallout television adaptation is developing another show based on a different RPG franchise in partnership with Xbox.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/warcraft-tv-series-skydance-xbox/",
+      "published": "2026-12-19T04:56:17.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/12/warcraft-movie-2016-immage.jpg",
+      "sourceTitle": "Fallout Team Partners With Xbox to Adapt Another Iconic RPG Into a TV Series"
+    },
+    {
+      "id": "d3a4d06620a8f764",
+      "headline": "Classic Fox Kids Anime Still Worth Watching Today",
+      "summary": "Fox Kids introduced audiences to anime through series that remain engaging viewing experiences decades later.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/classic-fox-kids-anime-worth-watching-today/",
+      "published": "2026-12-19T04:45:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/07/digimon-tamers-card-slash.jpg",
+      "sourceTitle": "Classic Fox Kids Anime Still Worth Watching Today"
+    },
+    {
+      "id": "7d27d4b9e236301f",
+      "headline": "Batman: Every Robin And Who They Became After",
+      "summary": "DC's various Robin characters each brought distinct abilities to their partnership with Batman before pursuing independent heroic careers.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/batman-every-robin-and-who-they-became-after/",
+      "published": "2026-12-19T04:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/07/the-robins-and-who-they-became-after-split-image.jpg",
+      "sourceTitle": "Batman: Every Robin And Who They Became After"
+    },
+    {
+      "id": "bb5f8786d020a2c1",
+      "headline": "It's the End of an Era for Marvel Games in 2027",
+      "summary": "Marvel's video game licensing landscape will undergo significant changes starting in 2027, marking a turning point for the publisher's gaming division.",
+      "category": "Industry",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/marvel-games-end-of-an-era-2027/",
+      "published": "2026-12-19T04:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/vlcsnap-2026-12-03-09h29m52s529.png",
+      "sourceTitle": "It's the End of an Era for Marvel Games in 2027"
+    },
+    {
+      "id": "fadf0cd105251a7e",
+      "headline": "&#039;Boukyaku Battery 2nd Season&#039; Announces Supporting Cast",
+      "summary": "The second season of the Oblivion Battery anime adaptation will premiere on TV Tokyo in April 2027. Jump Festa 2027 revealed four supporting cast members and a key visual for the baseball manga series.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75069199?_location=rss",
+      "published": "2026-12-19T03:56:20.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797652538-e757b505728cc0be0e357d08aefc004c.jpeg",
+      "sourceTitle": "&#039;Boukyaku Battery 2nd Season&#039; Announces Supporting Cast"
+    },
+    {
+      "id": "dd57e6a32dccc487",
+      "headline": "&#039;Kagurabachi&#039; Reveals Additional Staff, First Promo",
+      "summary": "The anime adaptation of Takeru Hokazono's action fantasy manga Kagurabachi will debut April 3, 2027 on TV Tokyo. Jump Festa 2027 revealed additional production staff, key visual artwork, and the first promotional video.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75069182?_location=rss",
+      "published": "2026-12-19T03:44:04.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797651830-61b1526001a7c7dcaa96b07d219af2f7.jpeg",
+      "sourceTitle": "&#039;Kagurabachi&#039; Reveals Additional Staff, First Promo"
+    },
+    {
+      "id": "00e93d30326fe867",
+      "headline": "Web Manga &#039;Last Boss Shoujo Akari&#039; Gets TV Anime",
+      "summary": "Kiraku Kishima and Aru Sakamine's web manga series is receiving a television anime adaptation. The announcement was made at Jump Festa 2027, with the main cast and staff revealed.",
+      "category": "Adaptation",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75068788?_location=rss",
+      "published": "2026-12-19T01:01:41.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797642053-a5125e5e0b139d29641f374e2d8800f1.jpeg",
+      "sourceTitle": "Web Manga &#039;Last Boss Shoujo Akari&#039; Gets TV Anime"
+    },
+    {
+      "id": "e713af9ebaee0df9",
+      "headline": "How to Buy Rare Anime Merch from Japan: A Collector’s Guide - Japan Nakama",
+      "summary": "A guide to acquiring rare anime merchandise directly from Japan for collectors seeking hard-to-find items.",
+      "category": "Other",
+      "source": "Collectible Events",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwdk9OYlRvbUs0REJYWjJEU1VMMVdwMzg5bzMyT29Bc1pFQk1UR0Rlb2NiLWswNjVOSGI5ZFlOajYxc2Z5WlJRbEVhRjR1SmtWdnlFemRPWXlhZmZxQ05McEo1dzZpVG1iSzRHNTREM2JpMEhaTC01aC1nUk8?oc=5",
+      "published": "2026-12-18T15:53:15.000Z",
+      "image": "",
+      "sourceTitle": "How to Buy Rare Anime Merch from Japan: A Collector’s Guide - Japan Nakama"
+    },
+    {
+      "id": "12d0894433057335",
+      "headline": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
+      "summary": "Manga artist Taiyo Matsumoto has begun a new series within the Mukashi no Hanashi franchise, with the latest installment debuting in December.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
+      "published": "2026-12-16T23:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g8G/cms/news.10/244872/sup01-mukashi-20261211.jpg",
+      "sourceTitle": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga"
+    },
+    {
+      "id": "a78583dbcfdbd7dd",
+      "headline": "Shield Hero Creator Yusagi Aneko Launches New Manga",
+      "summary": "Yusagi Aneko, creator of The Rising of Shield Hero, has launched a new manga series. Artists Ena Shirakaba and Butakara are contributing to the project titled Gacha kara Hajimeru Gendai Dungeon.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
+      "published": "2026-12-16T22:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIF/cms/news.10/244849/gachakarahajimeru.jpg",
+      "sourceTitle": "Shield Hero Creator Yusagi Aneko Launches New Manga"
+    },
+    {
+      "id": "d48ceb2ff3c5cd4d",
+      "headline": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
+      "summary": "The Greatest Magicmaster's Retirement Plan anime revealed its first trailer with a new cast addition. Voice actor Yūki Kuwahara will portray character Alice Tilake in the series debuting April 2027.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
+      "published": "2026-12-16T16:25:29.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO8/youtube/SDG9-cdTJGE.jpg",
+      "sourceTitle": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut"
+    },
+    {
+      "id": "4341fe4edf45f7c1",
+      "headline": "Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works",
+      "summary": "An anime adaptation is in development for the light novel series launched in 2019, which also received a manga adaptation in 2023.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
+      "published": "2026-12-16T15:50:37.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLF/cms/news.10/244860/ochi.jpg",
+      "sourceTitle": "Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works"
+    },
+    {
+      "id": "9ab3953175819adb",
+      "headline": "Midori no Makibao Gets New Anime Project in Spring 2027",
+      "summary": "The classic horse racing anime Midori no Makibao will receive a new anime project launching in Spring 2027, marking the franchise's 30th anniversary.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
+      "published": "2026-12-16T15:28:58.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIN/cms/news.10/244863/makibao.jpg",
+      "sourceTitle": "Midori no Makibao Gets New Anime Project in Spring 2027"
+    },
+    {
+      "id": "d61a13286d4bb45f",
+      "headline": "Interview: Tank Chair is Pop-Punk Action with a Heart of Gold",
+      "summary": "We spoke with manga creator Manabu Yashiro and the director-writer team behind Tank Chair about merging post-apocalyptic visuals with emotional storytelling in their pop-punk action work.",
+      "category": "Creator",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interview/2026-12-16/tank-chair-is-pop-punk-action-with-a-heart-of-gold/.244220",
+      "published": "2026-12-16T14:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIF/cms/interview/244220/tankchair-kv-rgb.jpg",
+      "sourceTitle": "Interview: Tank Chair is Pop-Punk Action with a Heart of Gold"
+    },
     {
       "id": "4ff4cb2a4d87e011",
       "headline": "10 Complete Anime Series That Are 10/10, No Notes",
@@ -1417,160 +1573,6 @@
       "published": "2026-12-15T17:30:00.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHB/cms/episode-review.5/244757/screenshot-2026-12-13-164735.png.jpg",
       "sourceTitle": "Firefly Wedding ‒ Episode 10"
-    },
-    {
-      "id": "725c90b82d634c5f",
-      "headline": "Final Love Live! Nijigasaki High School Idol Club Anime Film Streams Main Trailer",
-      "summary": "The upcoming Love Live! Nijigasaki High School Idol Club film has released its main trailer. Theater screenings will feature rotating opening and ending sequences across different showings.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-15/final-love-live-nijigasaki-high-school-idol-club-anime-film-streams-main-trailer/.244813",
-      "published": "2026-12-15T17:00:24.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJB/youtube/WQ-oxD6IuGM.jpg",
-      "sourceTitle": "Final Love Live! Nijigasaki High School Idol Club Anime Film Streams Main Trailer"
-    },
-    {
-      "id": "66b2e87d484ead82",
-      "headline": "Nia Liston: The Merciless Maiden Volumes 5-8 Light Novel Review",
-      "summary": "Nia Liston: The Merciless Maiden volumes 5-8 continues following its protagonist, a young martial arts champion who has achieved widespread fame despite her elementary school age.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-5-8/.243823",
-      "published": "2026-12-15T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI2/cms/review.2/243823/nia-liston-merciless-maiden-volume-5-cover-art.jpg",
-      "sourceTitle": "Nia Liston: The Merciless Maiden Volumes 5-8 Light Novel Review"
-    },
-    {
-      "id": "6171a5f44deffb48",
-      "headline": "&#039;Bai Ri Cheng Wang&#039; Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo",
-      "summary": "The Chinese web anime Crowned in a Hundred Days has revealed its Japanese voice cast, theme songs, and promotional video ahead of its January 7 premiere under the Japanese title Ore ga 100-nichi de Ou ni Naru.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75058888?_location=rss",
-      "published": "2026-12-15T16:24:23.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797351660-e9d3218890bf86dfbfd5fcb4859cb631.jpeg",
-      "sourceTitle": "&#039;Bai Ri Cheng Wang&#039; Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo"
-    },
-    {
-      "id": "b95f245b9d4abf9c",
-      "headline": "Muse Malaysia Brings Merchandise, Photo Ops & Exclusive Freebies To Comic Fiesta 2026 - THE MAGIC RAIN",
-      "summary": "Muse Malaysia will participate in Comic Fiesta 2026, offering merchandise, photo opportunities, and exclusive giveaways at the event.",
-      "category": "Events",
-      "source": "Malaysia ACG Events",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSHpmUmlJWm9ZVmZ0eXplNWZsVnI0VjlNZnFabWxzYWJEZHRSU0dNaDRHT0NSalQ5VGl2ZUdlMEt3VTRPanBGY0RDTnZfUHNya1YtdXUzSjl2QTBRa1hUbDAxaFlaSWlzOGhGTDVfUmRlaVUxMmNtemk0cS1EN0JsOFl6QURPc2dURHNmQXhZbVBKc3NGTHh0ZG1rQlRzWGp3M1VLekhLa3h4b1g0aVVxWmJfb0VLekU?oc=5",
-      "published": "2026-12-15T16:06:37.000Z",
-      "image": "",
-      "sourceTitle": "Muse Malaysia Brings Merchandise, Photo Ops & Exclusive Freebies To Comic Fiesta 2026 - THE MAGIC RAIN"
-    },
-    {
-      "id": "fc8e6fc19c8598db",
-      "headline": "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki Game Launches on iOS, Android in Spring 2027 - Anime News Network",
-      "summary": "A mobile action game based on the Demon Slayer franchise will release on iOS and Android during spring 2027.",
-      "category": "Anime",
-      "source": "Demon Slayer News",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlM2VzdJNDZtb08wbkNNSU0tNU5veTJKVXdaTmJaNUVIUFBKeVFLVUdQRFo3dW9jUi16R0UtU0hsQzRDQjlfQklsbHNxQVJWYl9OSnZFVFN4ZHZSekxzaGV3RWRLems0Q1ZMY0N6dl9xWDdLczJ5clg1VmJfY2pVNlZ2U2pVczBUWkNuSVN5LVB4WGhMQTNLN3lCOF8wZG8tZzI1bWJuVFM3TjVJRjNOMThOVDdiSzE3QUtMa2VBNWxVRU8yLTN4UktWNF9rbWtIWndjQXg3UzUzUFVnR2c?oc=5",
-      "published": "2026-12-15T16:00:56.000Z",
-      "image": "",
-      "sourceTitle": "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki Game Launches on iOS, Android in Spring 2027 - Anime News Network"
-    },
-    {
-      "id": "bb0943661d165bb3",
-      "headline": "Sakamoto Days Creator Draws Ichigo, Deku, Asta and Yuji for New Shonen Jump Battle Manga Award - Anime Corner",
-      "summary": "The creator of Sakamoto Days has contributed artwork featuring characters from multiple popular shonen series for a new Jump battle manga award initiative.",
-      "category": "Creator",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGJ1RFdMQjd4c2k1SnZBNHJZbzlOSTV6cW01TzNZUGxEREZtRVlOeHJPYzllazNGc0dTalVYUVdSYnozVFVFdEMwcElYU0EtaUlrM3BvcWJub3RlU1hDdjdxcmpLOTBzWjRpMW0tZmVoY2l5UW9VVnZtc1RNbmplQnh0Z0tZWk1kaUcxNXRMUFhsdHdxNVFBNUZaTWw4UkE0Zmh3cXM0U0Q4SlFkZmZFOU5RY3QyeGs?oc=5",
-      "published": "2026-12-15T15:29:47.000Z",
-      "image": "",
-      "sourceTitle": "Sakamoto Days Creator Draws Ichigo, Deku, Asta and Yuji for New Shonen Jump Battle Manga Award - Anime Corner"
-    },
-    {
-      "id": "31197b005d15aaab",
-      "headline": "Bay Area Nerd Events This Weekend: December 17th to December 20th, 2026 - 8Bit/Digi",
-      "summary": "The Bay Area is hosting nerd-focused events from December 17-20, 2026, featuring 8Bit/Digi programming for enthusiasts in the region.",
-      "category": "Events",
-      "source": "Collectible Events",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUZUSnZTZ1g3TERBWGN4d1Q5NWRTemhGRmJtaVBJVmx3cm13VDlrd2VTeXFMcGh6QVNUWXNUQVZFYklrV0MzUzZDb2JUeVpvM2FGdXNpQzFsSzBhQ284Wkd2TGNYQjhtbVVDRDdvcHBpWmdBWmlZaTVLaU9BUm03eg?oc=5",
-      "published": "2026-12-15T14:00:00.000Z",
-      "image": "",
-      "sourceTitle": "Bay Area Nerd Events This Weekend: December 17th to December 20th, 2026 - 8Bit/Digi"
-    },
-    {
-      "id": "d1d21da1fbce7f1e",
-      "headline": "&#039;Juuheisou-gata Joshikousei&#039; Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut",
-      "summary": "The anime adaptation of neco's Heavily Armed High School Girls multimedia franchise announced its main cast, staff, opening theme, and visual ahead of its Spring 2027 premiere.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75058237?_location=rss",
-      "published": "2026-12-15T11:18:18.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797333262-6543b85bd772d6a25a517cb9a5cc7cd2.jpeg",
-      "sourceTitle": "&#039;Juuheisou-gata Joshikousei&#039; Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut"
-    },
-    {
-      "id": "119ee792f68f46b9",
-      "headline": "Jujutsu Kaisen & Chainsaw Man Studio Teases Jump Festa 2027 Reveals With Hype Trailer - Watch Now - ComicBook.com",
-      "summary": "MAPPA studio has released a promotional trailer ahead of Jump Festa 2027, teasing upcoming announcements related to Jujutsu Kaisen and Chainsaw Man.",
-      "category": "Events",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2hSYzZzV0Y2R2ltNW1NNlc0Z3hEWHk3Ny1aWlI0ZW9rQllhcEZ5VnNORldXeVBMZ2tNVUx0cGdJS2Jvd2tVNW9oQkU5X0FKbVRRaTFwMTNvV0k3d1IydlN3UHREZzd2ZE9FMGdVR0J5M3ktUmFZRmlNUnJ6eDhJM2Z1cl9fZGQwR0N5dm95UElnVE53NWViSzhLbzVWaHB4ZVN1UlpLVmY3NEJnMVJNVnBWdnhRVVdaVHJ1cHZNNDR1eVhmc1E?oc=5",
-      "published": "2026-12-14T21:27:24.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen & Chainsaw Man Studio Teases Jump Festa 2027 Reveals With Hype Trailer - Watch Now - ComicBook.com"
-    },
-    {
-      "id": "2ce54d17853c89b2",
-      "headline": "Jujutsu Kaisen’s Strongest Disciple Manga Officially Confirms Anime Adaptation - FandomWire",
-      "summary": "A spin-off manga from the Jujutsu Kaisen franchise has received an official anime green light, expanding the series' multimedia presence.",
-      "category": "Adaptation",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM2RFdW5KWkx6UkY3bTU2MW9tRG5Dd0wwNDhEVEJrZWFJWVJfb1JtUlZHeDJ3YlhZYkpEWE04ZXc3Tlh4R0RvMlp4bmdDV09namRFMmw2STlBZ2dHb3ZzRno4aGY1VDNEWl9sU3JncTdtTExEbno4ck1IUW9zczBzb0Jnb0pjQ2py?oc=5",
-      "published": "2026-12-14T12:32:21.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen’s Strongest Disciple Manga Officially Confirms Anime Adaptation - FandomWire"
-    },
-    {
-      "id": "bf762d0732e33b24",
-      "headline": "16 Best Chinese Anime, Ranked - Comic Book Resources",
-      "summary": "Comic Book Resources has compiled a ranked list of the most notable Chinese animated series, highlighting standout works from the donghua animation industry.",
-      "category": "Anime",
-      "source": "Donghua Animation",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HM3E4M1JXV29TWG5KQVE4Z3h3eVVMWUZWQVZJckc0bkdlcTlVaUlZZGI0WlhwWllVek5qTzdlUjltWEU4RlU2LTBpazFxdXE2bGRoNVh6VFUtSWs?oc=5",
-      "published": "2026-12-14T01:15:00.000Z",
-      "image": "",
-      "sourceTitle": "16 Best Chinese Anime, Ranked - Comic Book Resources"
-    },
-    {
-      "id": "cc4fec2da8ace327",
-      "headline": "New &#039;Digimon&#039; TV Anime &#039;Digimon Ao no Akashi&#039; Reveals Main Cast, Staff, Main Promo, Spring 2027 Debu",
-      "summary": "Toei Animation unveiled cast and staff details for the upcoming Digimon television series Digimon Ao no Akashi, set to premiere in Spring 2027 on Fuji Television.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75058168?_location=rss",
-      "published": "2026-12-15T10:20:08.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797329949-48ff3cb16562de8b3094fdc71b687def.jpeg",
-      "sourceTitle": "New &#039;Digimon&#039; TV Anime &#039;Digimon Ao no Akashi&#039; Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut"
-    },
-    {
-      "id": "b0e43486be6c7257",
-      "headline": "Necromancer Isekai Anime Streams Teaser",
-      "summary": "A new isekai anime featuring a necromancer protagonist is set to premiere in 2027, following a character's journey from abandoned villager to imperial favor.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
-      "published": "2026-12-15T08:02:15.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHO/youtube/9dLKNxWn7ro.jpg",
-      "sourceTitle": "Necromancer Isekai Anime Streams Teaser"
-    },
-    {
-      "id": "9fd01a266a5acbf6",
-      "headline": "Hong Kong Comics Support Programme Returns to Comic Fiesta 2026 With 17 Renowned Artists - THE MAGIC RAIN",
-      "summary": "The Hong Kong Comics Support Programme will participate in Comic Fiesta 2026, bringing 17 established artists to the Malaysian event.",
-      "category": "Events",
-      "source": "Malaysia ACG Events",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXZMT29vZGdBLWtMU1plN055M2lKUk5OeVZvTElEcTBHZlFFNXNDNHo0VThGMDNzWF9rcUtOeElYZmVOajJ2blJCQmpEcGtqWkxLeHVzYXNxZTEyaXlwZXR6dWJqOUJpX3VPZGFhNkE1dnY5d2VRTThKZm5aNWRuWjFmbUY0NWtZZXc5QXlaYTJLQVJHV18zcXJna3NUczBUREI1eTBLSEhKSHl4Uk13TWt6M05PZl9ZUWJPV1htSQ?oc=5",
-      "published": "2026-12-15T07:49:10.000Z",
-      "image": "",
-      "sourceTitle": "Hong Kong Comics Support Programme Returns to Comic Fiesta 2026 With 17 Renowned Artists - THE MAGIC RAIN"
     }
   ]
 }
