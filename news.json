@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-21T21:28:44.559Z",
+  "updated": "2026-12-22T07:27:35.737Z",
   "skipped": [
+    "b86930da46c8a123",
+    "5ea5a0affb2b62ce",
+    "e169fade987695e9",
+    "989f861792e6be0f",
     "3d1dc5987361ebd1",
     "0baa83383539821b",
     "19b9cbcb3bd56f29",
@@ -270,6 +274,160 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "2414e8944f3bcfc8",
+      "headline": "Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan",
+      "summary": "Akihiko Kondo, known for his relationship with the virtual idol Hatsune Miku, received official recognition from Japan's Emperor after donating approximately 31,000 US dollars to Sapporo.",
+      "category": "Other",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092",
+      "published": "2026-12-22T04:59:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF6/cms/interest.3/245092/kondo-akihiko-medal-of-honor-dec-2026.jpg",
+      "sourceTitle": "Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan"
+    },
+    {
+      "id": "2a9def26f6fa750b",
+      "headline": "Deadpool Creator Roasts Wade Wilson After Avengers: Doomsday",
+      "summary": "Rob Liefeld shares his humorous take on how Wade Wilson fares in the upcoming Avengers film.",
+      "category": "Creator",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/avengers-doomsday-deadpool-rob-liefeld/",
+      "published": "2026-12-22T04:57:51.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/deadpool-shocked.jpg",
+      "sourceTitle": "Deadpool Creator Roasts Wade Wilson After Avengers: Doomsday"
+    },
+    {
+      "id": "71499e727010a511",
+      "headline": "10 Greatest Anime Rivalries of All Time, Ranked",
+      "summary": "Comic Book Resources ranks the greatest anime rivalries throughout the medium, highlighting matchups like Naruto versus Sasuke that push both characters to their limits.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/greatest-anime-rivalries-all-time-ranked-list/",
+      "published": "2026-12-22T04:45:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/naruto-and-sasuke-s-hospital-fight-in-naruto-1.jpg",
+      "sourceTitle": "10 Greatest Anime Rivalries of All Time, Ranked"
+    },
+    {
+      "id": "73eff4c8d11cc155",
+      "headline": "8 Times Ace The Bat-Hound Saved The Day In Batman Comics",
+      "summary": "Ace the Bat-Hound has repeatedly come to Batman's aid throughout DC Comics, demonstrating the heroic canine's crucial role in the Dark Knight's stories.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/ace-the-bat-hound-saved-the-day-in-batman-comics/",
+      "published": "2026-12-22T04:30:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/ace-the-bat-hound-with-batman.jpg",
+      "sourceTitle": "8 Times Ace The Bat-Hound Saved The Day In Batman Comics"
+    },
+    {
+      "id": "a4f419cfad72f245",
+      "headline": "10 Manga Masterpieces Ranked, With the Best Ever at #1 - Comic Book Resources",
+      "summary": "Comic Book Resources has ranked the greatest manga series of all time, placing one title at the top of their list.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BczhZQm9tcjNSMVN3b2Q2djk3cDM3cE5xWWhNMkJwbzdWaXNHSV95OXJ6d3F5UG50ajkxY05raFBndy12dy1vMjl6dk5VaGtfWEIxY3dyWXlPZw?oc=5",
+      "published": "2026-12-22T03:00:00.000Z",
+      "image": "",
+      "sourceTitle": "10 Manga Masterpieces Ranked, With the Best Ever at #1 - Comic Book Resources"
+    },
+    {
+      "id": "6d5a24a6e8ffcd69",
+      "headline": "ABEMA Announces Free JUJUTSU KAISEN Anime Marathon to Mark the Night Parade of a Hundred Demons - Japan Anime News",
+      "summary": "Streaming service ABEMA will host a free anime marathon featuring Jujutsu Kaisen to commemorate the Night Parade of a Hundred Demons storyline.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHdUJKdWo5VkNzcmNJUGdJS3RwU1BIdHhyajdfVWRwQVlPc3ZyN19zU3N2cUFaYXdJRFM4TThhVnhDUUlySG9XczdlOUtWdVE?oc=5",
+      "published": "2026-12-22T02:30:00.000Z",
+      "image": "",
+      "sourceTitle": "ABEMA Announces Free JUJUTSU KAISEN Anime Marathon to Mark the Night Parade of a Hundred Demons - Japan Anime News"
+    },
+    {
+      "id": "f4fdafd7ae830220",
+      "headline": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
+      "summary": "The Monthly Trilemma manga series by Madoka Kashihara and Roku Tachibana concludes with its final volume releasing February 18.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
+      "published": "2026-12-22T01:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/245066/71yzzgeetql.sl1200.jpg",
+      "sourceTitle": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends"
+    },
+    {
+      "id": "89157223a255e03e",
+      "headline": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Hea",
+      "summary": "Author Kuzushiro has paused two manga series due to health reasons, with both expected to return in February.",
+      "category": "Creator",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
+      "published": "2026-12-22T00:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g41/cms/news.10/245070/amayo.jpg",
+      "sourceTitle": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health"
+    },
+    {
+      "id": "3f3650a384d21ccd",
+      "headline": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
+      "summary": "Shima Shinya's horror series concludes its run in January after debuting last November.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
+      "published": "2026-12-21T23:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG2/cms/news.10/245065/61y4ptkthbl.sl1200.jpg",
+      "sourceTitle": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January"
+    },
+    {
+      "id": "4b95d7eaa7f34e71",
+      "headline": "5 Best One Piece Chapters of 2026, Ranked - FandomWire",
+      "summary": "FandomWire has ranked the finest chapters from One Piece released throughout 2026, highlighting standout moments from the ongoing manga series.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5MldQemRTOW1xNGlGX2JWVE16SlpOTlg4Ry1NWGw4TTAzRUUyQVhlTzVCTWlXcEhIRVR6aldTU1BEUE53LVZDU2FyWkptRV9DTHZBUWg0OXFzaUxyTVpsODUxOXZsLWJIV3JWZnUzNA?oc=5",
+      "published": "2026-12-21T22:56:59.000Z",
+      "image": "",
+      "sourceTitle": "5 Best One Piece Chapters of 2026, Ranked - FandomWire"
+    },
+    {
+      "id": "a7c4c0a3626d7d55",
+      "headline": "One Piece Finally Sets Up New ‘Will of D’ Member in 2026 Final Chapter - IMDb",
+      "summary": "The final chapter of One Piece, set for 2026, introduces another character connected to the mysterious \"Will of D\" storyline.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YNXBKQXNMRDhZenAxVEx2QTBXcXl3X0hDZXltMThOb3pYa2FXOUlCVUUtV3A5Uk12XzNLNFZzcmhDSHZrX1Flc0JBdW1PZ1FlNE85V2FLcDc5T3N1bFRlYnJ6ZFhQSlU?oc=5",
+      "published": "2026-12-21T22:50:52.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Finally Sets Up New ‘Will of D’ Member in 2026 Final Chapter - IMDb"
+    },
+    {
+      "id": "3c4015abb7a9da69",
+      "headline": "One Piece Finally Sets Up New ‘Will of D’ Member in 2026 Final Chapter - FandomWire",
+      "summary": "One Piece introduces another character connected to the mysterious \"Will of D\" concept, with this development occurring in the manga's planned final chapter around 2026.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5rUjZaSVgzekhCT3FLYUR1MmMzYXRFVUpCVDJMbUJUZXJsZUpkZXFUNzB6ekNmeGc5bTVCZXRDVkl0MTNHc0xPVkJNdHFRY0pBZzBKX2hzSGlvdFRNVWkzdlhOdXZrUTkzb0ExZklGUnFYWTFMZzhxZjB0RWl2U1U0dHQtYXZU?oc=5",
+      "published": "2026-12-21T22:06:24.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Finally Sets Up New ‘Will of D’ Member in 2026 Final Chapter - FandomWire"
+    },
+    {
+      "id": "64d25864f5e8c9fc",
+      "headline": "BookWalker Expands Catalog with HERO'S INC. Titles",
+      "summary": "BookWalker has expanded its digital catalog to include titles from HERO'S INC., adding several series to its platform for readers.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
+      "published": "2026-12-21T22:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/news.10/245103/unnamed.png.jpg",
+      "sourceTitle": "BookWalker Expands Catalog with HERO'S INC. Titles"
+    },
+    {
+      "id": "7e8da771d0646e1b",
+      "headline": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
+      "summary": "Kadokawa has partnered with Mantra to develop an artificial intelligence translation tool for manga, with a beta version becoming available December 9.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
+      "published": "2026-12-21T21:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIP/cms/news.10/245101/59295-59-ad7c44ef2310d60bb51c833129f8ee99-1049x679.jpg",
+      "sourceTitle": "Kadokawa Partners with Mantra for Manga AI Translation Tool"
+    },
     {
       "id": "924a8e9b20ee0658",
       "headline": "10 Best Crunchyroll Anime of Winter 2027, Ranked",
@@ -1435,160 +1593,6 @@
       "published": "2026-12-18T17:15:39.000Z",
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doomposter.jpeg",
       "sourceTitle": "Avengers: Doomsday Spoiler-Filled Review"
-    },
-    {
-      "id": "23cb880060b4ab42",
-      "headline": "Batman Launches His 'Justice Year' in DC's Official March 2027 Solicitations",
-      "summary": "DC Comics is releasing a new Batman series in March 2027 that explores his initial collaboration with other superheroes. The publisher has announced additional major titles in its latest solicitations.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/batman-justice-year-dc-march-2027-solicitations/",
-      "published": "2026-12-18T17:01:09.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/batman-justice-year-1-connecting-ross-header.jpg",
-      "sourceTitle": "Batman Launches His 'Justice Year' in DC's Official March 2027 Solicitations"
-    },
-    {
-      "id": "33d57458fec6fcd3",
-      "headline": "Winter 2027 Preview",
-      "summary": "MyAnimeList has compiled a comprehensive preview of anime titles arriving in Winter 2027, complete with promotional materials and trailers for the upcoming season.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75067521?_location=rss",
-      "published": "2026-12-18T16:24:09.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797610985-5d07074c7eb47d1486aac8c91812d95e.jpeg",
-      "sourceTitle": "Winter 2027 Preview"
-    },
-    {
-      "id": "08409abade8f7d86",
-      "headline": "Evangelion — All Four Rebuild Films Just Landed on Netflix | Anime Newswire - Howl.link",
-      "summary": "The complete collection of Rebuild of Evangelion films is now available to stream on Netflix, making the theatrical tetralogy accessible to a broader audience.",
-      "category": "Anime",
-      "source": "Netflix Anime",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpSFRhQ2k3SnVydGxHMDZaYlVqNU1jZk1pM3U0cGhNY0k4enppeTJ4TXVQeWQyZ3ByeFhV?oc=5",
-      "published": "2026-12-18T16:13:13.000Z",
-      "image": "",
-      "sourceTitle": "Evangelion — All Four Rebuild Films Just Landed on Netflix | Anime Newswire - Howl.link"
-    },
-    {
-      "id": "ca34f7182f748b20",
-      "headline": "&#039;7-nin no Nemurihime&#039; Reveals Additional Cast, Staff, Teaser Promo",
-      "summary": "The television anime adaptation of Lee Fiok's Seven Sleeping Beauties announced additional cast and staff members alongside a teaser promotional video. The series is set to premiere in April 2027 on TV Tokyo and affiliated stations.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75067044?_location=rss",
-      "published": "2026-12-18T11:42:45.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797593965-ff724fe08dcc8d6d09887bbab127b8cf.jpeg",
-      "sourceTitle": "&#039;7-nin no Nemurihime&#039; Reveals Additional Cast, Staff, Teaser Promo"
-    },
-    {
-      "id": "2b76d3833cf89f5f",
-      "headline": "What does it take to create the next Jujutsu Kaisen or My Hero Academia? Shonen Jump has a new answer - The Times of Ind",
-      "summary": "Shonen Jump explores the formula required to develop hit series comparable to major franchises like Jujutsu Kaisen and My Hero Academia.",
-      "category": "Industry",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWDRDNjBzSmQxQ1p1bzBtX2pOTFhEa2ZTVEtyS1o4VV9oOFJGVWduSGVBTVJZMHBYX3loamtJN0RmV3RSNGoybVcyU2lrdW5ZUGJQWmw0SGVzZ0V3aU91ZW5nYnBtQXlBcHNkbDFicU9oYkFWbjlFanpXMjlVbWZyRGNnd3ZPV1lRcnRnYll3YzJhWWM4R2pCV2R4YXlXX01zU2hQOU82TGpOdXhFT2Z3YkQ2QUNSYnIzTGxKY2tDMmJzS2VDUVVYZTRjZUdIenVZOUl6T2VKa2s2ajRzZ1Q4YlZoOVVJNWtrZkdud0xFOVQyT3BNVGxKUzNqeUV6SlpLOS1XM1ZZM1lHMmpnVVZB0gGUAkFVX3lxTE1iaWR6XzJWZXd5cFNKVTF4eGN3X280V3dZWlZqbmRzTWZ1OVR2UVQ0RngweTJ3TUhsamR4WkFkcWxGRGtIaTVqWHg5MC1TZ3hNX04zV1VGdE82Z083eDEwRFBtX1k0Y1JzYmZXWklPdUdUc0JyUlhIX0pxVjVzekNidTc4WFhqYVhQTExfakJlVDNFc3VlSVBPOVJabkVabXkxdzFCUmpkQWlWc2hwQWFBLXVEWm9sZUtwVVNtLUJ0dDFXa2xyVTJsOVV4eEFzS1FtbWExN1NBQjBQX1pQZVlVOGFUNFdaNzVJOUd3ODFoZzlxeGRtMzI2S3FBX3Q3ZVUycEtDa3YtV0VSNE5yb2xvamh1VA?oc=5",
-      "published": "2026-12-18T10:45:00.000Z",
-      "image": "",
-      "sourceTitle": "What does it take to create the next Jujutsu Kaisen or My Hero Academia? Shonen Jump has a new answer - The Times of India"
-    },
-    {
-      "id": "9834f2dbf2ad0dfd",
-      "headline": "&#039;Everyday Host Season 2&#039; Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
-      "summary": "The second season of the short anime adaptation of Gotounimo's 4-koma manga will debut January 14, 2027. The announcement includes new cast members, theme song details, and promotional materials.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75066938?_location=rss",
-      "published": "2026-12-18T10:06:13.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797588269-b5b86f84e013fe9d060a5d4522e9a10c.jpeg",
-      "sourceTitle": "&#039;Everyday Host Season 2&#039; Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut"
-    },
-    {
-      "id": "c9a79c10b7e89697",
-      "headline": "&#039;Kekkaishi no Ichirinka&#039; Reveals Supporting Cast, Ending Theme, Second Promo",
-      "summary": "The television anime adaptation of a romantic supernatural novel has unveiled its supporting cast, ending theme, and new promotional materials.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75066917?_location=rss",
-      "published": "2026-12-18T09:46:52.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797587139-0b93399556fe069ad10990379e361f54.jpeg",
-      "sourceTitle": "&#039;Kekkaishi no Ichirinka&#039; Reveals Supporting Cast, Ending Theme, Second Promo"
-    },
-    {
-      "id": "118803344874732a",
-      "headline": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video",
-      "summary": "A preview video has been released for an upcoming episode of Monogatari Off & Monster Season, with singer Eri Kitamura performing the opening theme for the installment scheduled to air December 31.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
-      "published": "2026-12-17T09:06:11.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/youtube/81NKxsWgdvM.jpg",
-      "sourceTitle": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video"
-    },
-    {
-      "id": "ccacad083d2e2e25",
-      "headline": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
-      "summary": "The Monster Strike franchise's upcoming anime adaptation has announced its ending theme performer. Kvi Baba will perform \"Shinu Kurai ni\" for the series.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
-      "published": "2026-12-17T09:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg",
-      "sourceTitle": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist"
-    },
-    {
-      "id": "6a0a06e832658771",
-      "headline": "Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC",
-      "summary": "The Trails Beyond the Horizon II game is coming to PS5, Switch 2, and PC in 2027. Remakes of earlier titles in the series are also in development.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
-      "published": "2026-12-17T08:53:40.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244918/logo.png.jpg",
-      "sourceTitle": "Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC"
-    },
-    {
-      "id": "a88c87b9cab1d60e",
-      "headline": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3",
-      "summary": "The Apothecary Diaries anime film debuted at the number two box office position, while Godzilla Minus Zero held third place and several other anime adaptations maintained their rankings.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810",
-      "published": "2026-12-17T07:58:58.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
-      "sourceTitle": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3"
-    },
-    {
-      "id": "14ae8ea815ae92f9",
-      "headline": "Gal Guardians: Servants of the Dark Game Gets Switch 2 Version in 2027",
-      "summary": "The action game Gal Guardians: Servants of the Dark is coming to Nintendo Switch 2 in 2027, featuring new local and online cooperative play modes.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-16/gal-guardians-servants-of-the-dark-game-gets-switch-2-version-in-2027/.244823",
-      "published": "2026-12-17T01:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG5/youtube/4ExqhCJ_pa4.jpg",
-      "sourceTitle": "Gal Guardians: Servants of the Dark Game Gets Switch 2 Version in 2027"
-    },
-    {
-      "id": "e6956ecb51ccc290",
-      "headline": "Boruto: Two Blue Vortex Chapter 40 Officially Confirms the Truth About Himawari - Comic Book Resources",
-      "summary": "The latest chapter of Boruto: Two Blue Vortex reveals new information regarding Himawari's character, confirming details previously left uncertain in the ongoing series.",
-      "category": "Manga",
-      "source": "Naruto Boruto News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00M2ktSHYwam85bHBVN2VrMXBPRWk3T3c5UkRSZXJJQXE3UkY0YnZ6bTNhckpPdmZpWXBKUkszQUZiNHA4cmZKTEF2RWVHQmV5VTY0UTF1ZzNfcGl4WXluTXZUMlotRlhuOEVscWthUWJaZktlbWYtNw?oc=5",
-      "published": "2026-12-17T00:00:12.000Z",
-      "image": "",
-      "sourceTitle": "Boruto: Two Blue Vortex Chapter 40 Officially Confirms the Truth About Himawari - Comic Book Resources"
-    },
-    {
-      "id": "c08595db731b5551",
-      "headline": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
-      "summary": "Mari Okazaki's food-themed manga Suppli is continuing with a new one-shot collaboration featuring Uber Eats, set after the original story's conclusion.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
-      "published": "2026-12-17T00:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/news.10/244785/hzd4hyoawaaqpb.jpg",
-      "sourceTitle": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats"
     }
   ]
 }
