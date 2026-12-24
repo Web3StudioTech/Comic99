@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-23T19:28:18.092Z",
+  "updated": "2026-12-24T07:14:40.227Z",
   "skipped": [
+    "cb46a8718eb1bfbe",
+    "24b1723a9af6bfba",
+    "a88338e2d93f569f",
+    "25219ff179a5be54",
     "71bce489cebe60cc",
     "0a79f45ebc4350df",
     "2f3ee525ee93b4ae",
@@ -287,6 +291,171 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "d72bf715088670be",
+      "headline": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
+      "summary": "Manga artist Ryō Koshino is launching a new series that will debut on December 27.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
+      "published": "2026-12-24T06:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245113/hazukashiibyouki.png.jpg",
+      "sourceTitle": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga"
+    },
+    {
+      "id": "f39d56b44c6efdac",
+      "headline": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
+      "summary": "A web anime series featuring high school students with paranormal abilities is transitioning to a full television anime adaptation following its 2022 debut.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
+      "published": "2026-12-24T05:20:40.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7G/youtube/r1gQWb8MxTY.jpg",
+      "sourceTitle": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run"
+    },
+    {
+      "id": "06dffbb6b8882bac",
+      "headline": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
+      "summary": "Fumika Minami's manga following two girls who bond over cute things will conclude after just two installments since its June 2025 debut.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
+      "published": "2026-12-24T05:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gSA/cms/news.10/245158/kawaiidoumei.jpg",
+      "sourceTitle": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters"
+    },
+    {
+      "id": "aa3e429d73cbbde5",
+      "headline": "Jonathan Majors Finally Learns What Avengers: Doomsday Did to Kang",
+      "summary": "Jonathan Majors has discovered the fate of his MCU character following the events depicted in Avengers: Doomsday.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/jonathan-majors-avengers-doomsday-support/",
+      "published": "2026-12-24T04:57:38.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/01/jonathan-majors-kang-sad.jpg",
+      "sourceTitle": "Jonathan Majors Finally Learns What Avengers: Doomsday Did to Kang"
+    },
+    {
+      "id": "9815f0aaeefdae1c",
+      "headline": "10 Marvel Villains Powerful Enough to Take Down Santa Claus",
+      "summary": "Comic Book Resources explores which Marvel antagonists possess sufficient power to defeat Santa Claus, examining their abilities to disrupt the festive season.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/villains-who-could-defeat-marvels-santa/",
+      "published": "2026-12-24T04:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/deadpool-kills-santa-comic.avif",
+      "sourceTitle": "10 Marvel Villains Powerful Enough to Take Down Santa Claus"
+    },
+    {
+      "id": "9ce3c9512104ac1b",
+      "headline": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
+      "summary": "The anime adaptation of \"Fall in Love, You False Angels\" is set to premiere on TV in April 2027. A new Christmas visual was also released for the upcoming series.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+      "published": "2026-12-24T04:26:25.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245192/koiseyo-christmasvisual.jpg",
+      "sourceTitle": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut"
+    },
+    {
+      "id": "bddf278671669b28",
+      "headline": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
+      "summary": "Kurumiya's manga about a deity confronting mortality will receive a television adaptation premiering next April.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
+      "published": "2026-12-24T04:21:48.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNK/cms/news.10/245193/shinigami-visual.jpg",
+      "sourceTitle": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April"
+    },
+    {
+      "id": "577ba87615d3db5f",
+      "headline": "3 Things to Know for Jujutsu Kaisen Season 4 - ComicBook.com",
+      "summary": "ComicBook.com highlights key information viewers should understand ahead of the upcoming fourth season of the popular supernatural anime series Jujutsu Kaisen.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeC12ODJHUFduWkZ6eENMcXZGcTlyR28yYk5iOEwwOXI1cG5QS3JhQ252dFE3YTBMalUyb1JRS3FmUzFmQjhvRmJPbmFHbXNCV01JMkZIdzJ1NjI2YXoxek16ZDlyUnY3bHB5T1FnQVExLXRPeWV4eEMyRTUyc0ppMS1YNE0?oc=5",
+      "published": "2026-12-24T04:11:50.000Z",
+      "image": "",
+      "sourceTitle": "3 Things to Know for Jujutsu Kaisen Season 4 - ComicBook.com"
+    },
+    {
+      "id": "d9a7d2526fb95335",
+      "headline": "Gundam Brings Back Its Highest-End Model Kit With the Ultimate RX-78-2 Release",
+      "summary": "Bandai is re-releasing the premium PG Unleashed version of the iconic RX-78-2 Gundam model kit in 2027, bringing back its top-tier offering to collectors.",
+      "category": "Other",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/gundam-rx-78-2-bandai-pg-unleashed-re-release/",
+      "published": "2026-12-24T04:10:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/there-s-good-news-for-gundam-fans-with-new-u-s2.jpg",
+      "sourceTitle": "Gundam Brings Back Its Highest-End Model Kit With the Ultimate RX-78-2 Release"
+    },
+    {
+      "id": "7b4ef28c145401cd",
+      "headline": "I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End",
+      "summary": "The manga series about a character offered as a sacrifice to a vampire has announced its conclusion, with the first installment of the final chapter released this week.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/i-was-sacrificed-to-a-vampire-but-he-spoils-me-instead-manga-to-end/.245141",
+      "published": "2026-12-24T04:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY0/cms/news.9/241519/1065.png.jpg",
+      "sourceTitle": "I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End"
+    },
+    {
+      "id": "05ebe0d91685c63d",
+      "headline": "2 Jujutsu Kaisen, Chainsaw Man Animators Discuss Making Anime in Generative AI Era - Anime News Network",
+      "summary": "Animators from Jujutsu Kaisen and Chainsaw Man discuss the challenges and considerations of creating anime during the era of generative AI technology.",
+      "category": "Industry",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZHZ2Q2JVbmZ1Ql95a0VjRWpOdG54Rkl2TWp2TkdIY1lBSWVIXzhZUUV1UW1lUTU1OHlKWkpjQWFiWHpxODZXMnBEZVBMSUxqNThWcWdKZlBzSTMzWndGWU52blZCTEozNkQ3YUVYdkxXNldtXzNiSEdFckpiRVlwVWRIM3VmNGpZZkRENHJtZHRSUVFGbjBzNkNRWUpzNFBxT2tNVEZ6OVBMZmhLcW5jRFBsdG9vZ24wNmphUFZON0dmTGIxaEo4Tk5hcVh6OS1qQ1lVTS1sLVNZUQ?oc=5",
+      "published": "2026-12-24T01:30:00.000Z",
+      "image": "",
+      "sourceTitle": "2 Jujutsu Kaisen, Chainsaw Man Animators Discuss Making Anime in Generative AI Era - Anime News Network"
+    },
+    {
+      "id": "05a99e4ecfe58a59",
+      "headline": "&#039;Gattai-shin Series&#039; Announces Second Installment for 2027",
+      "summary": "Good Smile Company has announced a second installment of its mecha anime project for 2027, continuing the original series launched for the company's 25th anniversary milestone.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75087665?_location=rss",
+      "published": "2026-12-23T22:12:16.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798063868-510866e569a663b7ea5cee9a020b2e9e.jpeg",
+      "sourceTitle": "&#039;Gattai-shin Series&#039; Announces Second Installment for 2027"
+    },
+    {
+      "id": "8d8532a150f9d64e",
+      "headline": "‘Tower of God Meets Solo Leveling’ Fantasy Is World’s #1 LitRPG Manhwa - FandomWire",
+      "summary": "A fantasy webtoon blending dungeon-climbing and progression system elements has achieved top ranking in the global LitRPG manhwa genre.",
+      "category": "Webtoon",
+      "source": "Solo Leveling News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFJwOWdqa0l5TmplbDdxMl9kNXcySFAxTU5xNWd2YlNGZEtlRkJPbVV1Mmw5X0xvbTVaWS1qYUphUGlERE9uN0hXSDJRby12ci10VV82UzlSbVBOZUdabzV2WmhSc1duWG9jSTNPUUJiQUJxYlZZNy1zdlNybDh3ZFVkM0h2U2w0UXJv?oc=5",
+      "published": "2026-12-23T21:46:47.000Z",
+      "image": "",
+      "sourceTitle": "‘Tower of God Meets Solo Leveling’ Fantasy Is World’s #1 LitRPG Manhwa - FandomWire"
+    },
+    {
+      "id": "591ec260fa741d73",
+      "headline": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine - Anime News Network",
+      "summary": "The popular Cells at Work! franchise is expanding with a new spinoff series focused on traditional Chinese medicine approaches to human biology.",
+      "category": "Anime",
+      "source": "Manhua News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2ZYdTVOUXZBcldlUElGZWw2ZFFhLXlKTGd0aE5DamhhRzQtbDhQdFg1VzkzTnFqb3Naa29fMENJREZwd0xrZXQ0LUxqTURoOHB0Q2l5aDdfM0R5TUJhZzZvTXFwWU83a3poX3NHX1k0NEs4QnRYV3lWM2pzOGxQVm9KZnRFTDdmRTUwM0o4RHlsaUNTYVJoYTRlbWdZcEJSdmZMNWppRGlaMWtvZEx2NTZOS3Y3RkRUOEE?oc=5",
+      "published": "2026-12-23T21:30:00.000Z",
+      "image": "",
+      "sourceTitle": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine - Anime News Network"
+    },
+    {
+      "id": "e621fd96ff6d4f12",
+      "headline": "Kakegurui Season 3: Release Date and Everything We Know - FuransuJapon",
+      "summary": "A report covers upcoming details regarding the third season of the gambling anime adaptation, including its release schedule and additional information.",
+      "category": "Anime",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13blVIeUdhM09CdV9Ba25wZGRjOHRCcHlsXzVtaU0yVk5TbWttNHprTEtoeW9CY284ZTR2cEx4WDVZTzlRN2thZjlmUGVEdXJPSW9UVC1mb2gwU3c?oc=5",
+      "published": "2026-12-22T13:24:48.000Z",
+      "image": "",
+      "sourceTitle": "Kakegurui Season 3: Release Date and Everything We Know - FuransuJapon"
+    },
     {
       "id": "496056b893edcdb1",
       "headline": "Indiana Jones Return to Comics as Daredevil Turns #700 in Marvel's Official March 2027 Solicitations",
@@ -1441,171 +1610,6 @@
       "published": "2026-12-20T17:06:00.000Z",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797786297-c43b3bbba56b6c65c7c284fb355af29e.jpeg",
       "sourceTitle": "&#039;One Piece Film: God Valley&#039; Reveals Main Staff, Teaser Trailer for August 6 Opening"
-    },
-    {
-      "id": "aca534de53095850",
-      "headline": "30 Years Later, TMNT's April O'Neil Is Officially Getting Her Own Spin-Off",
-      "summary": "After three decades, the TMNT franchise is expanding its focus to the iconic human character April O'Neil with a dedicated spin-off series.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/april-oneil-1-tmnt-spin-off-comic/",
-      "published": "2026-12-20T17:00:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/teenage-mutant-ninja-turtles-1990-movie.jpg",
-      "sourceTitle": "30 Years Later, TMNT's April O'Neil Is Officially Getting Her Own Spin-Off"
-    },
-    {
-      "id": "f39104277d2920e1",
-      "headline": "Jump Festa 2027: All the Big News from the Event! - Crunchyroll",
-      "summary": "Jump Festa 2027 has revealed major announcements related to the Jujutsu Kaisen franchise and other Jump properties at the annual event hosted by Crunchyroll.",
-      "category": "Events",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFhZYWxMSlFTZE1LQ25HUG5nQjlPWDRFQ3JKN2RRakRFRmpkcDl5T2EwX0RBbTlGY2hWQjNDUG4zVHFtZ0RNT2oxVU5PLVA0U1JXM0N5ck43am5oTXN4amJXVHpWd2k4NEUzN2pzanZ6c1ZHVWR0UDhyemozNGxSbFMwR2ZzWVZ5M1FjR21iRlI5M2s?oc=5",
-      "published": "2026-12-20T17:00:00.000Z",
-      "image": "",
-      "sourceTitle": "Jump Festa 2027: All the Big News from the Event! - Crunchyroll"
-    },
-    {
-      "id": "d0a6a56711b7f404",
-      "headline": "&#039;Black Torch&#039; Creator Launches New Manga &#039;VATZ&#039;",
-      "summary": "Tsuyoshi Takaki, creator of Black Torch, has launched a new manga series called VATZ on the platform 6B.",
-      "category": "Creator",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75073547?_location=rss",
-      "published": "2026-12-20T15:28:13.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797780328-aeca4d75dee4347b7b01479c453f4f50.png",
-      "sourceTitle": "&#039;Black Torch&#039; Creator Launches New Manga &#039;VATZ&#039;"
-    },
-    {
-      "id": "7ae9cd72f566fad9",
-      "headline": "&#039;Tank Chair&#039; Gets Second Season in 2027",
-      "summary": "Polygon Pictures' anime adaptation will return with a second season scheduled for 2027, following the finale of the first season's 12-episode run.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75073450?_location=rss",
-      "published": "2026-12-20T14:51:46.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797778216-d3360bf78f3cbeaeaf8eafb75e18dbd8.jpeg",
-      "sourceTitle": "&#039;Tank Chair&#039; Gets Second Season in 2027"
-    },
-    {
-      "id": "e40d94bee39a18bc",
-      "headline": "THE BATTLE CONTINUES! 🔥\n \nLOOK: The first trailer for the fourth season of the beloved anime-manga series \"Jujutsu Kais",
-      "summary": "Jujutsu Kaisen's fourth season has been announced, with the new installment set to continue the Culling Game arc. The series will return in October 2027.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUzF3ZTh5ckdBUlp2MUZYR29OVmNCYXg3bGExMVp5dkVialpQZHZUcTNRSEZ6V1BrZExuOGFBVFNqcjhvdnd0MUEwVjRRdmxnMXQwME1GbTQ2M203ejYzN0kzeXBEdy1MaXBodks1cHZCc0NuWEdQaW4wTFEzOFlCNDRCbWxFTzdFY2g4RnhUTUJSQWlTWnFYS3V1WjZtUWc2RkdNZHJ5WjE3bWNjUVdpdXFLNWNRZ1RBNU9IbjFSUE1tRXRfQnhHNF8tY0Q5YzNTTVNqTnAtYw?oc=5",
-      "published": "2026-12-20T14:35:02.000Z",
-      "image": "",
-      "sourceTitle": "THE BATTLE CONTINUES! 🔥\n \nLOOK: The first trailer for the fourth season of the beloved anime-manga series \"Jujutsu Kaisen\" has been released.\n \nTitled \"The Culling Game Part 2,\" the new installment will adapt the second half of the \"Culling Game\" arc. It premieres in October 2027. (Screengrab from TOHO animation and SHONEN JUMP CHANNEL OFFICIAL/YouTube) - Facebook"
-    },
-    {
-      "id": "1bfc8eca7760fc30",
-      "headline": "Jujutsu Kaisen Veteran Threatens to Stop Making Anime After AI Manga Videos - IMDb",
-      "summary": "A veteran animator from Jujutsu Kaisen has expressed concerns about discontinuing anime production, citing the emergence of AI-generated manga video content as a contributing factor.",
-      "category": "Industry",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwUWRVMUxhWkwxVnk0blNBeVVGYjRxQXpfVUwyRlNHY1NHVzM1bzJaZVBsbTdGYWdvcWUxV21KWTB5N25yUHZ3ZW1xVkdtRG42eDZVTW9oZW5iRWpWVlo3aG53?oc=5",
-      "published": "2026-12-20T14:33:08.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Veteran Threatens to Stop Making Anime After AI Manga Videos - IMDb"
-    },
-    {
-      "id": "e3d4505bcf2a1323",
-      "headline": "Jujutsu Kaisen Veteran Threatens to Stop Making Anime After AI Manga Videos - FandomWire",
-      "summary": "A veteran creator from the Jujutsu Kaisen production has expressed concern about artificial intelligence-generated manga content, threatening to exit anime production over the issue.",
-      "category": "Creator",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0I1TThJd3d0LVd0ZDV6MmxybnU2aC1zUDFiVEJmRXlBNEZuNkVWWUgzMWJFUGpKVGpSbGJLdDdISzk3c2dDNGNoM3lzaVVEUVNlMXgyeXI2cEpBLUs5bW5ybG5KanA1amFfeUlTXy16eExQTmE0Qlp4ZGdIOWxBdDBGSHVlOUxNdkZTNQ?oc=5",
-      "published": "2026-12-20T11:13:45.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Veteran Threatens to Stop Making Anime After AI Manga Videos - FandomWire"
-    },
-    {
-      "id": "eecfa3158087b30e",
-      "headline": "Manga &#039;Egao no Taenai Shokuba desu.&#039;, &#039;Amayo no Tsuki&#039; Enter Hiatus",
-      "summary": "Manga series \"Egao no Taenai Shokuba desu.\" and \"Amayo no Tsuki\" by Kuzushiro have entered hiatus due to the author's health issues.",
-      "category": "Manga",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75072839?_location=rss",
-      "published": "2026-12-20T09:49:57.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797760062-93e1c096ab8849b4037cdbeb7d6a01d2.jpeg",
-      "sourceTitle": "Manga &#039;Egao no Taenai Shokuba desu.&#039;, &#039;Amayo no Tsuki&#039; Enter Hiatus"
-    },
-    {
-      "id": "1809e35544e78c0b",
-      "headline": "&#039;Dark Gathering: Kyoto - Shiigyaku Kikyou-hen&#039; Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
-      "summary": "Dark Gathering's second season will arrive Summer 2027 with the subtitle Kyoto Operation Bellflower Regicide Arc. Jump Studio revealed new cast and staff members, plus a teaser promo for the upcoming installment.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75072631?_location=rss",
-      "published": "2026-12-20T08:18:19.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797754658-e70bc3bba4465fcc384131451b940e26.jpeg",
-      "sourceTitle": "&#039;Dark Gathering: Kyoto - Shiigyaku Kikyou-hen&#039; Reveals Additional Cast, Staff, Teaser Promo for Summer 2027"
-    },
-    {
-      "id": "96df9af07315a13b",
-      "headline": "BLEACH High School Spin-Off DON'T BLEACH MY FIST Gets Manga Adaptation in Spring 2027 - Anime Corner",
-      "summary": "A high school spin-off based on the BLEACH franchise will receive a manga adaptation starting in spring 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDJkX1BiTjBGOWUwNi1Sd0xxM29oeFdNSWR4b0NGcEljMUlpRHdWbFZBRmZINnI2dk5ZN3lzWDJjOVdILTY0OEw0LTJRay1jSlBtbVdicjlJbFBSVjJSTFJCZ3Q1YS1ONlJsTTBRdTJlUmh3aEE1S21Edy1MOFVsQlFXdmFfM1pLcXRWYklkWFl5X3pjYkc4MWZSRE5ja1JoSUMwNVVqVEhvbk04?oc=5",
-      "published": "2026-12-20T06:52:08.000Z",
-      "image": "",
-      "sourceTitle": "BLEACH High School Spin-Off DON'T BLEACH MY FIST Gets Manga Adaptation in Spring 2027 - Anime Corner"
-    },
-    {
-      "id": "8ceebde258a9a669",
-      "headline": "&#039;Haikyuu!! Movie: vs. Chiisana Kyojin&#039; Announces Additional Cast",
-      "summary": "The second installment of the Haikyuu!! movie series has revealed additional cast members and a new promotional video at Jump Festa 2027. The film opens in Japanese theatres on June 4, 2027.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75072432?_location=rss",
-      "published": "2026-12-20T06:51:10.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797749258-a9763fc7deb6e88f6dd2debfb41d5b99.jpeg",
-      "sourceTitle": "&#039;Haikyuu!! Movie: vs. Chiisana Kyojin&#039; Announces Additional Cast"
-    },
-    {
-      "id": "74354b026824fdf2",
-      "headline": "Police seize replica firearms, cosplay accessories at Comic Fiesta 2026 - scoop.my",
-      "summary": "Malaysian authorities confiscated replica weapons and cosplay accessories during Comic Fiesta 2026, according to reports from local sources covering the annual event.",
-      "category": "Events",
-      "source": "Malaysia ACG Events",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmNhazk1SEJWSFY3eHFVbGJZSWxFdWtlbENiWlNRYzZRN1loeXdKbXNING40bHpfTjB1Mkd4RGN6a1MzZ0pIZ01KaGozVktIQXp5aGVubkRwT2VxNW81eFlSVXBmLW5KVGtCZ0ZUak12Z2hLS29VaEg5YkJWR2dXOWY0aEprMUxZeERXWWdYQWdyRHVhdDUyeVp5dEdwRXV3N2FkLTdBZw?oc=5",
-      "published": "2026-12-19T11:22:46.000Z",
-      "image": "",
-      "sourceTitle": "Police seize replica firearms, cosplay accessories at Comic Fiesta 2026 - scoop.my"
-    },
-    {
-      "id": "c7f01e859ec09fe7",
-      "headline": "Akira Amano’s Reborn! Manga Announces New Anime Project - Anime Trending",
-      "summary": "The manga series Reborn! by Akira Amano is moving forward with a new anime adaptation project.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDNnQXY3QVFiaHgwbG5pNmw0UVQyR2NlQlJUOENjY0Q0bEhTaV9HUHRBd1Y0bEVsOFhldWpMMjQzTTNtV1d3a0RlVWdhV2tMdDJTd3hHdWlCT3hsLUV0WnlkMXFxLWItUEZNTlJiOTYwTU84X0RBVjhrdnBveEhUZ0swandpdENMVG00aFMwUEJvUEhld0ZJ?oc=5",
-      "published": "2026-12-20T05:38:33.000Z",
-      "image": "",
-      "sourceTitle": "Akira Amano’s Reborn! Manga Announces New Anime Project - Anime Trending"
-    },
-    {
-      "id": "84dc045b9fae3dd4",
-      "headline": "Spy x Family Officially Confirms October 2027 Season 4 Release & New Movie",
-      "summary": "The anime adaptation of Spy x Family will premiere its fourth season in October 2027, alongside a new theatrical film releasing later that year.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/spy-x-family-season-4-2027-release-new-movie/",
-      "published": "2026-12-20T05:33:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/spy_x_family_movie_anya.jpg",
-      "sourceTitle": "Spy x Family Officially Confirms October 2027 Season 4 Release & New Movie"
-    },
-    {
-      "id": "bcd0898faff011d2",
-      "headline": "&#039;Dandadan&#039; Gets Movie in 2028, 3rd Season Airs in Summer 2027",
-      "summary": "Dandadan will receive a theatrical film in 2028, following its third season premiere set for summer 2027. Announcements regarding cast and crew were revealed at Jump Festa 2027.",
-      "category": "Events",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75072236?_location=rss",
-      "published": "2026-12-20T05:06:24.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797742984-61b44fbcfd55597b0a9977199e25eaf6.jpeg",
-      "sourceTitle": "&#039;Dandadan&#039; Gets Movie in 2028, 3rd Season Airs in Summer 2027"
     }
   ]
 }
