@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-25T07:31:53.905Z",
+  "updated": "2026-12-25T19:13:06.203Z",
   "skipped": [
+    "99c243534ac51f7d",
+    "7e95c800a0de18a8",
+    "a42cd3773c35813a",
+    "bf56d99db75d653e",
+    "70e5dce96f34ce03",
     "583c9aae6ca79244",
     "72983354a49475b8",
     "642f314d1c967688",
@@ -297,6 +302,149 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "5ebdf74c6cddf042",
+      "headline": "It's Officially The End of An Era For Critical Role's Vox Machina",
+      "summary": "An upcoming comic series based on Critical Role's Vox Machina marks a significant turning point for the franchise adaptation.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/critical-role-vox-machina-origins-v-release-date-confirmed/",
+      "published": "2026-12-25T19:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/critical-role-vox-machina-origins-cover-header.avif",
+      "sourceTitle": "It's Officially The End of An Era For Critical Role's Vox Machina"
+    },
+    {
+      "id": "3e4f2a9192d82a6b",
+      "headline": "Merry Christmas 2026 From Around the Anime World, Part V",
+      "summary": "Anime News Network compiles festive greetings from across the anime industry, featuring works and studios including Makoto Shinkai, Precure, and Mappa among others.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-v/.245228",
+      "published": "2026-12-25T19:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/herald/204214/hat8oshbwaam9sc.jpeg",
+      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part V"
+    },
+    {
+      "id": "9fb84e54e29bd5d5",
+      "headline": "Evangelion Brings Back Misato in New Official Trailer Ahead of January 13 Release",
+      "summary": "A new collaboration featuring the classic anime series Neon Genesis Evangelion launches January 13, bringing back the character Misato alongside an unexpected crossover.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/evangelion-sonic-racing-crossworlds-sega-update/",
+      "published": "2026-12-25T18:20:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/5868521.jpg",
+      "sourceTitle": "Evangelion Brings Back Misato in New Official Trailer Ahead of January 13 Release"
+    },
+    {
+      "id": "545b80061e2053f3",
+      "headline": "Merry Christmas 2026 From Around the Anime World, Part IV",
+      "summary": "Popular anime and manga series including Re:ZERO, Dr. Stone, and Rascal Does Not Dream of Bunny Girl Senpai shared holiday greetings with fans worldwide.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227",
+      "published": "2026-12-25T18:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHB/cms/interest.3/245227/project-sekai-christmas-2026.jpg",
+      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part IV"
+    },
+    {
+      "id": "68fdc163e8578bc9",
+      "headline": "Merry Christmas 2026 From Around the Anime World, Part III",
+      "summary": "Anime News Network compiles festive greetings from popular anime franchises and industry figures, including shows like Oshi no Ko and Detective Conan, plus voice actors and musicians.",
+      "category": "Other",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iii/.245225",
+      "published": "2026-12-25T17:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEE/youtube/sxPaZwrO5Ks.jpg",
+      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part III"
+    },
+    {
+      "id": "4dd38049fdf57a9d",
+      "headline": "Shiranui Anime Movie Review",
+      "summary": "The Shiranui film confronts difficult themes related to family dysfunction and emotional trauma, presenting a challenging viewing experience.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218",
+      "published": "2026-12-25T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNO/cms/review.2/244218/shiranui-promo.jpg",
+      "sourceTitle": "Shiranui Anime Movie Review"
+    },
+    {
+      "id": "a1e999557c07a375",
+      "headline": "Merry Christmas 2026 From Around the Anime World, Part II",
+      "summary": "Anime studios and creators shared holiday greetings featuring popular series including Frieren, My Hero Academia, and Pokémon alongside other franchises and artists.",
+      "category": "Other",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-ii/.245224",
+      "published": "2026-12-25T16:45:29.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/herald/204211/harcntexmaals8w.jpeg",
+      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part II"
+    },
+    {
+      "id": "57fa185b4bca634d",
+      "headline": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
+      "summary": "The official YouTube channel for the A Certain Magical Index franchise has released a promotional teaser video announcing the title for the upcoming fourth season of A Certain Scientific Railgun.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
+      "published": "2026-12-25T16:22:03.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJG/herald/204210/railf.png.jpg",
+      "sourceTitle": "A Certain Scientific Railgun Season 4's New Teaser Announces Title"
+    },
+    {
+      "id": "367fde61026f5d29",
+      "headline": "Firefly Wedding Season 2 Anime Announced for 2027 - Crunchyroll",
+      "summary": "Crunchyroll has announced a second season of the Firefly Wedding anime, with production scheduled for 2027.",
+      "category": "Anime",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemg3TUs2elI3RUlzNWtfOTFkRG9RRTJvNm5UbzVCcmZOc25SelVvaFA3blJuY1hzblNvZWpjMkNzU1pPc0VqWVRnc001alFGMGRzYnUwa3ZHajJad21Gdkl0eDZfdW1Pc2VsRk55VWExaktQcmd2TDhiazAxR0J4SzFYZU1XcEx3cjNuMU04TjJGYTNQM19DcTdmXzBDNHFFZXc?oc=5",
+      "published": "2026-12-25T15:53:00.000Z",
+      "image": "",
+      "sourceTitle": "Firefly Wedding Season 2 Anime Announced for 2027 - Crunchyroll"
+    },
+    {
+      "id": "6586013729321e12",
+      "headline": "&#039;Hotaru no Yomeiri&#039; Season 2 Announced for 2027",
+      "summary": "The final episode of Hotaru no Yomeiri announced a second season currently in production, set for 2027. The official website confirmed returning cast and staff alongside promotional materials.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75094328?_location=rss",
+      "published": "2026-12-25T15:30:34.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798212462-f2469a90028635e33f48aaaf7a542187.jpeg",
+      "sourceTitle": "&#039;Hotaru no Yomeiri&#039; Season 2 Announced for 2027"
+    },
+    {
+      "id": "a049535f9ec35414",
+      "headline": "Are We Getting a New Jujutsu Kaisen One-Shot? Jujutsu Kaisen Exhibition Interview - Anime Explained - Howl.link",
+      "summary": "A Jujutsu Kaisen exhibition interview explores the possibility of upcoming original content, potentially including a new standalone story for the popular franchise.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VendYSWV1WXY4UGQ0RmFnNkRISGVGNjhFSmdUejNIMnFUU2hVYTZfbGxTN2RyVklOeGxn?oc=5",
+      "published": "2026-12-25T12:20:26.000Z",
+      "image": "",
+      "sourceTitle": "Are We Getting a New Jujutsu Kaisen One-Shot? Jujutsu Kaisen Exhibition Interview - Anime Explained - Howl.link"
+    },
+    {
+      "id": "a4b7821f62da9d8e",
+      "headline": "Light Novel &#039;Shibou Yuugi de Meshi wo Kuu.&#039; Concludes with 11th Volume",
+      "summary": "Author Yuushi Ukai's action suspense light novel series concludes its main story with the 11th volume. The series launched under MF Bunko J imprint in November 2022.",
+      "category": "Manga",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75093902?_location=rss",
+      "published": "2026-12-25T12:12:17.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg",
+      "sourceTitle": "Light Novel &#039;Shibou Yuugi de Meshi wo Kuu.&#039; Concludes with 11th Volume"
+    },
+    {
+      "id": "87769592b7fa46f0",
+      "headline": "Jujutsu Kaisen Season 4 Release Date: October 2027 in Japan - Digital Boom",
+      "summary": "Jujutsu Kaisen will premiere its fourth season in October 2027 in Japan, according to recent announcements from the anime's production team.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QMVFGalJ3Q0oyNDM5NXZyalJzbUpMejBYV3ZGTERhaFRYeGpWWmx0MGxoSEdwZnhhb0VXYzFSQXEyeHJGSURYQ2dLOG40RFRoZ1NZSGd1elltVVQydnd4S2pES1Vabm03?oc=5",
+      "published": "2026-12-25T11:30:16.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen Season 4 Release Date: October 2027 in Japan - Digital Boom"
+    },
     {
       "id": "4a89e8ed8e3966b1",
       "headline": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
@@ -1473,149 +1621,6 @@
       "published": "2026-12-21T22:00:00.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/news.10/245103/unnamed.png.jpg",
       "sourceTitle": "BookWalker Expands Catalog with HERO'S INC. Titles"
-    },
-    {
-      "id": "7e8da771d0646e1b",
-      "headline": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
-      "summary": "Kadokawa has partnered with Mantra to develop an artificial intelligence translation tool for manga, with a beta version becoming available December 9.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
-      "published": "2026-12-21T21:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIP/cms/news.10/245101/59295-59-ad7c44ef2310d60bb51c833129f8ee99-1049x679.jpg",
-      "sourceTitle": "Kadokawa Partners with Mantra for Manga AI Translation Tool"
-    },
-    {
-      "id": "924a8e9b20ee0658",
-      "headline": "10 Best Crunchyroll Anime of Winter 2027, Ranked",
-      "summary": "Crunchyroll's Winter 2027 lineup features both original anime and returning series, marking one of the streaming platform's most active seasonal schedules.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-winter-2027-crunchyroll-anime-ranked/",
-      "published": "2026-12-21T21:15:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/mash-stands-in-the-halls-of-easton-magic-academy-in-mashle.jpg",
-      "sourceTitle": "10 Best Crunchyroll Anime of Winter 2027, Ranked"
-    },
-    {
-      "id": "ee86d208fd5686da",
-      "headline": "Buffy The Vampire Writer Confirms Which Classic Episode Inspires the Comics Reboot",
-      "summary": "The writer behind Buffy has revealed which classic episode serves as inspiration for an upcoming slayer comic series reboot.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/buffy-wish-you-were-here-inspiration-episode-confirmed/",
-      "published": "2026-12-21T21:02:27.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/buffy-summers-looks-over-her-shoulder-in-buffy-the-vampire-slayer.jpg",
-      "sourceTitle": "Buffy The Vampire Writer Confirms Which Classic Episode Inspires the Comics Reboot"
-    },
-    {
-      "id": "511f41b3034d911a",
-      "headline": "David Corenswet Confirms Superman Is Getting a Major Upgrade in Man of Tomorrow",
-      "summary": "Actor David Corenswet has revealed that Superman will undergo significant changes in the upcoming DCU film Man of Tomorrow.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/man-of-tomorrow-superman-upgrade/",
-      "published": "2026-12-21T21:02:18.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/david-corenswet-as-superman-with-a-burnt-building-behind-him.jpg",
-      "sourceTitle": "David Corenswet Confirms Superman Is Getting a Major Upgrade in Man of Tomorrow"
-    },
-    {
-      "id": "4a9e67dd70fba854",
-      "headline": "An Original Mighty Morphin Power Ranger Reveals What He Has Kept to Himself",
-      "summary": "A founding member of the original Mighty Morphin Power Rangers is keeping a secret that could have serious consequences for their future.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/power-rangers-unlimited-6-billy-cranston-dark-secret/",
-      "published": "2026-12-21T21:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/power-rangers-unlimited-6-cover-b-header.jpg",
-      "sourceTitle": "An Original Mighty Morphin Power Ranger Reveals What He Has Kept to Himself"
-    },
-    {
-      "id": "95e917e18c229e9a",
-      "headline": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
-      "summary": "RisingJoy and Sockets have partnered to develop short-form anime content, with plans to launch initial titles globally in 2027.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-20/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "published": "2026-12-21T21:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g0G/herald/204101/sockets.png.jpg",
-      "sourceTitle": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;"
-    },
-    {
-      "id": "b7f4eaf16221994c",
-      "headline": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 12",
-      "summary": "The final episode of the anime adaptation concludes its twelve-episode run based on a single novel, showcasing how the series transforms its source material into a complete narrative arc.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097",
-      "published": "2026-12-21T20:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO8/cms/episode-review.5/245097/hello-witch-12.png.jpg",
-      "sourceTitle": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 12"
-    },
-    {
-      "id": "cc38bbe8c61fac33",
-      "headline": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
-      "summary": "Anime generated $5.04 billion in streaming revenue for Netflix during 2025, representing 62.1% of the $8.1 billion across analyzed platforms globally.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "published": "2026-12-21T20:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEA/cms/news.9/230464/animejapan-2025-.jpg",
-      "sourceTitle": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025"
-    },
-    {
-      "id": "246ddb93117030ee",
-      "headline": "From Far Away ‒ Episode 12",
-      "summary": "The latest episode of From Far Away explores how awakening transforms individuals rather than releasing external forces, suggesting a focus on internal character development.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/from-far-away/episode-12/.245095",
-      "published": "2026-12-21T19:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/245095/far-away-12.png.jpg",
-      "sourceTitle": "From Far Away ‒ Episode 12"
-    },
-    {
-      "id": "d12990cb64f6079c",
-      "headline": "Every Jujutsu Kaisen Modulo Volume 1 Cover Variant, Ranked - Comic Book Resources",
-      "summary": "Comic Book Resources ranks the various cover variants for Jujutsu Kaisen's first volume collection, examining the different artistic renditions available to collectors.",
-      "category": "Manga",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0WG1ucjNibzBNVEdRZXVqWUFNUFZKZnZqT194WDh6QWhZNDlnUF9GemNVX19ucHpkUWtRaENZbXh3UU9oOWFkcUpzUE8zNEdiRGlyWHV0Q2xDbmJtM0JuODNSM0lHQWVYZmZyWkY0YjBQX2pTUkhIb2pR?oc=5",
-      "published": "2026-12-21T19:19:54.000Z",
-      "image": "",
-      "sourceTitle": "Every Jujutsu Kaisen Modulo Volume 1 Cover Variant, Ranked - Comic Book Resources"
-    },
-    {
-      "id": "ea5f2030c19d8941",
-      "headline": "One Piece and Jujutsu Kaisen Artist Threatens to Quit Anime if Fans Keep Using AI to Animate Unadapted Manga - LevelUp",
-      "summary": "A prominent artist from One Piece and Jujutsu Kaisen has warned of departing the anime industry amid concerns about fans using artificial intelligence to animate unadapted manga chapters.",
-      "category": "Creator",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnlqVFRCQTAwaXR4V0J6cUs2alY4VlBwT1hzLWNDYmd5QlNpYndiMHVwS2wyTVNIWlBWZ3UweFJpdWhwVC1peFV3WWYydTJVYjVESDlSOUc2M1JwbVVsdkhWNFVMMEY0cnVvWUlEclFqaHlyOWF6U0hURzZEOTI4ZUJFdG1LNHRiZjBscnd0cEVFaFFqclpkaHJlUG56Z0xILTV4clNfc3NzSTh3c1M1Ykl0cmlRYTdPRzNpa09INjV1VHNPTnVIb0lLNENlcVJHSTRmYUlzMjA?oc=5",
-      "published": "2026-12-21T18:39:39.000Z",
-      "image": "",
-      "sourceTitle": "One Piece and Jujutsu Kaisen Artist Threatens to Quit Anime if Fans Keep Using AI to Animate Unadapted Manga - LevelUp"
-    },
-    {
-      "id": "fdb075acb43cbbea",
-      "headline": "A Certain Dark Item ‒ Episode 10",
-      "summary": "Episode 10 of A Certain Dark Item explores character dynamics, focusing on why Mugino faces consistent underestimation from those around her.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-10/.245072",
-      "published": "2026-12-21T18:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF0/cms/episode-review.5/245072/dark-item-10.jpg",
-      "sourceTitle": "A Certain Dark Item ‒ Episode 10"
-    },
-    {
-      "id": "c3149d324cdae0a6",
-      "headline": "One Piece: Oda Officially Set to Make Manga History With 2026 Record - FandomWire",
-      "summary": "Creator Eiichiro Oda is set to achieve a significant milestone in manga history during 2026, according to official reports from One Piece News.",
-      "category": "Creator",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85S1g2Y3VpVmszal9lWkNIUTAzMmQ1ZTJaejdUal9wbjY3YktSRmY0NFh2YksxVjFENmk3enZ0WEVuWTFwZjR2T2huVlBLUU1UekdVRXFTS3ZNd3Y0TWdPMGVVOTFtN1djYlRJUFZNdzBWTzg1WWZnUFRB?oc=5",
-      "published": "2026-12-21T18:17:00.000Z",
-      "image": "",
-      "sourceTitle": "One Piece: Oda Officially Set to Make Manga History With 2026 Record - FandomWire"
     }
   ]
 }
