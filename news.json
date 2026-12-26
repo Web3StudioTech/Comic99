@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-25T19:13:06.203Z",
+  "updated": "2026-12-26T07:06:50.279Z",
   "skipped": [
+    "0416ee291030cd5e",
+    "ce4d3059755de557",
+    "cbe7951dd1a0e9c6",
+    "2f1129a57c033630",
     "99c243534ac51f7d",
     "7e95c800a0de18a8",
     "a42cd3773c35813a",
@@ -302,6 +306,105 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "b2b5e228eb24ca46",
+      "headline": "10 Best Fights in Anime History, Ranked",
+      "summary": "Comic Book Resources ranks the ten greatest anime battles of all time, highlighting standout combat sequences from the medium's history.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/10-best-fights-in-anime-history-ranked/",
+      "published": "2026-12-26T04:45:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/sasuke-using-chidori-and-naruto-weilding-rasengan-against-each-other-1.jpg",
+      "sourceTitle": "10 Best Fights in Anime History, Ranked"
+    },
+    {
+      "id": "874097087de9a36e",
+      "headline": "A Very Peanuts Christmas Master List",
+      "summary": "Comic Book Resources compiled a comprehensive collection of classic Peanuts holiday comic strip stories featured throughout the year.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/a-very-peanuts-christmas-master-list/",
+      "published": "2026-12-26T04:32:14.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/peanuts-christmas.jpg",
+      "sourceTitle": "A Very Peanuts Christmas Master List"
+    },
+    {
+      "id": "48ce1ecef52ecb96",
+      "headline": "Malice, Sue Storm's Alter Ego in Fantastic Four, Explained",
+      "summary": "Sue Storm's dark persona, Malice, represents the evil side of the Fantastic Four character and has been a recurring element throughout the team's storyline.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/fantastic-four-sue-storm-malice-explained/",
+      "published": "2026-12-26T04:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-malice.avif",
+      "sourceTitle": "Malice, Sue Storm's Alter Ego in Fantastic Four, Explained"
+    },
+    {
+      "id": "2cb2de3db80d6318",
+      "headline": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
+      "summary": "Seven Seas Entertainment has acquired licensing rights to a romantic comedy manga series alongside 17 additional titles. The first volume is scheduled for release in November 2027.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
+      "published": "2026-12-25T21:55:34.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/cms/news.10/244636/big-rabbit-m1-coverfront-jpn.jpg",
+      "sourceTitle": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles"
+    },
+    {
+      "id": "193f8e2d0a218b1b",
+      "headline": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
+      "summary": "A new ending theme video has been released for the anime adaptation of \"I Lost My Adventurer's License,\" which is set to premiere on January 7.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
+      "published": "2026-12-25T16:03:48.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/youtube/5xzdGQ6bbxU.jpg",
+      "sourceTitle": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song"
+    },
+    {
+      "id": "2d7607735bce18db",
+      "headline": "Firefly Wedding Anime Gets 2nd Season in 2027",
+      "summary": "The romantic anime series Firefly Wedding is set to return for a second installment in 2027, with director Takahiro Kamei confirmed to helm the continuation.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
+      "published": "2026-12-25T15:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/youtube/9VWwlGPIj2U.jpg",
+      "sourceTitle": "Firefly Wedding Anime Gets 2nd Season in 2027"
+    },
+    {
+      "id": "978e797a2c0a879a",
+      "headline": "The Most Anticipated Anime of Winter 2027",
+      "summary": "Director Sōta Ueno is helming an adaptation of the classic shojo series Dengeki Daisy, while Noitamina adds the visually striking Bless to its winter 2027 lineup.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/seasonal/2027/winter/.244126",
+      "published": "2026-12-25T14:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG4/cms/seasonal/244126/hirayasumi.jpg",
+      "sourceTitle": "The Most Anticipated Anime of Winter 2027"
+    },
+    {
+      "id": "1bc37389902051e1",
+      "headline": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
+      "summary": "The anime adaptation of Otherworldly Munchkin has cast Ruriko Aoki and Makoto Furukawa in roles including an elf ranger and human cleric.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
+      "published": "2026-12-24T09:11:14.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOL/cms/news.10/245186/selena.jpg",
+      "sourceTitle": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa"
+    },
+    {
+      "id": "695e82fa031bd3f3",
+      "headline": "Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel",
+      "summary": "Manga artist Hana Hasumi has launched a new manga adaptation based on Takako Midori's novel series, debuting this week.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142",
+      "published": "2026-12-24T03:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO0/cms/news.10/245142/roze.png.jpg",
+      "sourceTitle": "Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel"
+    },
     {
       "id": "5ebdf74c6cddf042",
       "headline": "It's Officially The End of An Era For Critical Role's Vox Machina",
@@ -1522,105 +1625,6 @@
       "published": "2026-12-22T04:30:12.000Z",
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/ace-the-bat-hound-with-batman.jpg",
       "sourceTitle": "8 Times Ace The Bat-Hound Saved The Day In Batman Comics"
-    },
-    {
-      "id": "a4f419cfad72f245",
-      "headline": "10 Manga Masterpieces Ranked, With the Best Ever at #1 - Comic Book Resources",
-      "summary": "Comic Book Resources has ranked the greatest manga series of all time, placing one title at the top of their list.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BczhZQm9tcjNSMVN3b2Q2djk3cDM3cE5xWWhNMkJwbzdWaXNHSV95OXJ6d3F5UG50ajkxY05raFBndy12dy1vMjl6dk5VaGtfWEIxY3dyWXlPZw?oc=5",
-      "published": "2026-12-22T03:00:00.000Z",
-      "image": "",
-      "sourceTitle": "10 Manga Masterpieces Ranked, With the Best Ever at #1 - Comic Book Resources"
-    },
-    {
-      "id": "6d5a24a6e8ffcd69",
-      "headline": "ABEMA Announces Free JUJUTSU KAISEN Anime Marathon to Mark the Night Parade of a Hundred Demons - Japan Anime News",
-      "summary": "Streaming service ABEMA will host a free anime marathon featuring Jujutsu Kaisen to commemorate the Night Parade of a Hundred Demons storyline.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHdUJKdWo5VkNzcmNJUGdJS3RwU1BIdHhyajdfVWRwQVlPc3ZyN19zU3N2cUFaYXdJRFM4TThhVnhDUUlySG9XczdlOUtWdVE?oc=5",
-      "published": "2026-12-22T02:30:00.000Z",
-      "image": "",
-      "sourceTitle": "ABEMA Announces Free JUJUTSU KAISEN Anime Marathon to Mark the Night Parade of a Hundred Demons - Japan Anime News"
-    },
-    {
-      "id": "f4fdafd7ae830220",
-      "headline": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
-      "summary": "The Monthly Trilemma manga series by Madoka Kashihara and Roku Tachibana concludes with its final volume releasing February 18.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
-      "published": "2026-12-22T01:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/245066/71yzzgeetql.sl1200.jpg",
-      "sourceTitle": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends"
-    },
-    {
-      "id": "89157223a255e03e",
-      "headline": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Hea",
-      "summary": "Author Kuzushiro has paused two manga series due to health reasons, with both expected to return in February.",
-      "category": "Creator",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
-      "published": "2026-12-22T00:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g41/cms/news.10/245070/amayo.jpg",
-      "sourceTitle": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health"
-    },
-    {
-      "id": "3f3650a384d21ccd",
-      "headline": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
-      "summary": "Shima Shinya's horror series concludes its run in January after debuting last November.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "published": "2026-12-21T23:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG2/cms/news.10/245065/61y4ptkthbl.sl1200.jpg",
-      "sourceTitle": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January"
-    },
-    {
-      "id": "4b95d7eaa7f34e71",
-      "headline": "5 Best One Piece Chapters of 2026, Ranked - FandomWire",
-      "summary": "FandomWire has ranked the finest chapters from One Piece released throughout 2026, highlighting standout moments from the ongoing manga series.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5MldQemRTOW1xNGlGX2JWVE16SlpOTlg4Ry1NWGw4TTAzRUUyQVhlTzVCTWlXcEhIRVR6aldTU1BEUE53LVZDU2FyWkptRV9DTHZBUWg0OXFzaUxyTVpsODUxOXZsLWJIV3JWZnUzNA?oc=5",
-      "published": "2026-12-21T22:56:59.000Z",
-      "image": "",
-      "sourceTitle": "5 Best One Piece Chapters of 2026, Ranked - FandomWire"
-    },
-    {
-      "id": "a7c4c0a3626d7d55",
-      "headline": "One Piece Finally Sets Up New ‘Will of D’ Member in 2026 Final Chapter - IMDb",
-      "summary": "The final chapter of One Piece, set for 2026, introduces another character connected to the mysterious \"Will of D\" storyline.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YNXBKQXNMRDhZenAxVEx2QTBXcXl3X0hDZXltMThOb3pYa2FXOUlCVUUtV3A5Uk12XzNLNFZzcmhDSHZrX1Flc0JBdW1PZ1FlNE85V2FLcDc5T3N1bFRlYnJ6ZFhQSlU?oc=5",
-      "published": "2026-12-21T22:50:52.000Z",
-      "image": "",
-      "sourceTitle": "One Piece Finally Sets Up New ‘Will of D’ Member in 2026 Final Chapter - IMDb"
-    },
-    {
-      "id": "3c4015abb7a9da69",
-      "headline": "One Piece Finally Sets Up New ‘Will of D’ Member in 2026 Final Chapter - FandomWire",
-      "summary": "One Piece introduces another character connected to the mysterious \"Will of D\" concept, with this development occurring in the manga's planned final chapter around 2026.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5rUjZaSVgzekhCT3FLYUR1MmMzYXRFVUpCVDJMbUJUZXJsZUpkZXFUNzB6ekNmeGc5bTVCZXRDVkl0MTNHc0xPVkJNdHFRY0pBZzBKX2hzSGlvdFRNVWkzdlhOdXZrUTkzb0ExZklGUnFYWTFMZzhxZjB0RWl2U1U0dHQtYXZU?oc=5",
-      "published": "2026-12-21T22:06:24.000Z",
-      "image": "",
-      "sourceTitle": "One Piece Finally Sets Up New ‘Will of D’ Member in 2026 Final Chapter - FandomWire"
-    },
-    {
-      "id": "64d25864f5e8c9fc",
-      "headline": "BookWalker Expands Catalog with HERO'S INC. Titles",
-      "summary": "BookWalker has expanded its digital catalog to include titles from HERO'S INC., adding several series to its platform for readers.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
-      "published": "2026-12-21T22:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/news.10/245103/unnamed.png.jpg",
-      "sourceTitle": "BookWalker Expands Catalog with HERO'S INC. Titles"
     }
   ]
 }
