@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-26T07:06:50.279Z",
+  "updated": "2026-12-26T17:59:46.422Z",
   "skipped": [
+    "c352642429b815b7",
+    "66d5f3be440cc760",
     "0416ee291030cd5e",
     "ce4d3059755de557",
     "cbe7951dd1a0e9c6",
@@ -306,6 +308,171 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "e9bd9c35f3e70de6",
+      "headline": "Jensen Ackles' New Prime Video Series Is Officially Changing The Boys' Genre in 2027",
+      "summary": "Jensen Ackles' upcoming Prime Video spin-off series, Vought Rising, will shift the genre direction of The Boys franchise when it arrives in 2027.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/the-boys-vought-rising-murder-mystery-genre/",
+      "published": "2026-12-26T17:30:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/hte-boys.jpg",
+      "sourceTitle": "Jensen Ackles' New Prime Video Series Is Officially Changing The Boys' Genre in 2027"
+    },
+    {
+      "id": "4e5e21e60cac1f4c",
+      "headline": "6 Strongest Transformers Who Can Defeat a Combiner, Ranked",
+      "summary": "Comic Book Resources ranks six of the most powerful Transformers capable of defeating Combiners, exploring which individual characters possess superior strength to these combined entities.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/strongest-transformers-who-can-defeat-combiners/",
+      "published": "2026-12-26T17:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/shockwave-invades-chicago-from-transformers-dark-of-the-moon.jpg",
+      "sourceTitle": "6 Strongest Transformers Who Can Defeat a Combiner, Ranked"
+    },
+    {
+      "id": "6d7a11d414340ff3",
+      "headline": "Star Wars' Classic Comics Stories Are Officially Returning in 2027",
+      "summary": "The earliest Star Wars comic series will be republished in a new collection arriving in 2027, offering fans access to the classic material in an updated format.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/star-wars-original-marvel-years-omnibus-vol-1-hardcover-release-2027/",
+      "published": "2026-12-26T17:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/a-new-hope.jpg",
+      "sourceTitle": "Star Wars' Classic Comics Stories Are Officially Returning in 2027"
+    },
+    {
+      "id": "2321d6516cda3d7f",
+      "headline": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review",
+      "summary": "The latest volumes of the Nia Liston light novel series follow the protagonist's journey beyond her homeland as she pursues increasingly difficult challenges across new territories.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
+      "published": "2026-12-26T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD3/cms/review.2/244799/nia-liston-the-merciless-maiden-volume-11-cover-art.jpg",
+      "sourceTitle": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review"
+    },
+    {
+      "id": "5f53958a279485f5",
+      "headline": "Merry Christmas 2026 From Around the Anime World, Part VIII",
+      "summary": "Anime studios and creators share festive seasonal greetings featuring popular franchises including My Hero Academia, Fairy Tail, Beastars, and Blue Exorcist among others.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
+      "published": "2026-12-26T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/interest.3/245240/mashima-hiro-christmas-2026.jpg",
+      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part VIII"
+    },
+    {
+      "id": "4ef0447b6f44c969",
+      "headline": "Horror Manga Creator Hideshi Hino Dies at 80",
+      "summary": "Legendary horror manga creator Hideshi Hino has passed away at 80. His daughter announced his death on December 21.",
+      "category": "Creator",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75097842?_location=rss",
+      "published": "2026-12-26T16:52:00.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798304562-9475ae29e763695c8e43f84fb3862267.jpeg",
+      "sourceTitle": "Horror Manga Creator Hideshi Hino Dies at 80"
+    },
+    {
+      "id": "95d176bdb88e2242",
+      "headline": "5 Strongest Gundam Mobile Suits From the 1990s, Ranked",
+      "summary": "The 1990s produced some of the most formidable mobile suits in the Gundam franchise. A ranking examines five of the decade's most powerful mecha designs.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/strongest-gundam-mobile-suits-1990s-ranked/",
+      "published": "2026-12-26T16:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/gundam-turn-a-from-turn-a-gundam.jpg",
+      "sourceTitle": "5 Strongest Gundam Mobile Suits From the 1990s, Ranked"
+    },
+    {
+      "id": "324a04905a083e8f",
+      "headline": "Merry Christmas 2026 From Around the Anime World, Part VII",
+      "summary": "Anime studios and creators shared holiday greetings featuring popular franchises including Demon Slayer, Kaiju No. 8, Solo Leveling, and others in a seasonal compilation.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vii/.245239",
+      "published": "2026-12-26T16:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF0/cms/interest.3/245239/kimetsu-christmas-2026.jpg",
+      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part VII"
+    },
+    {
+      "id": "29c67dacc06dcb1f",
+      "headline": "&#039;Black Clover&#039; Final Season in Production",
+      "summary": "The anime adaptation of Black Clover is moving forward with a final season currently in production. New cast members and promotional artwork were announced following the second season's conclusion.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75097560?_location=rss",
+      "published": "2026-12-26T15:41:27.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798299623-01c2e1c350cf95e256b541faf032c124.jpeg",
+      "sourceTitle": "&#039;Black Clover&#039; Final Season in Production"
+    },
+    {
+      "id": "b7cc3ffaa14bb99a",
+      "headline": "Black Clover Anime Gets 'Final Season'",
+      "summary": "Black Clover's anime series has been announced to conclude with a final season, following the completion of the second season.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
+      "published": "2026-12-26T15:14:27.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBB/cms/news.10/245241/bclover-final-teaser.jpg",
+      "sourceTitle": "Black Clover Anime Gets 'Final Season'"
+    },
+    {
+      "id": "f69aaa93341b4818",
+      "headline": "Merry Christmas 2026 From Around the Anime World, Part VI",
+      "summary": "Anime News Network presents holiday greetings from the global anime industry, featuring messages from notable creators, studios, and franchises including Mamoru Oshii, Chainsaw Man, and Frieren.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vi/.245235",
+      "published": "2026-12-26T14:56:27.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEL/cms/interest.3/245235/girls-band-cry-christmas-2026.jpg",
+      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part VI"
+    },
+    {
+      "id": "8202a55ba29a9c59",
+      "headline": "A Tale of the Secret Saint Anime Gets 2nd Season",
+      "summary": "A Tale of the Secret Saint has been greenlit for a second season. An accompanying event is scheduled for July 11.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
+      "published": "2026-12-26T14:13:19.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/245238/00000121.jpg",
+      "sourceTitle": "A Tale of the Secret Saint Anime Gets 2nd Season"
+    },
+    {
+      "id": "a84757b63d0f08bd",
+      "headline": "&#039;Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu&#039; Gets Second Season",
+      "summary": "A Tale of the Secret Saint has been greenlit for a second season, with the announcement made during the finale of its first season on Crunchyroll. Felix Film produced the initial run.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75097229?_location=rss",
+      "published": "2026-12-26T14:01:32.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798293665-10a0fd1ea1f92a9b596cd88a1edf0b68.jpeg",
+      "sourceTitle": "&#039;Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu&#039; Gets Second Season"
+    },
+    {
+      "id": "96e2cf8b674ec82c",
+      "headline": "Spin-off Manga &#039;Chou Kaguya Meshi!&#039; Gets Anime Adaptation",
+      "summary": "An anime adaptation of Teruya's spin-off manga has been announced during an online event, with a commemorative illustration and promotional video revealed. The story takes place a decade after the original series.",
+      "category": "Adaptation",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75097208?_location=rss",
+      "published": "2026-12-26T13:43:03.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798292548-bc0536d6e9b990b534c8d2ead33640ea.jpeg",
+      "sourceTitle": "Spin-off Manga &#039;Chou Kaguya Meshi!&#039; Gets Anime Adaptation"
+    },
+    {
+      "id": "626519c2b01a3d9d",
+      "headline": "&#039;Kidou Senshi Gundam RG: XARX-ZERO&#039; Reveals Additional Cast, Second Promo",
+      "summary": "The upcoming Mobile Suit Gundam RG: XARX-ZERO television anime revealed additional cast members and a second promotional video during the Gunchan Year-End Special 2026 livestream. The series is set to premiere on Fuji TV in April 2027.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75097102?_location=rss",
+      "published": "2026-12-26T12:50:18.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798289286-9720fe9978d04ed8c1afc2dc520c076b.jpeg",
+      "sourceTitle": "&#039;Kidou Senshi Gundam RG: XARX-ZERO&#039; Reveals Additional Cast, Second Promo"
+    },
     {
       "id": "b2b5e228eb24ca46",
       "headline": "10 Best Fights in Anime History, Ranked",
@@ -1460,171 +1627,6 @@
       "published": "2026-12-22T17:00:00.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG4/cms/review.2/243962/livid-lady.jfif.jpeg",
       "sourceTitle": "A Livid Lady's Guide to Getting Even Anime Series Review"
-    },
-    {
-      "id": "cc1130a8ec8fcc70",
-      "headline": "Jujutsu Kaisen Brings Back Yuji's Iconic Black Flash With New 2027 Release - Comic Book Resources",
-      "summary": "Jujutsu Kaisen will feature Yuji's signature Black Flash technique in an upcoming 2027 release, bringing back the pivotal combat move for the series.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDZEhEdlhlZDZyVGJJaFhGMldnVTNvUnY4aEFGQ0JlaGN6c1gtWFhpci1YdElKeXBTTDBORF8wUEg3ZUw3NG1tdXVxR29MV2ViT2pHdVZOTk1yeFpvaDgyZXQ2RkY2QTZ5Zko1TjFjTy00QQ?oc=5",
-      "published": "2026-12-22T16:49:23.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Brings Back Yuji's Iconic Black Flash With New 2027 Release - Comic Book Resources"
-    },
-    {
-      "id": "02cebbc49dfbd983",
-      "headline": "Webtoon &#039;My Bias is Obsessed with Me&#039; Gets TV Anime in Spring 2027",
-      "summary": "The webtoon \"My Bias is Obsessed with Me\" by Azusa Izumi, Rin Natsukawa, and Aile will receive a television anime adaptation premiering in Spring 2027 on MBS.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75081559?_location=rss",
-      "published": "2026-12-22T16:46:33.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797957938-c659fbaf86789e14b8e1aaf132979191.jpeg",
-      "sourceTitle": "Webtoon &#039;My Bias is Obsessed with Me&#039; Gets TV Anime in Spring 2027"
-    },
-    {
-      "id": "e8209a027b893327",
-      "headline": "&#039;Gensou Suikoden&#039; Reveals Additional Cast Pair",
-      "summary": "The anime adaptation of Konami's Suikoden fantasy RPG has announced additional voice cast members. The series, which premiered in October, continues airing across multiple Japanese television networks.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75081533?_location=rss",
-      "published": "2026-12-22T16:38:06.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797957401-54896d092faed39a646ee3ed37c03294.jpeg",
-      "sourceTitle": "&#039;Gensou Suikoden&#039; Reveals Additional Cast Pair"
-    },
-    {
-      "id": "afa0e903d7ec0635",
-      "headline": "5 Best One Piece Manga Chapters Released In 2026, Ranked - Comic Book Resources",
-      "summary": "Comic Book Resources has ranked the top five manga chapters from One Piece released throughout 2026, highlighting standout moments from the ongoing series.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91MDdQNTR2QVdIUm5IdFB4c0NnSXhleFFTRk9UTk9famVnSGpUN0g2U0h1OGVLSDBWZjF5SS1XVUlpemRCQ2JjVkRSblVlZWtjTmIxeEI4UjlkWlpobFd5ZVpMNHpMdWpEeGtiTF9jdw?oc=5",
-      "published": "2026-12-22T16:31:23.000Z",
-      "image": "",
-      "sourceTitle": "5 Best One Piece Manga Chapters Released In 2026, Ranked - Comic Book Resources"
-    },
-    {
-      "id": "8042c61585cfa271",
-      "headline": "&#039;Cheat Fuyo&#039; Sequel Anime in Production",
-      "summary": "A sequel anime adaptation has been greenlit following the conclusion of the isekai fantasy series about a dismissed mage discovering unconventional power-granting abilities in a new life.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75081350?_location=rss",
-      "published": "2026-12-22T15:56:48.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797954904-45d1e68e793ec6919c96af430b6987f1.jpeg",
-      "sourceTitle": "&#039;Cheat Fuyo&#039; Sequel Anime in Production"
-    },
-    {
-      "id": "44813ee4b8b0af5d",
-      "headline": "Psyren ‒ Episode 9",
-      "summary": "Episode 9 of Psyren features a scene depicting violence against orphans that is executed in a manner that generates unintended comedic effect rather than emotional impact.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/psyren/episode-9/.245115",
-      "published": "2026-12-22T15:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGS/cms/episode-review.5/245115/psyren-2.png.jpg",
-      "sourceTitle": "Psyren ‒ Episode 9"
-    },
-    {
-      "id": "9861fc8cc2278e11",
-      "headline": "The Crow Donghua Reveals Spring 2027 Global Premiere, New Trailer and Japanese Voice Cast - Anime Corner",
-      "summary": "Bilibili Comics' animated adaptation of The Crow is set for a worldwide debut in spring 2027, accompanied by a new trailer and Japanese voice acting cast.",
-      "category": "Anime",
-      "source": "Bilibili Comics",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUw3ekhQaGhYYzJQV19kb2c0TnVlTHp0akc3a2ljN2R5UkZCdDQ2dFFTblJFNDd4VTNNM0hpWURBSUJ0R0NsX0FDaVZBMTVoZ1RTR3RGSWN3U1JRdW40VGpHVHNXdVhCRU5WTmx5Vm9sVHFzOGloSjdsLXZIS2pSdG1HQm9WWEFHU3V3Zl83YklkMFhzbHlxSjFZdHhET0RQVGpOTjZYWUg5cEkzOGRGYUJn?oc=5",
-      "published": "2026-12-22T10:45:13.000Z",
-      "image": "",
-      "sourceTitle": "The Crow Donghua Reveals Spring 2027 Global Premiere, New Trailer and Japanese Voice Cast - Anime Corner"
-    },
-    {
-      "id": "9c003088a3323cd9",
-      "headline": "Webtoon &#039;Not Your Typical Reincarnation Story&#039; Gets TV Anime",
-      "summary": "Hike announced a television anime adaptation of the webtoon by Lemon Gaeguri and Ajin, with the Japanese title revealed alongside main staff and a teaser visual.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75080522?_location=rss",
-      "published": "2026-12-22T10:29:20.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797935302-647c0b32be30fd6f498374f1a6abb547.jpeg",
-      "sourceTitle": "Webtoon &#039;Not Your Typical Reincarnation Story&#039; Gets TV Anime"
-    },
-    {
-      "id": "a1ca47fc6e5c0f23",
-      "headline": "Jump Festa 2027: One Piece, Naruto, Jujutsu Kaisen and more reveal plans for next year - Firstpost",
-      "summary": "Major manga and anime franchises including One Piece, Naruto, and Jujutsu Kaisen announced their upcoming initiatives at Jump Festa 2027.",
-      "category": "Events",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWkxzOXBTUlVLYUlEV3kzY1pOVjNzLUhpakRZMEZ5WU4ybGJYMm43RkJrMHczaWlsdEQ3TlRrM3ZqWUNlaGUycWJpSGJxVzZUS2I1VW5MRDJRVWhwSHFoNDFRaldQVGdRdHFoQmoxRmtYNGYwSjdqaDNwb094Zl9GNHBNaFJ3UzJSYmlSRkxsQXlCd25lNElBZmJxM2lsUW5nTHJkaNIBqgFBVV95cUxNRC1zbzZDWXl2X2ZnbjB5dU1CYnR4YjhleHpreFFfWXdBcU1QTllVeUFzRVdGbVRfZTI0SzdLZ2RhWXRZRFJjMm5nYjlaM2lUM0pnTmdwa2JZaDR0cVhabVhybWszM3lSbDljSGhQZTljQkJuNksxbG8zN29MWHo4dDlZYTJJeEhTSUVsaW1XanRNbEROcnpiQWl5YzlPMTlXbWxJenhIdk1KUQ?oc=5",
-      "published": "2026-12-22T07:53:46.000Z",
-      "image": "",
-      "sourceTitle": "Jump Festa 2027: One Piece, Naruto, Jujutsu Kaisen and more reveal plans for next year - Firstpost"
-    },
-    {
-      "id": "823ab37703b6e5b1",
-      "headline": "Nippon Sangoku Manga Gets Official English Release From Seven Seas in October 2027 - Anime Corner",
-      "summary": "Seven Seas Entertainment will publish an English translation of Nippon Sangoku manga starting in October 2027, bringing the series to English-speaking audiences.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeTB3czIwT25KazV5a19JOUZiWC01bDN3Y3F0VTdBUC1wNkVJbEdYVVpNZmdhVW9ONUJSVnFPNm5Ra1l0TU5RdlBQOHNIdzRyNHFBSUp2bXVLbkFXY2lBZUtGTGFMRVJHRUpnS3hqRzNZVDh4QlVtcXRRbXV6R29YeHpyaUY4WkRjM2xkQ1Bod2V0OFhWMlBrWDF2cmhLUkoyYmV1amowbXpqZw?oc=5",
-      "published": "2026-12-22T07:37:12.000Z",
-      "image": "",
-      "sourceTitle": "Nippon Sangoku Manga Gets Official English Release From Seven Seas in October 2027 - Anime Corner"
-    },
-    {
-      "id": "2fe002ed51ad8698",
-      "headline": "Persona 4 Revival cutscenes to be animated by MAPPA and other P4R details from the Anime Expo - Gaming Age",
-      "summary": "MAPPA will handle the cutscene animations for Persona 4 Revival, with additional project details revealed at Anime Expo.",
-      "category": "Events",
-      "source": "Anime Expo News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1dYcXFMT2w2b2NwbFBwZXVENFpleGtKdGxpakFabE9mZ0tqc1NJM0FtTlNfVGN3NFlNTGlNUENrR3Y0UWZoV0lEVXkyNFRYZTVybjgyeHN5N05fME5nZXppZXpZb0x0T3dGZE1HMWVmMnBrd1luZkRXTE1YV2NUNjdSalE5OTduS25sbE1yYzJvUUNSd2F1aW96YkJZWVlxZTlvUTFkUVdJaWRiWkIwX3JkZTU4bFV3R1E5SjF4ZUF6eVHSAcgBQVVfeXFMT3BtNkpjb1dUZGxvcW9faDdFc1UwNmhaTk5va3R2dGVDNGxqZEJna0lPRXp6OFk3S21wU2UwRzN3aFRrNERTdkVSLUhjc05KdmhPUE44Rnp5WTJsWWRIU045SjRabkxsVXpxcGhEc1Rya0lTVEpINmhLYTkzQWFCUUphS1NDOGhCOGV0R3REenNWb0Q2VXF4WWMxa0d0dEpUTE9zNVBQMUVTQ3ozWW9LbmxEVHpudGlGeGt6ZzlJNVpTSTl6M3J5MHA?oc=5",
-      "published": "2026-12-21T20:50:51.000Z",
-      "image": "",
-      "sourceTitle": "Persona 4 Revival cutscenes to be animated by MAPPA and other P4R details from the Anime Expo - Gaming Age"
-    },
-    {
-      "id": "2414e8944f3bcfc8",
-      "headline": "Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan",
-      "summary": "Akihiko Kondo, known for his relationship with the virtual idol Hatsune Miku, received official recognition from Japan's Emperor after donating approximately 31,000 US dollars to Sapporo.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092",
-      "published": "2026-12-22T04:59:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF6/cms/interest.3/245092/kondo-akihiko-medal-of-honor-dec-2026.jpg",
-      "sourceTitle": "Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan"
-    },
-    {
-      "id": "2a9def26f6fa750b",
-      "headline": "Deadpool Creator Roasts Wade Wilson After Avengers: Doomsday",
-      "summary": "Rob Liefeld shares his humorous take on how Wade Wilson fares in the upcoming Avengers film.",
-      "category": "Creator",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/avengers-doomsday-deadpool-rob-liefeld/",
-      "published": "2026-12-22T04:57:51.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/deadpool-shocked.jpg",
-      "sourceTitle": "Deadpool Creator Roasts Wade Wilson After Avengers: Doomsday"
-    },
-    {
-      "id": "71499e727010a511",
-      "headline": "10 Greatest Anime Rivalries of All Time, Ranked",
-      "summary": "Comic Book Resources ranks the greatest anime rivalries throughout the medium, highlighting matchups like Naruto versus Sasuke that push both characters to their limits.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/greatest-anime-rivalries-all-time-ranked-list/",
-      "published": "2026-12-22T04:45:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/naruto-and-sasuke-s-hospital-fight-in-naruto-1.jpg",
-      "sourceTitle": "10 Greatest Anime Rivalries of All Time, Ranked"
-    },
-    {
-      "id": "73eff4c8d11cc155",
-      "headline": "8 Times Ace The Bat-Hound Saved The Day In Batman Comics",
-      "summary": "Ace the Bat-Hound has repeatedly come to Batman's aid throughout DC Comics, demonstrating the heroic canine's crucial role in the Dark Knight's stories.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/ace-the-bat-hound-saved-the-day-in-batman-comics/",
-      "published": "2026-12-22T04:30:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/ace-the-bat-hound-with-batman.jpg",
-      "sourceTitle": "8 Times Ace The Bat-Hound Saved The Day In Batman Comics"
     }
   ]
 }
