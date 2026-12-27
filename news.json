@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-27T06:58:18.692Z",
+  "updated": "2026-12-27T18:22:16.787Z",
   "skipped": [
+    "9f227f10ef6070a0",
+    "9b95324a83df73f8",
+    "62c2ee6d81f0ac0c",
+    "ab5b7d7c66e61d57",
     "ebfc38710fa83cab",
     "f4254d3be42473ca",
     "269cd2a7e6572856",
@@ -311,6 +315,149 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "4022aefbd7f380c0",
+      "headline": "10 Marvel Characters Who Deserve The Spotlight In 2027",
+      "summary": "Comic Book Resources identifies ten Marvel characters who have diminished in prominence and warrant increased focus in the publisher's upcoming plans.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/marvel-characters-who-deserve-the-spotlight-in-2027/",
+      "published": "2026-12-27T18:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/moon-knight-mcu.jpg",
+      "sourceTitle": "10 Marvel Characters Who Deserve The Spotlight In 2027"
+    },
+    {
+      "id": "4d718336cd4a74d7",
+      "headline": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
+      "summary": "The anime \"Even the Student Council Has Its Holes!\" concluded its 12-episode run and is receiving a console game adaptation from Entergram.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
+      "published": "2026-12-27T17:15:25.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.9/239985/class.jpg",
+      "sourceTitle": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram"
+    },
+    {
+      "id": "0e4e83e1e3396d26",
+      "headline": "8 Best Crunchyroll Anime Returning in 2027, Ranked",
+      "summary": "Crunchyroll will feature several acclaimed anime series returning in 2027, marking a significant year for the streaming platform's lineup.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-crunchyroll-anime-returning-2027-ranked/",
+      "published": "2026-12-27T17:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/ryomen-sukuna-in-the-jujutsu-kaisen-season-4-trailer.jpg",
+      "sourceTitle": "8 Best Crunchyroll Anime Returning in 2027, Ranked"
+    },
+    {
+      "id": "ffa7fde25cab077d",
+      "headline": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
+      "summary": "The Spirit Circle anime has added five voice actors to its cast and announced the artist performing its ending theme.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
+      "published": "2026-12-27T17:04:18.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/lVKP0JqRi9E.jpg",
+      "sourceTitle": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist"
+    },
+    {
+      "id": "8550db8d4fc859e5",
+      "headline": "The Remarried Empress Live-Action Series Season 1 Review",
+      "summary": "A live-action adaptation of the webtoon has earned positive reception, with reviewers comparing its narrative themes to modern pop culture references.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/the-remarried-empress/live-action-series-season-1/.244370",
+      "published": "2026-12-27T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE3/cms/review.2/244370/remarried-empress-tv.jpg",
+      "sourceTitle": "The Remarried Empress Live-Action Series Season 1 Review"
+    },
+    {
+      "id": "6e893c5d1f36d7d2",
+      "headline": "Charisma TV Anime Streams Main Promotional Video",
+      "summary": "Charisma TV will premiere on January 7, with the series releasing its main promotional video ahead of its debut.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
+      "published": "2026-12-27T16:53:59.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI0/youtube/RXbEqZ3CzIQ.jpg",
+      "sourceTitle": "Charisma TV Anime Streams Main Promotional Video"
+    },
+    {
+      "id": "559455bbb41c2135",
+      "headline": "Light Novel &#039;Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken&#039; Concludes with 8th Volume",
+      "summary": "Author Mayo Momoyo has announced that the fantasy romance light novel series will conclude with its eighth volume, releasing January 7.",
+      "category": "Manga",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75102017?_location=rss",
+      "published": "2026-12-27T16:20:35.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798388376-800a389ecf22d23f346a2165ed218af1.jpeg",
+      "sourceTitle": "Light Novel &#039;Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken&#039; Concludes with 8th Volume"
+    },
+    {
+      "id": "b6c2002bdcc04767",
+      "headline": "&#039;Hataraku Maou-sama!&#039; Author Begins New Light Novel",
+      "summary": "Satoshi Wagahara, creator of The Devil Is a Part-Timer!, is launching a new light novel series illustrated by Mashiro Kta. Kadokawa announced the project on November 5.",
+      "category": "Creator",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75101568?_location=rss",
+      "published": "2026-12-27T13:56:29.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798379627-4b8df78a79171ea3e0ed91f321cf22ac.jpeg",
+      "sourceTitle": "&#039;Hataraku Maou-sama!&#039; Author Begins New Light Novel"
+    },
+    {
+      "id": "03dc72e9eeacdcae",
+      "headline": "Additional Cast for &#039;Spirit Circle&#039; Announced",
+      "summary": "The television adaptation of Satoshi Mizukami's Spirit Circle manga has announced additional cast members. The series premiered with seven consecutive episodes as a three-hour special on Tokyo MX and BS12.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75101386?_location=rss",
+      "published": "2026-12-27T12:21:31.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798374023-095a9971864bdd389ad50ad48d1c5327.jpeg",
+      "sourceTitle": "Additional Cast for &#039;Spirit Circle&#039; Announced"
+    },
+    {
+      "id": "526f0a395cc3940d",
+      "headline": "&#039;Odoru Sennen Kazoku&#039; Reveals Additional Staff, First Promo, Spring 2027 Premiere",
+      "summary": "The anime adaptation of Akira Kazugai's Millennium Family manga will debut in April 2027 across multiple Japanese broadcasters, with additional production staff now announced.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75101074?_location=rss",
+      "published": "2026-12-27T09:27:32.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798363450-d02370340b8f1efa53ad226a4faf3743.jpeg",
+      "sourceTitle": "&#039;Odoru Sennen Kazoku&#039; Reveals Additional Staff, First Promo, Spring 2027 Premiere"
+    },
+    {
+      "id": "bcc0d1c72cadf7df",
+      "headline": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
+      "summary": "The Millennium Family anime project has revealed additional cast and production staff through its first promotional video, with an April 2027 premiere scheduled.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
+      "published": "2026-12-27T09:01:37.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/news.10/245250/mill.jpeg",
+      "sourceTitle": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut"
+    },
+    {
+      "id": "3587adb360b8e595",
+      "headline": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
+      "summary": "Blue Box has been greenlit for a third season, with voice actors Yūsuke Kobayashi and Konomi Kohara joining the cast following their appearances in the second season finale.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
+      "published": "2026-12-27T08:50:02.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAC/youtube/Q3SMtJcp0RA.jpg",
+      "sourceTitle": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members"
+    },
+    {
+      "id": "e19ad5c3b16455ef",
+      "headline": "&#039;Ao no Hako&#039; Season 3 Announced",
+      "summary": "The final episode of Blue Box Season 2 announced a third installment, alongside new cast members and promotional materials featuring voice actors Yuusuke Kobayashi and Konomi Kohara.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75100974?_location=rss",
+      "published": "2026-12-27T08:36:22.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798360461-e49c9304d4dd3b4feaa7f78b961aa5ae.jpeg",
+      "sourceTitle": "&#039;Ao no Hako&#039; Season 3 Announced"
+    },
     {
       "id": "69435f9657c1aa86",
       "headline": "Top Comic Book Artists: #10-7",
@@ -1487,149 +1634,6 @@
       "published": "2026-12-23T18:29:51.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/youtube/NzKObqtSoKs.jpg",
       "sourceTitle": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member"
-    },
-    {
-      "id": "ecbfdc2fd8266910",
-      "headline": "&#039;Kikansha no Mahou wa Tokubetsu desu&#039; Third Season in Production",
-      "summary": "The final episode of A Returner's Magic Should Be Special announced a third season currently in production, alongside a commemorative illustration and announcement video.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75086311?_location=rss",
-      "published": "2026-12-23T18:03:03.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798048866-b73a4312afb3944c70c6aba1302b7128.jpeg",
-      "sourceTitle": "&#039;Kikansha no Mahou wa Tokubetsu desu&#039; Third Season in Production"
-    },
-    {
-      "id": "9d903c062d6c95c4",
-      "headline": "One Piece and Jujutsu Kaisen Director Begs Fans to Stop Using AI to Animate Anime or He'll Quit - Gadget Review",
-      "summary": "A prominent director known for One Piece and Jujutsu Kaisen has expressed concerns about fans using artificial intelligence to animate anime, warning he may leave the industry if the practice continues.",
-      "category": "Industry",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVk9NSWxzak1qVUM1Y0IxT1hVZVliTFJDVjNpN1BmS3hPMF9GMDVHWUxfQXRsd20tcTZGM3hEZlh1bkRtbnU0UnpZMXRQZTRVbkJWZXNWbGRtR3hPVEloYUJZbWRPZGFadU51NUhFV0o1VEQ4UlJiU1FNYm0zMlJ2TW1BVThrNXpWdWplMURScVJraHozMEp5V3R6TFJnRy1TanN2UEV4WTJHdjBuY0xxVTlyTXU3SFNLTXVDVjByamM?oc=5",
-      "published": "2026-12-23T18:01:21.000Z",
-      "image": "",
-      "sourceTitle": "One Piece and Jujutsu Kaisen Director Begs Fans to Stop Using AI to Animate Anime or He'll Quit - Gadget Review"
-    },
-    {
-      "id": "63f7b561246bc2d8",
-      "headline": "Reincarnated as a Sword Anime Gets 3rd Season",
-      "summary": "The anime adaptation of \"Reincarnated as a Sword\" has been greenlit for a third season, with an announcement commercial and new visual released.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "published": "2026-12-23T17:51:19.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/youtube/8iJoFdDer_Y.jpg",
-      "sourceTitle": "Reincarnated as a Sword Anime Gets 3rd Season"
-    },
-    {
-      "id": "6e7e62ec560a7039",
-      "headline": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
-      "summary": "The anime adaptation of \"A Returner's Magic Should Be Special\" has been greenlit for a third season, with an announcement trailer now available.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "published": "2026-12-23T17:18:36.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/youtube/Gh7uSZi5bbE.jpg",
-      "sourceTitle": "A Returner's Magic Should Be Special Anime Gets 3rd Season"
-    },
-    {
-      "id": "bdad7c09c2b2a8aa",
-      "headline": "Father, I Don't Want This Marriage Volumes 5-8 K-Comic Review",
-      "summary": "Anime News Network reviews the final volumes of the K-Comic series, noting a significant narrative twist in the concluding chapters that merits attention.",
-      "category": "Webtoon",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-5-8/.244339",
-      "published": "2026-12-23T16:59:25.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/review.2/244339/father-i-don-t-want-5.png.jpg",
-      "sourceTitle": "Father, I Don't Want This Marriage Volumes 5-8 K-Comic Review"
-    },
-    {
-      "id": "8f3fc900fcd1d9d2",
-      "headline": "ghost – end of night Anime Film's New Video Clip Highlights CG",
-      "summary": "A newly released video for the ghost – end of night film showcases visual elements including starry skies and flowers created through CG techniques by visual programmer Kezzardrix.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "published": "2026-12-23T16:30:10.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/youtube/_8L9O8EJyds.jpg",
-      "sourceTitle": "ghost – end of night Anime Film's New Video Clip Highlights CG"
-    },
-    {
-      "id": "fb4b767e47371ed3",
-      "headline": "&#039;Tensei shitara Ken deshita&#039; Third Season in Production",
-      "summary": "Nikkatsu announced a third season for the Reincarnated as a Sword anime series. C2C will produce the continuation, following the first season's adaptation of the source material.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75084686?_location=rss",
-      "published": "2026-12-23T15:30:02.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798013544-a44a949244f49a00a88e9bdc3c8dfd00.jpeg",
-      "sourceTitle": "&#039;Tensei shitara Ken deshita&#039; Third Season in Production"
-    },
-    {
-      "id": "657e3e4230bf5127",
-      "headline": "One Piece And Jujutsu Kaisen Director Politely Asks People Stop Using AI To Animate Anime, Or He’ll Quit - Kotaku",
-      "summary": "A prominent director known for work on major anime series has expressed concern about artificial intelligence use in animation production, stating he may leave the industry if the practice continues.",
-      "category": "Industry",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDJKT01hRE93T0NmM0Q5c0V3a1Nua1NIVnpxRUFyTWZBSS16clNQeEtqS0pUTWUxR3NOLU5hT1AzQXplSzYwZGNnUGhsODNLalZGRnpSOUZTZER4c3cyVDNOMHJiQmR3QTVRMDBuOXhIR3BYOUp1X2h1YWZRclVBYXdXOERCMTZXOWZvMlJ2T21odG1RUkIzT192Sm1sdlhvdFE?oc=5",
-      "published": "2026-12-23T13:00:03.000Z",
-      "image": "",
-      "sourceTitle": "One Piece And Jujutsu Kaisen Director Politely Asks People Stop Using AI To Animate Anime, Or He’ll Quit - Kotaku"
-    },
-    {
-      "id": "74316e141d227673",
-      "headline": "One Piece Age Rating: Is It OK for Kids? Parents Guide - FuransuJapon",
-      "summary": "A parental guide examines whether the popular manga and anime series is appropriate for younger audiences, addressing content concerns for families.",
-      "category": "Anime",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yd0sweDk4T0FUTzFQcW5XQlFucmFCcUlpVDNSNGlEeEhPQ1ZsWGNpaG1fc3NFSl9DcndDcTBCUlROeFN5R04zczVIeXdUZkhmMEdONllYXzZRcGhrOFE?oc=5",
-      "published": "2026-12-23T11:27:16.000Z",
-      "image": "",
-      "sourceTitle": "One Piece Age Rating: Is It OK for Kids? Parents Guide - FuransuJapon"
-    },
-    {
-      "id": "335bc6c39033f08f",
-      "headline": "Manga &#039;Shikanoko Nokonoko Koshitantan&#039; Ends in Next Chapter",
-      "summary": "The manga adaptation of \"My Deer Friend Nokotan\" will conclude with its 64th chapter, releasing January 20, 2027 on Magazine Pocket.",
-      "category": "Manga",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75084865?_location=rss",
-      "published": "2026-12-23T09:54:52.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798019659-39fe5276ee70080e9b935183af653263.jpeg",
-      "sourceTitle": "Manga &#039;Shikanoko Nokonoko Koshitantan&#039; Ends in Next Chapter"
-    },
-    {
-      "id": "ea7766121e84d20e",
-      "headline": "Police seize replica firearms, cosplay items at Comic Fiesta 2026 - The Sun Malaysia",
-      "summary": "Malaysian authorities confiscated replica firearms and cosplay items during Comic Fiesta 2026, according to reports from local police operations at the event.",
-      "category": "Events",
-      "source": "Malaysia ACG Events",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OSkh5UTZ2ZzJjSXlNbmZwN1RUUnhjTWlWbVlQa2JhY3hidDEtdllXbXlmX1k4dXEzbl9jNzZaT2N1NDJBeFAzQlVpMXFTd1RGeFpFMWVlWXY1WG54X0YtQWY1Q2o2YWFmOTVRX3NQNkVERGhDX3djeW9TU1BhRWM?oc=5",
-      "published": "2026-12-23T05:55:12.000Z",
-      "image": "",
-      "sourceTitle": "Police seize replica firearms, cosplay items at Comic Fiesta 2026 - The Sun Malaysia"
-    },
-    {
-      "id": "7d8271437fcda60b",
-      "headline": "My Bias is Obsessed with Me TV Anime Announced for April 2027 - Crunchyroll",
-      "summary": "Crunchyroll has announced a television anime adaptation of \"My Bias is Obsessed with Me,\" set to premiere in April 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcWR1amROWmkzd3lfOGpRNF9KVUhrdGl3U3dzM0FZTExfM2w4cUFURUdzVWdJZVVZLXpMUDJ4eVVPQzlWeUhpT2xxbDJrTGx6YUxrZXlWVktqY1FfdWU2eG9qYzREdmxDNkJCQkhoaTNpZmpqSHhzLTVTZnhkUTVheTdlTmwyT21jV2RmT0FLN1dCMUxpWGVIb2l0R0c1d0llYXhQc2VLWklxbXZ1?oc=5",
-      "published": "2026-12-22T23:15:00.000Z",
-      "image": "",
-      "sourceTitle": "My Bias is Obsessed with Me TV Anime Announced for April 2027 - Crunchyroll"
-    },
-    {
-      "id": "bd01f5fe336500d4",
-      "headline": "Kuru Hi mo Neko Me~waku TV Anime Announced for Spring 2027 Premiere - Crunchyroll",
-      "summary": "A television anime adaptation of Kuru Hi mo Neko Me~waku has been announced, with Crunchyroll set to distribute the series starting spring 2027.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaWJjalkwVllqRXVvWUtZVllFbW9FMDB5SjJpaGdEQ0QwSjNyVXhuMnRLUnliMUVNdS10YnRIUXdabG1kZlJtT2ZpOGlERms3c0dNcVNmR3JkamZJWnJKSU9Hb3N0WDlOQWtxUVZ0NVUtdDloOUR5a1NZa1o1MUJZamxwVFJVTER0Z3o4Q1cxSl9Ld2d5YUNCR2NaVjk0YnAzSF84RG13?oc=5",
-      "published": "2026-12-23T05:20:00.000Z",
-      "image": "",
-      "sourceTitle": "Kuru Hi mo Neko Me~waku TV Anime Announced for Spring 2027 Premiere - Crunchyroll"
     }
   ]
 }
