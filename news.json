@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-28T23:12:51.553Z",
+  "updated": "2026-12-29T08:00:12.382Z",
   "skipped": [
+    "063ece7e1bf1486b",
+    "546efc0ca8e750e9",
+    "c68dfc5063edb346",
+    "292ff19bbdba70eb",
     "f8e6cb9777b082be",
     "0e00a672132cd9a5",
     "7e51303af5f89896",
@@ -323,6 +327,160 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "8518377cb4e9fcd2",
+      "headline": "Cho Kaguya Meshi!, a Sequel to the Film Cosmic Princess Kaguya!, Gets an Anime; PV With New Voice Lines by Yuko Natsuyos",
+      "summary": "The anime adaptation of Cho Kaguya Meshi!, a sequel to the film Cosmic Princess Kaguya!, has been announced with a promotional video featuring voice performances from Yuko Natsuyoshi, Anna Nagase, and Saori Hayami.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13NjA2Si01eXk1S3JTaW12MXc3NGlVZGREbklnSVg2SHh1cEVJWjhsUkwxWHptRVFFbFFnckV2Mm1EeEZNV3lBOVQ1SWlheS05MWhnMlNNQXY?oc=5",
+      "published": "2026-12-29T06:24:00.000Z",
+      "image": "",
+      "sourceTitle": "Cho Kaguya Meshi!, a Sequel to the Film Cosmic Princess Kaguya!, Gets an Anime; PV With New Voice Lines by Yuko Natsuyoshi, Anna Nagase, and Saori Hayami Released - ABEMA TIMES"
+    },
+    {
+      "id": "d2609e35435842b4",
+      "headline": "Moriarty the Patriot Manga Takes 1-Issue Break",
+      "summary": "Moriarty the Patriot will pause publication for one issue before resuming on February 4.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
+      "published": "2026-12-29T05:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK2/cms/news.7/212945/moriarty.jpg.png.jpg",
+      "sourceTitle": "Moriarty the Patriot Manga Takes 1-Issue Break"
+    },
+    {
+      "id": "f9a456c9b340d8b4",
+      "headline": "Jujutsu Kaisen Season 3 Wins Top Prize at ABEMA’s Japan Anime Trend Awards 2026 - Anime Corner",
+      "summary": "Jujutsu Kaisen Season 3 received the top award at ABEMA's Japan Anime Trend Awards 2026, recognizing its performance among recent anime releases.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTF6b0F6LWFjMGxuY0FiaWR5ZjcxMUREN21lbWoyRmtxQi1GRHYwVFZFdTFEdzc1SUxzT3duLXpOMDBPZzJNNXBnUkNwd0JjWW5TcXpMVmZQcmdSaUdoaXhlZ0lzYjVBNUppQ2pscjAwU0JmOC14TG9Oa1hnYl84VFBaTE93UUlDQ05wQXpnemVPN0VfaHk2VkduLXFxMlcyZHgxYw?oc=5",
+      "published": "2026-12-29T04:54:02.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen Season 3 Wins Top Prize at ABEMA’s Japan Anime Trend Awards 2026 - Anime Corner"
+    },
+    {
+      "id": "98d3dcbc5b6cb103",
+      "headline": "Horror's Most Underrated Slasher Returns After 10 Years in Bloody Sneak Peek at New Sequel",
+      "summary": "A cult horror slasher franchise is continuing with an official sequel scheduled for 2027, featuring a preview of the violent protagonist's return.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/wolf-creek-3-new-teaser-trailer/",
+      "published": "2026-12-29T04:47:52.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/09/wolf-creek-person-running.jpg",
+      "sourceTitle": "Horror's Most Underrated Slasher Returns After 10 Years in Bloody Sneak Peek at New Sequel"
+    },
+    {
+      "id": "d093a3ed1239d66a",
+      "headline": "25 Forgotten DC Characters Who Deserve A Comeback",
+      "summary": "DC Comics has numerous lesser-known heroes beyond its flagship characters who could benefit from renewed attention in contemporary publications.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/forgotten-dc-characters-who-deserve-a-comeback/",
+      "published": "2026-12-29T04:30:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/05/10-forgotten-dc-characters-who-deserve-a-comeback.jpg",
+      "sourceTitle": "25 Forgotten DC Characters Who Deserve A Comeback"
+    },
+    {
+      "id": "e291c9d46deeaa3c",
+      "headline": "The Happiest In The World! Manga Ends in Next Chapter",
+      "summary": "The manga series The Happiest In The World will conclude with its next chapter, following its January 26 debut.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
+      "published": "2026-12-29T04:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gU1/cms/news.10/245308/71f4jdg1e4l.sl1200.jpg",
+      "sourceTitle": "The Happiest In The World! Manga Ends in Next Chapter"
+    },
+    {
+      "id": "99648f02fcfdbc32",
+      "headline": "Heavenly Delusion Manga Enters Final Arc",
+      "summary": "The Heavenly Delusion manga series is progressing toward its conclusion. The serialization will skip one issue before resuming in February 2027.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
+      "published": "2026-12-29T03:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ5/cms/news.10/245189/heavenlydelusion.jpg",
+      "sourceTitle": "Heavenly Delusion Manga Enters Final Arc"
+    },
+    {
+      "id": "59d04a61709e9009",
+      "headline": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
+      "summary": "Sony took down a 103-minute fan-made video that adapted Demon Slayer's final arc, citing copyright infringement.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
+      "published": "2026-12-29T02:29:50.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIH/cms/news.8/227747/kimetsu.jpg",
+      "sourceTitle": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video"
+    },
+    {
+      "id": "ca0a54248f549b74",
+      "headline": "10 Underrated Manga That Are More Well-Written Than Demon Slayer - Comic Book Resources",
+      "summary": "Comic Book Resources highlights a selection of lesser-known manga titles, arguing their narrative quality surpasses the popular shonen series Demon Slayer.",
+      "category": "Manga",
+      "source": "Demon Slayer News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFbFdHT3U5Z1NTODJmc250WTdMbjhFR21XUG1ueVJ2QWZhQUFLX3g0ZWk4bEdGN1RfcjNKRWhfVERWQTZqSkZlTjY5SGNoOEU4M1gyNVk0OUZfS2p4bHdhRmJoMWlTd3N4aE9vd3YxNEllVG5fRHdXMndn?oc=5",
+      "published": "2026-12-29T02:25:00.000Z",
+      "image": "",
+      "sourceTitle": "10 Underrated Manga That Are More Well-Written Than Demon Slayer - Comic Book Resources"
+    },
+    {
+      "id": "6b73a612538c0bed",
+      "headline": "fhána Band to Go on Hiatus After April 2027",
+      "summary": "Popular anime music group fhána will enter hiatus following their final concert scheduled for April 7, 2027.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
+      "published": "2026-12-29T02:06:32.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/news.10/245316/977a869dc452b28944480c39dd1ed380.jpg",
+      "sourceTitle": "fhána Band to Go on Hiatus After April 2027"
+    },
+    {
+      "id": "b6eb9e95ad0fffe8",
+      "headline": "Netflix Locks Down Major Spring 2027 Anime Exclusive With First Look - ComicBook.com",
+      "summary": "Netflix has secured an exclusive anime release for spring 2027, with the streaming platform providing an initial preview of the upcoming series.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3VDSlFoNl9lN3FFYnJEZmhZdUJxd2ptTV9aZzBPTS1OZjJwVng2a1VDeTBDel9NLTEtNnZGZ1pJY0ZHbm54VGRXUTR2My1YaW4yUEVaVVp6TTJsWWlHVUlJUVRoaHEzUmpJQlFhQWJaZV9xXzFRS0Rad01tTmJyVVp3VHBFb29nai05bVo4c0U4WXVFT0pvMzM0RFFCNjc3M0I2Xw?oc=5",
+      "published": "2026-12-29T02:04:09.000Z",
+      "image": "",
+      "sourceTitle": "Netflix Locks Down Major Spring 2027 Anime Exclusive With First Look - ComicBook.com"
+    },
+    {
+      "id": "3b2ec056f8d7fca5",
+      "headline": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
+      "summary": "The manga adaptation of Kimi to Hanabi to Yakusoku has concluded its serialization, which originally began in March.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
+      "published": "2026-12-29T02:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gUC/cms/news.10/245184/71yu5yr003l.sl1000.jpg",
+      "sourceTitle": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends"
+    },
+    {
+      "id": "6b8782caa37634ff",
+      "headline": "Comments | #257 | Dandadan - Yukinobu Tatsu - MANGA Plus by SHUEISHA",
+      "summary": "The latest chapter of Dandadan by Yukinobu Tatsu is now available on MANGA Plus, with reader comments featured for the installment.",
+      "category": "Manga",
+      "source": "Manga Plus News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96VkdxQWRKbm9paXVobGFuVU1US1B4MEV3NjdLWmxBeHdoWEFLTTcwSXFEN1Z1NXROcXBNZkZrNVZoOUxXSXVKckhYM1pRYjhjTmxBNE5tNHZUQXVxcWc?oc=5",
+      "published": "2026-12-27T22:02:08.000Z",
+      "image": "",
+      "sourceTitle": "Comments | #257 | Dandadan - Yukinobu Tatsu - MANGA Plus by SHUEISHA"
+    },
+    {
+      "id": "e17c3ef805d4c5a9",
+      "headline": "Sony takes down a 103-minute AI-generated ‘Kimetsu no Yaiba’ fan film adapting the manga’s ending - Diario AS",
+      "summary": "Sony removed a 103-minute film created using artificial intelligence that adapted the manga's conclusion as a fan work.",
+      "category": "Industry",
+      "source": "Demon Slayer News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS01tUkt6Q1JXVk5sQlFYaW9lUnNMMENLS0hTQmZVRmtZY2RBTnMyMHVqNWMxRlJPTjNYTG8wV192NGxmSW9jVk55VDk4V1RlZU94VnBkUjgwRWhrQUpDbVFWdXlvdzdXemlFLUJLclB0Q0NjeDE5WS0waHFGVnRQbFhJbUY3YjJzallvWFVXQ2xIV3RqanBDaDNRNjF6aWxOTzRKYkllV1QwMFVXNWpYSHFmUnUtNjZVZndGblc0NzI1b2FDamlvYXpIeUFwNVQ4T0JERXR3WdIB6wFBVV95cUxOMk5kSU9kWWdXM0x3NEZNUW51TWZIcVNyWFBNX1A3QlNxbjE3UnhlQWRwNE5MM1IxQzNkZ1ByZGl6Q1Rkd2JEcHUxa2NFODJsaGlEZE5kWkFsVFg4b09kZUJ4SFJ2U1V4elBxVmtGUTloZmpvSTUtbG45ZkN6Tm9sbExCLTIzMF8tUkxBUk1EdU83WUV4VmhRaVp2NmI3UjM2U0NHc2hMb3BBc3FfcGlhLVEwN1ZUWXEzMjMyazBVX1FCNGNZT2VYYjNmWjRheWZ3RkFzOWlsakI1SnZCb2JSNEpyOXk3aTE2N1FZ?oc=5",
+      "published": "2026-12-26T08:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Sony takes down a 103-minute AI-generated ‘Kimetsu no Yaiba’ fan film adapting the manga’s ending - Diario AS"
+    },
     {
       "id": "08023e5e1f5f9b88",
       "headline": "Vampire Hunter D's Fan-Favorite Story Officially Sets Brand-New Release Date",
@@ -1488,160 +1646,6 @@
       "published": "2026-12-25T15:53:00.000Z",
       "image": "",
       "sourceTitle": "Firefly Wedding Season 2 Anime Announced for 2027 - Crunchyroll"
-    },
-    {
-      "id": "6586013729321e12",
-      "headline": "&#039;Hotaru no Yomeiri&#039; Season 2 Announced for 2027",
-      "summary": "The final episode of Hotaru no Yomeiri announced a second season currently in production, set for 2027. The official website confirmed returning cast and staff alongside promotional materials.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75094328?_location=rss",
-      "published": "2026-12-25T15:30:34.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798212462-f2469a90028635e33f48aaaf7a542187.jpeg",
-      "sourceTitle": "&#039;Hotaru no Yomeiri&#039; Season 2 Announced for 2027"
-    },
-    {
-      "id": "a049535f9ec35414",
-      "headline": "Are We Getting a New Jujutsu Kaisen One-Shot? Jujutsu Kaisen Exhibition Interview - Anime Explained - Howl.link",
-      "summary": "A Jujutsu Kaisen exhibition interview explores the possibility of upcoming original content, potentially including a new standalone story for the popular franchise.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VendYSWV1WXY4UGQ0RmFnNkRISGVGNjhFSmdUejNIMnFUU2hVYTZfbGxTN2RyVklOeGxn?oc=5",
-      "published": "2026-12-25T12:20:26.000Z",
-      "image": "",
-      "sourceTitle": "Are We Getting a New Jujutsu Kaisen One-Shot? Jujutsu Kaisen Exhibition Interview - Anime Explained - Howl.link"
-    },
-    {
-      "id": "a4b7821f62da9d8e",
-      "headline": "Light Novel &#039;Shibou Yuugi de Meshi wo Kuu.&#039; Concludes with 11th Volume",
-      "summary": "Author Yuushi Ukai's action suspense light novel series concludes its main story with the 11th volume. The series launched under MF Bunko J imprint in November 2022.",
-      "category": "Manga",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75093902?_location=rss",
-      "published": "2026-12-25T12:12:17.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg",
-      "sourceTitle": "Light Novel &#039;Shibou Yuugi de Meshi wo Kuu.&#039; Concludes with 11th Volume"
-    },
-    {
-      "id": "87769592b7fa46f0",
-      "headline": "Jujutsu Kaisen Season 4 Release Date: October 2027 in Japan - Digital Boom",
-      "summary": "Jujutsu Kaisen will premiere its fourth season in October 2027 in Japan, according to recent announcements from the anime's production team.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QMVFGalJ3Q0oyNDM5NXZyalJzbUpMejBYV3ZGTERhaFRYeGpWWmx0MGxoSEdwZnhhb0VXYzFSQXEyeHJGSURYQ2dLOG40RFRoZ1NZSGd1elltVVQydnd4S2pES1Vabm03?oc=5",
-      "published": "2026-12-25T11:30:16.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Season 4 Release Date: October 2027 in Japan - Digital Boom"
-    },
-    {
-      "id": "4a89e8ed8e3966b1",
-      "headline": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
-      "summary": "The official website for the television anime adaptation of Rui Takatō's manga has released a video preview featuring the show's theme song.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
-      "published": "2026-12-25T06:50:11.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/plPW5GA1HOQ.jpg",
-      "sourceTitle": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song"
-    },
-    {
-      "id": "d67c5b455e52acb6",
-      "headline": "One Piece chapter 1203 release date and time, where to read, and more - AOL.com",
-      "summary": "The upcoming release of One Piece chapter 1203 includes information on publication timing and where readers can access the new installment.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRlk0dWwtbElyNXdiSkI0S1d4NDdBNF9odkd4bnZaUU1lSUQzTW9HcFNCMm9RaXY2V1JtTzRNdlFWNDBWUGVlSDJHYUNubF83cWFwb0tYWlZOTmNXY3VhZDJuSkVMVXV3TlJVYzZER0YxYUxoaFAxM0Q1djZHNk0?oc=5",
-      "published": "2026-12-25T05:56:00.000Z",
-      "image": "",
-      "sourceTitle": "One Piece chapter 1203 release date and time, where to read, and more - AOL.com"
-    },
-    {
-      "id": "579855d3336392a4",
-      "headline": "Manga &#039;Ninja to Koroshiya no Futarigurashi&#039; Concludes Serialization",
-      "summary": "The monthly serialization of \"A Ninja and an Assassin Under One Roof\" by Hundred Burger has concluded after more than six years, with its final chapter appearing in Comic Dengeki Daioh \"g\" magazine's February 2027 issue.",
-      "category": "Manga",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75093239?_location=rss",
-      "published": "2026-12-25T05:34:23.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg",
-      "sourceTitle": "Manga &#039;Ninja to Koroshiya no Futarigurashi&#039; Concludes Serialization"
-    },
-    {
-      "id": "adefdd6c58aa1c1a",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part I",
-      "summary": "Anime News Network shares holiday greetings from creators and franchises across the anime industry, including series such as Bleach, Solo Leveling, and Persona.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207",
-      "published": "2026-12-25T05:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK7/cms/interest.3/245207/medalist-christmas-2026.jpg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part I"
-    },
-    {
-      "id": "29ed37c9c56d5b2e",
-      "headline": "10 Best Anime Christmas Episodes of All Time",
-      "summary": "Comic Book Resources highlights notable anime series with festive episodes worth viewing during the holiday season, including titles like Gintama.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/best-anime-christmas-episodes-all-time-list/",
-      "published": "2026-12-25T04:45:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/gintama-christmas-banner-1.jpg",
-      "sourceTitle": "10 Best Anime Christmas Episodes of All Time"
-    },
-    {
-      "id": "cb68b7c703cdb1ad",
-      "headline": "Molly Ringwald Weighs In on the Yellowjackets Supernatural vs. Psychological Debate",
-      "summary": "Molly Ringwald discusses the ongoing debate about whether Yellowjackets' supernatural or psychological elements drive the show's narrative in Season 4.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/yellowjackets-season-4-molly-ringwald-wilderness-theory/",
-      "published": "2026-12-25T04:39:09.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/yellowjackets-season-3-episode-8-a-normal-boring-life-1.jpeg",
-      "sourceTitle": "Molly Ringwald Weighs In on the Yellowjackets Supernatural vs. Psychological Debate"
-    },
-    {
-      "id": "fbcc10b101adbf0d",
-      "headline": "10 Years Later, Dominic Cooper Reflects On How Preacher Inspired The Boys",
-      "summary": "Actor Dominic Cooper reflects on his experience portraying Jesse Custer across four seasons of AMC's Preacher adaptation, and discusses a potential prequel concept centered on Annville, Texas.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/preacher-the-boys-dominic-cooper-prequel-interview/",
-      "published": "2026-12-25T04:30:31.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/02/dominic-cooper-on-preacher.jpg",
-      "sourceTitle": "10 Years Later, Dominic Cooper Reflects On How Preacher Inspired The Boys"
-    },
-    {
-      "id": "e93493156e21e29f",
-      "headline": "8 Years Ago, This Dan Didio Quote Missed The Point About Nigthwing's Role In DC Comics",
-      "summary": "A former DC Comics publisher's past comments about Nightwing demonstrated a misunderstanding of what makes the character compelling to audiences.",
-      "category": "Industry",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/dan-didio-quote-missed-the-point-about-nigthwing-in-dc-comics/",
-      "published": "2026-12-25T04:30:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/nightwing-freefall.jpg",
-      "sourceTitle": "8 Years Ago, This Dan Didio Quote Missed The Point About Nigthwing's Role In DC Comics"
-    },
-    {
-      "id": "ab190c4a1197e74b",
-      "headline": "Promise Me the Spotlight Anime Streams 1st Promo Video",
-      "summary": "Team TillDawn's upcoming anime has released its first promotional video, featuring voice actors Haruna Mikawa, Taihi Kimura, Mai Kanno, and Yukari Anzai.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
-      "published": "2026-12-25T03:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY6/cms/news.10/243469/spotkv.jpg",
-      "sourceTitle": "Promise Me the Spotlight Anime Streams 1st Promo Video"
-    },
-    {
-      "id": "5b0db29b99acb4bd",
-      "headline": "Chainsaw Man Beats JJK and One Piece for Most-Read Manga Chapter of 2026 - Comic Book Resources",
-      "summary": "Chainsaw Man surpassed Jujutsu Kaisen and One Piece to become the most-read manga chapter in 2026, according to recent rankings.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tcmRyMVJ1VkE0LWV5dVRDNnp3RmwycnY2Smh0VkM5N0ZUak1MOFkzUzQxeE9IXzh2U3U0aVlrRHJIWHBEa3BEcUlPTTVobU9saS1rOE5PVnN0QkJQcWw4U0lmVUNNazdDYVplTllzbHlwWHFFaGdnUmt5QlJHdw?oc=5",
-      "published": "2026-12-25T01:25:00.000Z",
-      "image": "",
-      "sourceTitle": "Chainsaw Man Beats JJK and One Piece for Most-Read Manga Chapter of 2026 - Comic Book Resources"
     }
   ]
 }
