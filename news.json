@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-29T08:00:12.382Z",
+  "updated": "2026-12-29T20:38:46.585Z",
   "skipped": [
+    "6630d54d114709f0",
+    "eb87254370fe3c55",
+    "9115cef7f3484365",
     "063ece7e1bf1486b",
     "546efc0ca8e750e9",
     "c68dfc5063edb346",
@@ -327,6 +330,204 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "b3be4dee18257b9d",
+      "headline": "Elden Ring Movie Cast Watched Alex Garland Play the Game: “I’ll Stick to Mario Kart”",
+      "summary": "Director Alex Garland demonstrated the video game to cast members including Cailee Spaeny during preparatory dinners for the upcoming film adaptation.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/elden-ring-movie-cast-watched-director-play/",
+      "published": "2026-12-29T20:33:37.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/elden-ring-godfrey.jpg",
+      "sourceTitle": "Elden Ring Movie Cast Watched Alex Garland Play the Game: “I’ll Stick to Mario Kart”"
+    },
+    {
+      "id": "667504b080a5274f",
+      "headline": "Studio Ghibli Gives My Neighbor Totoro an Adorable New Release for Under $3",
+      "summary": "Studio Ghibli has released new acorn-themed canisters inspired by My Neighbor Totoro, priced under $3 each, offering affordable merchandise for fans of the beloved film.",
+      "category": "Other",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/studio-ghibli-my-neighbor-totoro-acorn-container-new-release/",
+      "published": "2026-12-29T20:20:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/05/mei-scratching-totoro-s-nose-in-my-neighbor-totoro-1.jpg",
+      "sourceTitle": "Studio Ghibli Gives My Neighbor Totoro an Adorable New Release for Under $3"
+    },
+    {
+      "id": "9b246f1640386221",
+      "headline": "Top Comic Book Artists: #6-4",
+      "summary": "Comic Book Resources continues its countdown of the greatest comic book artists ever, revealing positions six through four in the ongoing rankings.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/top-comic-book-artists-6-4-2026/",
+      "published": "2026-12-29T20:00:24.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/alex-ross-x-men-jim-lee-header-54a0340bcaa9184846aa551d1263b236.jpg",
+      "sourceTitle": "Top Comic Book Artists: #6-4"
+    },
+    {
+      "id": "e0b111680c2b49c1",
+      "headline": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
+      "summary": "Ryōma Kitada has launched a new manga following a boy striving for coolness alongside his attractive older neighbor.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
+      "published": "2026-12-29T20:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA8/cms/news.10/245294/yuasan.jpg",
+      "sourceTitle": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga"
+    },
+    {
+      "id": "16c700a567209ba1",
+      "headline": "Psyren ‒ Episode 10",
+      "summary": "The Psyren anime adaptation has drawn criticism for failing to demonstrate that anime is a superior medium compared to its source manga material.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
+      "published": "2026-12-29T19:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/245335/psyren-1-1.png.jpg",
+      "sourceTitle": "Psyren ‒ Episode 10"
+    },
+    {
+      "id": "1bf6eb2d908d070a",
+      "headline": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
+      "summary": "Hideyoshico is launching a new otherworld fantasy BL manga series, set to debut February 25.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+      "published": "2026-12-29T19:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245313/hahntfbbuaaucs7.jpg",
+      "sourceTitle": "Hideyoshico Launches New Seventh Sense Fantasy Manga"
+    },
+    {
+      "id": "4a6d4395e9fe760e",
+      "headline": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+      "summary": "Manga artist Mihona Fujii has launched a new romantic comedy manga titled Pappara-legal!, which debuted on January 28.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+      "published": "2026-12-29T18:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/245314/hamswlibmaa7tof.jpg",
+      "sourceTitle": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga"
+    },
+    {
+      "id": "9416f0850e0fe669",
+      "headline": "&#039;Mou Ippon!&#039; Creator Begins New Manga &#039;Hoshikuzu Cross&#039; in January 2027",
+      "summary": "Yuu Muraoka, creator of the sports manga Mou Ippon!, will debut a new series called Hoshikuzu Cross on MangaONE starting January 10, 2027, with biweekly releases.",
+      "category": "Creator",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75109594?_location=rss",
+      "published": "2026-12-29T17:17:04.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798564587-68736e8849a51819fe19a8764a0dde41.jpeg",
+      "sourceTitle": "&#039;Mou Ippon!&#039; Creator Begins New Manga &#039;Hoshikuzu Cross&#039; in January 2027"
+    },
+    {
+      "id": "1e861693109eebd2",
+      "headline": "Witch and Mercenary Volumes 5-6 Light Novel Review",
+      "summary": "The light novel series follows a witch and mercenary navigating the Unknown Continent, where they face separation and test their partnership's strength in forthcoming challenges.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
+      "published": "2026-12-29T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g40/cms/review.2/244382/witchandmercenaryvol5.jpg",
+      "sourceTitle": "Witch and Mercenary Volumes 5-6 Light Novel Review"
+    },
+    {
+      "id": "fa2d80c7f1711c47",
+      "headline": "Gintama: Smartphone Battle Chronicle Game Ends Service on February 24",
+      "summary": "The Gintama: Smartphone Battle Chronicle mobile game will shut down on February 24, less than three weeks after its launch earlier this year.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/gintama-smartphone-battle-chronicle-game-ends-service-on-february-24/.245320",
+      "published": "2026-12-29T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gT3/cms/news.10/245320/gintamagame.png.jpg",
+      "sourceTitle": "Gintama: Smartphone Battle Chronicle Game Ends Service on February 24"
+    },
+    {
+      "id": "013afa8b535e0e8f",
+      "headline": "One Piece Chapter 1203 Spoilers & Manga Plot Leaks - Yahoo",
+      "summary": "Spoilers and plot details have surfaced regarding the latest installment of the long-running manga series One Piece, with leaks circulating online ahead of the official release.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWTc4N09iYVd5SDEyUlBDWEdPSkRIUU5HdF9SWlVTcXk3WlBqNVl2QUg3Yi1pVDFMeFVzWDhkWVYtWjBpaEZJSHZsRHp3ZmVuODNQdHFyM1FkSHo3clpVMXBYR3Z3RGhLZjNhS3lHQWJ6WklyNVM4clM2cDdBeW1aZFNjT1ZnbnIta21LQklFUU9YUFhPQXdkU3Rn?oc=5",
+      "published": "2026-12-29T15:12:42.000Z",
+      "image": "",
+      "sourceTitle": "One Piece Chapter 1203 Spoilers & Manga Plot Leaks - Yahoo"
+    },
+    {
+      "id": "f1378d10fec6aa01",
+      "headline": "Anime India Bangalore 2027 Adds Singer Shuhei Kita as Guest - TechnoSports Media Group",
+      "summary": "Anime India Bangalore 2027 has announced singer Shuhei Kita as a guest for the upcoming convention.",
+      "category": "Events",
+      "source": "Convention Schedule",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CNWRkQV83T1E4UFRhUlFPX0FJUE8ybWhXTjlNbzZQcFdXTHhwLXNxbUtzYTh4TkZuYkZrNm4wQVdkaWtJVEZnZ0o0c0xBR05LMmpZYUxobjNTN2IwcmRTaVlZcHRUQnVBVE8yMVlma1pYZ050dnJxRklNRlJnQQ?oc=5",
+      "published": "2026-12-29T14:57:20.000Z",
+      "image": "",
+      "sourceTitle": "Anime India Bangalore 2027 Adds Singer Shuhei Kita as Guest - TechnoSports Media Group"
+    },
+    {
+      "id": "76aa9410040b628e",
+      "headline": "&#039;Kyouran Reijou Nia Liston&#039; Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
+      "summary": "The official website for the anime adaptation of Umikaze Minamino's light novel has revealed supporting cast members, opening and closing theme songs, and a third promotional video for the second season.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75108513?_location=rss",
+      "published": "2026-12-29T09:44:34.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798537430-dc90daf92b1f4016312c92508e6b5b88.jpeg",
+      "sourceTitle": "&#039;Kyouran Reijou Nia Liston&#039; Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour"
+    },
+    {
+      "id": "b996566b9ece3703",
+      "headline": "The Case Study of Vanitas Season 2 & Season 3 Status - FuransuJapon",
+      "summary": "A report examines the current status of Vanitas' continuation beyond its first season, analyzing prospects for future installments of the anime adaptation.",
+      "category": "Anime",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IMVlrYUs2Wlk1NHRpYWhMZ1VQYUYzeVVVUHBOOENOdGM4azF4SDRzZ2Z3eUFiYWI4emN6d0FneWQ3SGZHMEN3VmtleGprQksyQnN4Q25Yc2JmVVI1VXJRN2ptOXI0c18yS3Rr?oc=5",
+      "published": "2026-12-29T09:26:37.000Z",
+      "image": "",
+      "sourceTitle": "The Case Study of Vanitas Season 2 & Season 3 Status - FuransuJapon"
+    },
+    {
+      "id": "6b8996f4099f0b9e",
+      "headline": "Sony cracks down on viral AI-generated ‘Demon Slayer’ fan movie - The Japan Times",
+      "summary": "Sony has taken action against a viral artificial intelligence-generated fan film based on the popular anime and manga series. The company moved to remove the unauthorized content from circulation.",
+      "category": "Industry",
+      "source": "Demon Slayer News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUtqSHJVSHBJRzJCT0UwMXVGTDJIdXRRcllIcWI2ODZlZVM0czZGd21GNVpBeXM0MHQydWtXbFoyU1d2VDFCQzZMTDAyeFNNTlozUFlBUUg2MXpCSTQ1Z0RSZlJKT050RktBR2ZkOUphRkszcHdVZTl2YlZ3SkNuVFBwOEpLX2V0bXFaeng0dWFGZVcwVktMN3ZR?oc=5",
+      "published": "2026-12-29T07:27:03.000Z",
+      "image": "",
+      "sourceTitle": "Sony cracks down on viral AI-generated ‘Demon Slayer’ fan movie - The Japan Times"
+    },
+    {
+      "id": "fb894a0397a1658d",
+      "headline": "Is the Jujutsu Kaisen Complete Manga Box Set Worth It? - thornberrymedia.com",
+      "summary": "A piece examines whether collectors should invest in the complete manga collection for the popular series Jujutsu Kaisen.",
+      "category": "Manga",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmWFkxVGFIbEdRWjdaVEFSU09ibVplREEyQkhDNF9IYmpDc2k4UEVmSW5Tb05EclJTbk9Ha2xWRV93UGhHVER3LTNTOVdoTU1yQ19kSzlwMUNQY3J6Q19yLWp6OVk5c1NoNHk5UWUyMC1GXzA?oc=5",
+      "published": "2026-12-29T03:12:36.000Z",
+      "image": "",
+      "sourceTitle": "Is the Jujutsu Kaisen Complete Manga Box Set Worth It? - thornberrymedia.com"
+    },
+    {
+      "id": "11818302a8e33627",
+      "headline": "Chainsaw Man Beats Jjk and One Piece for Most-Read Manga Chapter of 2026 - IMDb",
+      "summary": "Chainsaw Man has surpassed Jujutsu Kaisen and One Piece to become the most-read manga chapter in 2026, according to IMDb rankings.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hMDdrTm01V1o5REtKQ2dNX2NCTXBsekFQS2V5N3ZkeTVCSWpoZi1OV2RURDY3Mi02RFoxeFlQdW1jeWNMRm5rZ050dzI2dzFnMFg5R1h3dW1vVU9TVW1xSnlZS3UtUmM?oc=5",
+      "published": "2026-12-28T02:19:46.000Z",
+      "image": "",
+      "sourceTitle": "Chainsaw Man Beats Jjk and One Piece for Most-Read Manga Chapter of 2026 - IMDb"
+    },
+    {
+      "id": "509b34add8fa4c56",
+      "headline": "11 Best Manga and Manhwa Like Solo Leveling to Read Next - FuransuJapon",
+      "summary": "A roundup article highlights eleven manga and manhwa titles recommended for fans seeking stories similar to the popular series Solo Leveling.",
+      "category": "Webtoon",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4S1J0YkdoRTlVV0dBdzQwWmFOcTBQUmEwM2M1Tm5aT05Mc2F0d1BsZ0hLOERReS11YWxtUWluQ0k0UkZJck5WeVRlSFJkQ1RhU3Q5d0oxcTBReFM4cVUzRDYzVQ?oc=5",
+      "published": "2026-12-27T10:20:00.000Z",
+      "image": "",
+      "sourceTitle": "11 Best Manga and Manhwa Like Solo Leveling to Read Next - FuransuJapon"
+    },
     {
       "id": "8518377cb4e9fcd2",
       "headline": "Cho Kaguya Meshi!, a Sequel to the Film Cosmic Princess Kaguya!, Gets an Anime; PV With New Voice Lines by Yuko Natsuyos",
@@ -1448,204 +1649,6 @@
       "published": "2026-12-26T12:50:18.000Z",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798289286-9720fe9978d04ed8c1afc2dc520c076b.jpeg",
       "sourceTitle": "&#039;Kidou Senshi Gundam RG: XARX-ZERO&#039; Reveals Additional Cast, Second Promo"
-    },
-    {
-      "id": "b2b5e228eb24ca46",
-      "headline": "10 Best Fights in Anime History, Ranked",
-      "summary": "Comic Book Resources ranks the ten greatest anime battles of all time, highlighting standout combat sequences from the medium's history.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/10-best-fights-in-anime-history-ranked/",
-      "published": "2026-12-26T04:45:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/sasuke-using-chidori-and-naruto-weilding-rasengan-against-each-other-1.jpg",
-      "sourceTitle": "10 Best Fights in Anime History, Ranked"
-    },
-    {
-      "id": "874097087de9a36e",
-      "headline": "A Very Peanuts Christmas Master List",
-      "summary": "Comic Book Resources compiled a comprehensive collection of classic Peanuts holiday comic strip stories featured throughout the year.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/a-very-peanuts-christmas-master-list/",
-      "published": "2026-12-26T04:32:14.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/peanuts-christmas.jpg",
-      "sourceTitle": "A Very Peanuts Christmas Master List"
-    },
-    {
-      "id": "48ce1ecef52ecb96",
-      "headline": "Malice, Sue Storm's Alter Ego in Fantastic Four, Explained",
-      "summary": "Sue Storm's dark persona, Malice, represents the evil side of the Fantastic Four character and has been a recurring element throughout the team's storyline.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/fantastic-four-sue-storm-malice-explained/",
-      "published": "2026-12-26T04:30:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-malice.avif",
-      "sourceTitle": "Malice, Sue Storm's Alter Ego in Fantastic Four, Explained"
-    },
-    {
-      "id": "2cb2de3db80d6318",
-      "headline": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
-      "summary": "Seven Seas Entertainment has acquired licensing rights to a romantic comedy manga series alongside 17 additional titles. The first volume is scheduled for release in November 2027.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
-      "published": "2026-12-25T21:55:34.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/cms/news.10/244636/big-rabbit-m1-coverfront-jpn.jpg",
-      "sourceTitle": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles"
-    },
-    {
-      "id": "193f8e2d0a218b1b",
-      "headline": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
-      "summary": "A new ending theme video has been released for the anime adaptation of \"I Lost My Adventurer's License,\" which is set to premiere on January 7.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "published": "2026-12-25T16:03:48.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/youtube/5xzdGQ6bbxU.jpg",
-      "sourceTitle": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song"
-    },
-    {
-      "id": "2d7607735bce18db",
-      "headline": "Firefly Wedding Anime Gets 2nd Season in 2027",
-      "summary": "The romantic anime series Firefly Wedding is set to return for a second installment in 2027, with director Takahiro Kamei confirmed to helm the continuation.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "published": "2026-12-25T15:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/youtube/9VWwlGPIj2U.jpg",
-      "sourceTitle": "Firefly Wedding Anime Gets 2nd Season in 2027"
-    },
-    {
-      "id": "978e797a2c0a879a",
-      "headline": "The Most Anticipated Anime of Winter 2027",
-      "summary": "Director Sōta Ueno is helming an adaptation of the classic shojo series Dengeki Daisy, while Noitamina adds the visually striking Bless to its winter 2027 lineup.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/seasonal/2027/winter/.244126",
-      "published": "2026-12-25T14:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG4/cms/seasonal/244126/hirayasumi.jpg",
-      "sourceTitle": "The Most Anticipated Anime of Winter 2027"
-    },
-    {
-      "id": "1bc37389902051e1",
-      "headline": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
-      "summary": "The anime adaptation of Otherworldly Munchkin has cast Ruriko Aoki and Makoto Furukawa in roles including an elf ranger and human cleric.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "published": "2026-12-24T09:11:14.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOL/cms/news.10/245186/selena.jpg",
-      "sourceTitle": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa"
-    },
-    {
-      "id": "695e82fa031bd3f3",
-      "headline": "Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel",
-      "summary": "Manga artist Hana Hasumi has launched a new manga adaptation based on Takako Midori's novel series, debuting this week.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142",
-      "published": "2026-12-24T03:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO0/cms/news.10/245142/roze.png.jpg",
-      "sourceTitle": "Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel"
-    },
-    {
-      "id": "5ebdf74c6cddf042",
-      "headline": "It's Officially The End of An Era For Critical Role's Vox Machina",
-      "summary": "An upcoming comic series based on Critical Role's Vox Machina marks a significant turning point for the franchise adaptation.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/critical-role-vox-machina-origins-v-release-date-confirmed/",
-      "published": "2026-12-25T19:00:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/critical-role-vox-machina-origins-cover-header.avif",
-      "sourceTitle": "It's Officially The End of An Era For Critical Role's Vox Machina"
-    },
-    {
-      "id": "3e4f2a9192d82a6b",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part V",
-      "summary": "Anime News Network compiles festive greetings from across the anime industry, featuring works and studios including Makoto Shinkai, Precure, and Mappa among others.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-v/.245228",
-      "published": "2026-12-25T19:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/herald/204214/hat8oshbwaam9sc.jpeg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part V"
-    },
-    {
-      "id": "9fb84e54e29bd5d5",
-      "headline": "Evangelion Brings Back Misato in New Official Trailer Ahead of January 13 Release",
-      "summary": "A new collaboration featuring the classic anime series Neon Genesis Evangelion launches January 13, bringing back the character Misato alongside an unexpected crossover.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/evangelion-sonic-racing-crossworlds-sega-update/",
-      "published": "2026-12-25T18:20:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/5868521.jpg",
-      "sourceTitle": "Evangelion Brings Back Misato in New Official Trailer Ahead of January 13 Release"
-    },
-    {
-      "id": "545b80061e2053f3",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part IV",
-      "summary": "Popular anime and manga series including Re:ZERO, Dr. Stone, and Rascal Does Not Dream of Bunny Girl Senpai shared holiday greetings with fans worldwide.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227",
-      "published": "2026-12-25T18:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHB/cms/interest.3/245227/project-sekai-christmas-2026.jpg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part IV"
-    },
-    {
-      "id": "68fdc163e8578bc9",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part III",
-      "summary": "Anime News Network compiles festive greetings from popular anime franchises and industry figures, including shows like Oshi no Ko and Detective Conan, plus voice actors and musicians.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iii/.245225",
-      "published": "2026-12-25T17:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEE/youtube/sxPaZwrO5Ks.jpg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part III"
-    },
-    {
-      "id": "4dd38049fdf57a9d",
-      "headline": "Shiranui Anime Movie Review",
-      "summary": "The Shiranui film confronts difficult themes related to family dysfunction and emotional trauma, presenting a challenging viewing experience.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218",
-      "published": "2026-12-25T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNO/cms/review.2/244218/shiranui-promo.jpg",
-      "sourceTitle": "Shiranui Anime Movie Review"
-    },
-    {
-      "id": "a1e999557c07a375",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part II",
-      "summary": "Anime studios and creators shared holiday greetings featuring popular series including Frieren, My Hero Academia, and Pokémon alongside other franchises and artists.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-ii/.245224",
-      "published": "2026-12-25T16:45:29.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/herald/204211/harcntexmaals8w.jpeg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part II"
-    },
-    {
-      "id": "57fa185b4bca634d",
-      "headline": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
-      "summary": "The official YouTube channel for the A Certain Magical Index franchise has released a promotional teaser video announcing the title for the upcoming fourth season of A Certain Scientific Railgun.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
-      "published": "2026-12-25T16:22:03.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJG/herald/204210/railf.png.jpg",
-      "sourceTitle": "A Certain Scientific Railgun Season 4's New Teaser Announces Title"
-    },
-    {
-      "id": "367fde61026f5d29",
-      "headline": "Firefly Wedding Season 2 Anime Announced for 2027 - Crunchyroll",
-      "summary": "Crunchyroll has announced a second season of the Firefly Wedding anime, with production scheduled for 2027.",
-      "category": "Anime",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemg3TUs2elI3RUlzNWtfOTFkRG9RRTJvNm5UbzVCcmZOc25SelVvaFA3blJuY1hzblNvZWpjMkNzU1pPc0VqWVRnc001alFGMGRzYnUwa3ZHajJad21Gdkl0eDZfdW1Pc2VsRk55VWExaktQcmd2TDhiazAxR0J4SzFYZU1XcEx3cjNuMU04TjJGYTNQM19DcTdmXzBDNHFFZXc?oc=5",
-      "published": "2026-12-25T15:53:00.000Z",
-      "image": "",
-      "sourceTitle": "Firefly Wedding Season 2 Anime Announced for 2027 - Crunchyroll"
     }
   ]
 }
