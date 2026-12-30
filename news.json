@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-30T07:46:40.080Z",
+  "updated": "2026-12-30T23:41:18.998Z",
   "skipped": [
+    "c4aed2804ea80b10",
+    "889801ea112f969d",
+    "fbe825365c2967f7",
     "28c6a9f89d952fd6",
     "53d849dfc9df0811",
     "7854c1da86109f5b",
@@ -335,6 +338,193 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "08edc4cb11745179",
+      "headline": "Gundam Officially Confirms the End of an Era After Nearly 9 Years",
+      "summary": "A major Gundam chapter concludes in Spring 2027 after nearly nine years, though Bandai Namco plans to offer continued support for the franchise's devoted fanbase.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/gundam-battle-operation-2-end-of-service-spring-2027/",
+      "published": "2026-12-30T23:35:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/gundam-char-s-counterattack-sazabi-attacks-nu-gundam.jpg",
+      "sourceTitle": "Gundam Officially Confirms the End of an Era After Nearly 9 Years"
+    },
+    {
+      "id": "341d38016d300952",
+      "headline": "10 Anime Ranked to Find the Greatest of All Time",
+      "summary": "A ranking piece examines top-tier anime series to determine which stands above the rest in the medium's landscape.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/anime-ranked-greatest-of-all-time/",
+      "published": "2026-12-30T23:15:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2019/11/08-Cast-from-Mobile-Suit-Gundam-0079.jpg",
+      "sourceTitle": "10 Anime Ranked to Find the Greatest of All Time"
+    },
+    {
+      "id": "d92a8723bf613d55",
+      "headline": "Top Comic Book Writers: #3-1",
+      "summary": "Comic Book Resources reveals the final three entries in a reader-voted ranking of the greatest comic book writers throughout history.",
+      "category": "Creator",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/top-comic-book-writers-3-1-2026/",
+      "published": "2026-12-30T23:00:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/08/wolverine-x-cross-header.jpg",
+      "sourceTitle": "Top Comic Book Writers: #3-1"
+    },
+    {
+      "id": "204c319f6051d9d7",
+      "headline": "North American Anime, Manga Releases, December 27-January 2",
+      "summary": "Several manga titles are arriving in North America during the final week of December and first week of January, including A Couple Drifting in the Wind and Ichi the Killer.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
+      "published": "2026-12-30T22:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/herald/204326/couple-drifitng-in-the-wind.jpg",
+      "sourceTitle": "North American Anime, Manga Releases, December 27-January 2"
+    },
+    {
+      "id": "3c4d71e6f16e10c8",
+      "headline": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
+      "summary": "Kazuki Amamiya's light novel series is receiving a manga adaptation illustrated by Gomachi Yamada, with the serialization beginning January 19.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
+      "published": "2026-12-30T21:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/news.10/245354/hamkde6baaagzo5.jpg",
+      "sourceTitle": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation"
+    },
+    {
+      "id": "b3bd2c1185bf7cd8",
+      "headline": "OMORI Manga Switches to Bimonthly Serialization",
+      "summary": "The OMORI manga series has shifted from a monthly release schedule to bimonthly serialization following its launch last June.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
+      "published": "2026-12-30T19:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245191/omori.jpg",
+      "sourceTitle": "OMORI Manga Switches to Bimonthly Serialization"
+    },
+    {
+      "id": "847a6df22577acf4",
+      "headline": "Chainsaw Man Watch Order: Anime and Reze Arc Movie - FuransuJapon",
+      "summary": "A guide outlines the proper sequence for watching Chainsaw Man's anime series alongside its upcoming Reze Arc film adaptation.",
+      "category": "Anime",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02SFdDekRXRU90c2NzQThEU095Z2tHRHFKY2MzMFpYdkdJMEFVbjJuZUcwb3NKMlA4NVNEOTliX25JMm8xamVDam0yX1NBX1RwQmR5NVE2QnNvYm5ZTXdRMV9HYw?oc=5",
+      "published": "2026-12-30T19:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Chainsaw Man Watch Order: Anime and Reze Arc Movie - FuransuJapon"
+    },
+    {
+      "id": "fa323241f834f406",
+      "headline": "March on Earth's Mikase Hayashi Launches New Manga in January",
+      "summary": "Mikase Hayashi, creator of March on Earth, is launching a new manga series this January. The story follows a girl with amnesia who travels back in time to her high school years.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
+      "published": "2026-12-30T18:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245199/aowamegutte.jpg",
+      "sourceTitle": "March on Earth's Mikase Hayashi Launches New Manga in January"
+    },
+    {
+      "id": "dcf1e11974c62a2b",
+      "headline": "Berserk Manga Reading Order: All 43 Volumes, Arcs and Deluxe Editions - FuransuJapon",
+      "summary": "A comprehensive guide breaks down the complete reading sequence for the dark fantasy manga series across its 43 volumes, story arcs, and deluxe edition releases.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSWVIwYmVocUhjUG1qd1ozTXlHemJyTVZDdk53bDNnbTFlR3JRUVhaS1g4YUJwTFNBemZYNDRvZ0U1NGRmaUwtVXFqbDRmM01ESmFvOWxVRm1DaTNzcDlOUERUWExST0k?oc=5",
+      "published": "2026-12-30T17:50:00.000Z",
+      "image": "",
+      "sourceTitle": "Berserk Manga Reading Order: All 43 Volumes, Arcs and Deluxe Editions - FuransuJapon"
+    },
+    {
+      "id": "a1c4bae2a8d15259",
+      "headline": "Rent-A-Girlfriend Season 5 Anime Series Review",
+      "summary": "The fifth season of Rent-A-Girlfriend anime has been released. According to a review, it ranks as the second most compelling installment in the series, though the reviewer concludes the season itself was not good.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
+      "published": "2026-12-30T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH6/cms/review.2/244306/665c9a10ecd6434fd209ce1a6990145230cd43f36482b07a8af4caeababe13f1.jpg",
+      "sourceTitle": "Rent-A-Girlfriend Season 5 Anime Series Review"
+    },
+    {
+      "id": "1e1282a821d21155",
+      "headline": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
+      "summary": "The fourth installment of the Duel Masters manga series has launched, introducing new content centered on female characters and featuring Techno Samurai elements.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
+      "published": "2026-12-30T17:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g70/cms/news.10/245349/duel-masters-gt-part-4.jpg",
+      "sourceTitle": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'"
+    },
+    {
+      "id": "12ba94160a732675",
+      "headline": "The Promised Neverland Season 3: Will It Ever Happen? - FuransuJapon",
+      "summary": "Fans continue to speculate about whether The Promised Neverland will return for a third anime season, with no official confirmation yet announced.",
+      "category": "Anime",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51SHdMQml4TW15X196XzEyR0ZBSjRoVFlwcy1ycG81SUNLTmZNU1RNUDdOTXQtZkhzV2RpblVGX0RhdjlwT0lxazd2eFdoODU0eUVLZGkxZTRKOGVLUFVjRmh4bUdWXzkza0F2Yg?oc=5",
+      "published": "2026-12-30T12:30:00.000Z",
+      "image": "",
+      "sourceTitle": "The Promised Neverland Season 3: Will It Ever Happen? - FuransuJapon"
+    },
+    {
+      "id": "38e36a41187246a8",
+      "headline": "Top 10 Anime of 2026: IGN India's Picks Featuring Bleach, Apothecary Diaries, Jujutsu Kaisen, and More! - IGN India",
+      "summary": "IGN India has released its top 10 anime selections for 2026, including titles such as Bleach, Apothecary Diaries, and Jujutsu Kaisen among others featured on their curated list.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU2llR3JES3FCNFZRNWxobkNSME5odUd5MHplR240U05KOTlIdTdJTkMyZ2xWalNMck5vMlo1cE1KZUZaMGJvVzM0WW1xOU9ESFd0NHZTOTNYYm5hUWxITFFZdWhvYWRVVzM2UXZvc2xvSllCem1uc092b2JWR2ZRRXFZVmRrTEtCV21oVUZSazZpTWVBV1lRZ29EQ0kwOUhKaGVvOW1UcnVycnlfLU9WemtTaDZfNkx6NDVSZUJIN2F5V1p6bFZEeA?oc=5",
+      "published": "2026-12-30T12:16:04.000Z",
+      "image": "",
+      "sourceTitle": "Top 10 Anime of 2026: IGN India's Picks Featuring Bleach, Apothecary Diaries, Jujutsu Kaisen, and More! - IGN India"
+    },
+    {
+      "id": "2d1769de3c6d0c4c",
+      "headline": "Most Popular One Piece Characters: Top 15 Ranked (2026) - FuransuJapon",
+      "summary": "A ranking of the fifteen most beloved One Piece characters has been released, reflecting fan preferences in 2026.",
+      "category": "Anime",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0OXlHSE9MWjJhSUxqaGVuX05JS240NDdLYThYWEpsOEdfZnFzTWozRUVJd1ZNRVozc2tLYUJFWDBYOW5rYlFPUjh1c09lbXZDdVpBWUxtUVdOS3N5U0FTTWIxTTJPVEgxUzV4MzAxQQ?oc=5",
+      "published": "2026-12-29T16:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Most Popular One Piece Characters: Top 15 Ranked (2026) - FuransuJapon"
+    },
+    {
+      "id": "58ee208a6f72d23c",
+      "headline": "Blue Lock Chapter 373 Spoilers & Manga Leaks Listed - AOL.com",
+      "summary": "Spoilers and leaks for Blue Lock Chapter 373 have surfaced online, offering early details about the upcoming installment.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQWW0xX0o1OUNzd1Vwa2pyYWN0YlJxNU5yVzhwS0ZRMklETmNHU05nSEx5c19yUThDRnR1VTFnTFpHa05fUlR4eEtuQ3dWb2NLbHEyNzJ0bnpCN25tMWJueHdNdEs1ZXAzSXRuSm5oeUdVZ3NIVzZQLWUwelFKaVE?oc=5",
+      "published": "2026-12-29T14:34:47.000Z",
+      "image": "",
+      "sourceTitle": "Blue Lock Chapter 373 Spoilers & Manga Leaks Listed - AOL.com"
+    },
+    {
+      "id": "71a477ab75d6ef14",
+      "headline": "Creator of viral AI Demon Slayer movie admits it was an ‘expensive lesson’ after takedown - The Tab",
+      "summary": "An AI-generated Demon Slayer film went viral before being removed, with its creator calling the experience an costly lesson in intellectual property issues.",
+      "category": "Industry",
+      "source": "Demon Slayer News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkVsUEY0ZmRIdkh1UmExNkw5Vkc4aGlrSWcwVm00SFNyS2FoY1dSUl9taXFpSXBRaml3YW9XelMwaUtPQS1nR0NTSGRyMVJGUW8tYUlOa2pqREQ1aUtlZWZTSDZlYnBESFpOSGh5QksyZ2hYUG5jODhMdTUwTUNSc3l4U08welFTQkM0UUlkMDZyNmYtSTFIMUxUbkNSR3R3RGpaSmNLaUpNa2Fka3RJRld2OWtib3J4QV94VXQwOWZmcVEzUVE?oc=5",
+      "published": "2026-12-29T13:19:28.000Z",
+      "image": "",
+      "sourceTitle": "Creator of viral AI Demon Slayer movie admits it was an ‘expensive lesson’ after takedown - The Tab"
+    },
+    {
+      "id": "8df5ae2ca1534c52",
+      "headline": "Demon Slayer: Infinity Castle Part 2 is Officially Unleashing The Rarest Breathing Style - FandomWire",
+      "summary": "The upcoming Demon Slayer: Infinity Castle Part 2 film will feature a rare breathing technique not widely seen throughout the series.",
+      "category": "Anime",
+      "source": "Demon Slayer News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPalI1WmRjbmpmajN2dkZiQmFOOE9fQU84OTRLYktpTGVIU1ItVVVTdk5uUDdCb3N2cGUzNDdPT1FyS0hsc3JPSDJHUUJTNW1VRHVySmNTWVFidDhEbThYVWMxdWRvbkRiVVhkdC04NVY3cHNFQmZ1M28wUzduaDJMcHF4SjFyaEdqbTFFaw?oc=5",
+      "published": "2026-12-28T17:59:49.000Z",
+      "image": "",
+      "sourceTitle": "Demon Slayer: Infinity Castle Part 2 is Officially Unleashing The Rarest Breathing Style - FandomWire"
+    },
     {
       "id": "bc362a079ea8fcd1",
       "headline": "Kou Fumimura's Manga Lover Manga Ends",
@@ -1467,193 +1657,6 @@
       "published": "2026-12-26T17:30:19.000Z",
       "image": "",
       "sourceTitle": "Every Shonen Jump Anime Coming In 2027: Release Dates And Where to Watch Them - ScreenRant"
-    },
-    {
-      "id": "de522921b2f808cf",
-      "headline": "Black Clover final season announced with first poster: Asta returns for the anime’s final arc - Business Upturn",
-      "summary": "Netflix has announced the final season of Black Clover anime, with an accompanying poster revealing the protagonist's return for the concluding story arc.",
-      "category": "Anime",
-      "source": "Netflix Anime",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX2dlYjA2cHpuNEh5OERwMHdWVDN3bUxWbDlsdjVSUjVCc05FQXNuQ2FfNWdHWDI1VDdyTWtweVc4THhhNVlLOTYxV1pwQWdDaUhMenVwUE9wb3N2anJvVElzcUQ1TlZPSVVQaW9JcFpmS2R3TUhWXzdGSWRVeko4WHpCNThrWi1lN1Z4WVdNQ1dPQ2VIbVktLS1YSTVwQzZkOG5CQmctNjNOdXNycGJ4OGZ2bXUzQ25SUS1nTmt0dXRKQVRRM0NraWhTN2ZFbV90S1hDbnVR?oc=5",
-      "published": "2026-12-26T16:27:45.000Z",
-      "image": "",
-      "sourceTitle": "Black Clover final season announced with first poster: Asta returns for the anime’s final arc - Business Upturn"
-    },
-    {
-      "id": "057e23a134b258cb",
-      "headline": "Black Clover Season 3 (Final Season): Release Date, News - FuransuJapon",
-      "summary": "The final season of the anime adaptation Black Clover has been announced, with release date information now available.",
-      "category": "Anime",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jcFZyY1ZVTGR0UklTREhKUF83a0RaTE0ySXcxMkJ6M2xRdE14dFNVOFA0TnBBMG1TeUVITjliNS02TFpBNEdOd25DZnp0SG1EUFRuS1lPcE9DQWdKSFhBdjhldE5EVVNJQVVmZWNyX2g?oc=5",
-      "published": "2026-12-26T15:34:51.000Z",
-      "image": "",
-      "sourceTitle": "Black Clover Season 3 (Final Season): Release Date, News - FuransuJapon"
-    },
-    {
-      "id": "aced50ea9064c795",
-      "headline": "Cosmic Princess Kaguya! Anime Film Announces Spinoff Anime Adaptation, Live Concert and More - Crunchyroll",
-      "summary": "The Cosmic Princess Kaguya! film is expanding its franchise with a spinoff anime series, a live concert, and additional projects, according to Crunchyroll.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEJPMDIzRWVfb09yTjVJcVFHa180RnVxWEN5NU1DZDJuWFdZQ1BFWEF5Zk1GZ3dHVktkM1hDOGQxTDdOblA5LUhLNXpWTG1fNmdnS1J3ajN3czdRaDlpbGlqcjYwMzBkdl9SZS1PSnR5Rk1kZkZNVkdUNG1WbE5ObWpuUXdWQmRRX3V0cnVxcmhJTDh4bkVDT1RFVUF0eFlGTmZ4Z3lfa0VwTmttU2ppV2QxM1lybHdISWJDRQ?oc=5",
-      "published": "2026-12-26T14:46:00.000Z",
-      "image": "",
-      "sourceTitle": "Cosmic Princess Kaguya! Anime Film Announces Spinoff Anime Adaptation, Live Concert and More - Crunchyroll"
-    },
-    {
-      "id": "ca64889721714a70",
-      "headline": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
-      "summary": "A spinoff manga based on the Cosmic Princess Kaguya film is receiving an anime adaptation. The original creative team reunites for this gourmet comedy set a decade after the film's events.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
-      "published": "2026-12-26T14:04:52.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPD/youtube/eWtO67-0leE.jpg",
-      "sourceTitle": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime"
-    },
-    {
-      "id": "56e59146d74d7712",
-      "headline": "Cosmic Princess Kaguya Spin-Off Manga Gets Anime Adaptation by Film’s Production Team - Anime Corner",
-      "summary": "A manga spin-off based on Cosmic Princess Kaguya is receiving an anime adaptation, with the original film's production team handling the project.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWV9uWnhqdERYanZvdkM5cTR2SDgwWndCQ2lfd3c0REhyX29qRUFOcGpYaS1UNUc0dlNnSDFxeHdwaFFNaHRjekotOVllS1VtUkdudVgwVjQ0aTQ3cjV4Q0tXbkhGV3pvZ3BDRWJSMnB0dWRSRFdYQkVTUE5KVFl5T3dzVEk?oc=5",
-      "published": "2026-12-26T13:38:24.000Z",
-      "image": "",
-      "sourceTitle": "Cosmic Princess Kaguya Spin-Off Manga Gets Anime Adaptation by Film’s Production Team - Anime Corner"
-    },
-    {
-      "id": "0f8747af202fa2c7",
-      "headline": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits",
-      "summary": "A new trailer for Gundam RG XARX-ZERO reveals additional cast members including Yūichi Nakamura, Ayane Sakura, and Yui Ishikawa, plus more mobile suit designs. January's Gundam-Con will stream three events with English support.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-26/gundam-rg-xarx-zero-anime-new-trailer-unveils-more-cast-mobile-suits/.245213",
-      "published": "2026-12-26T13:35:59.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/youtube/kG4Yq2kWhpY.jpg",
-      "sourceTitle": "Gundam RG XARX-ZERO Anime's New Trailer Unveils More Cast, Mobile Suits"
-    },
-    {
-      "id": "86dc04842e87b0ed",
-      "headline": "Gundam-Con 2027 Livestream Schedule: Times and How to Watch - Anime Corner",
-      "summary": "Gundam-Con 2027 will offer livestream coverage, with viewing times and access information now available for fans unable to attend in person.",
-      "category": "Events",
-      "source": "Convention Schedule",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53bWk2TklvSkxFZWRDNGkwQmlvQVpLaDNhSlFtaklWZ0Z5QVlFTlY4WHRrMXFQaHQzVmVVMGhQOU5ZQUw3UzJ2WmpuNHdRVkd3SDJXWmZPYlFDd2RtcDY4cXF6elZLVVhMNHhOWF9PWmN3R3BxTmc?oc=5",
-      "published": "2026-12-26T12:18:27.000Z",
-      "image": "",
-      "sourceTitle": "Gundam-Con 2027 Livestream Schedule: Times and How to Watch - Anime Corner"
-    },
-    {
-      "id": "0145bb2a838b8393",
-      "headline": "When Did One Piece Come Out? Manga (1997) and Anime (1999) Release Dates - FuransuJapon",
-      "summary": "One Piece began as a manga series in 1997, followed by its anime adaptation two years later in 1999.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rWWhBSkJzcGg5eUljUUoyQVFIZDNvcnRsbHUzYjlSRXo4SjlwbjNDMnRLLXVvOUFVNTFQQW81dU51bWFlWXBTbjR1RV82UWI2TlBmRkFZSjJHaktPckJ2NVZ3dlVyblU?oc=5",
-      "published": "2026-12-26T09:30:00.000Z",
-      "image": "",
-      "sourceTitle": "When Did One Piece Come Out? Manga (1997) and Anime (1999) Release Dates - FuransuJapon"
-    },
-    {
-      "id": "431ad270363443b2",
-      "headline": "Comiket 109 Game Booths: Star Rail, ZZZ, Endfield, NIKKE - GameTrader.SG",
-      "summary": "Comiket 109 featured multiple video game publisher booths, including titles such as Honkai: Star Rail, Zenless Zone Zero, Project Endfield, and Goddess of Victory: Nikke.",
-      "category": "Events",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3pwWjFOWGZ3cHp3QmNXZjh2NG4tbHFIRWM4OG0ydlV1U2pja3ZLcVpsYTF6ZFFCRVgzVTFKcEFUaHY4M2FfZTNkRzQ2dHlDcmdsanVRUWQwN0U3YWszVmp3bVFjMnF0bzdpdTVyZl94d2ZkbEJqNkVxcW9lN19IZ0RFejU3ajlvT3FLM0dOa2pIc21PXzhyUmdyR0hYNWJOb0pCRmtNWQ?oc=5",
-      "published": "2026-12-26T08:12:32.000Z",
-      "image": "",
-      "sourceTitle": "Comiket 109 Game Booths: Star Rail, ZZZ, Endfield, NIKKE - GameTrader.SG"
-    },
-    {
-      "id": "eb5ad5e589fbb5e0",
-      "headline": "ODA IS IN HIS BAG WITH THE PARALLELS THIS CHAPTER. One Piece Chapter 1202 Explained. #onepiece #onepiece1202 #anime #man",
-      "summary": "One Piece Chapter 1202 features intricate narrative parallels that demonstrate creator Eiichiro Oda's storytelling technique, according to analysis content exploring the chapter's thematic connections.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaDk5aTdZQ2t0SXhzdjA0bWRtckJVYW00MzFERXZUUTlCbC1NQWZwa09oUUY5WnFXZGRoWmlzTXJvcjU1OEw2LWZ0STFfb2xqM2xOSy1SWFlQc2x1VFhKRE44OFVKRjFMS2cxcDdOWjB1Z0RLT0NPd0tscWRmUUdUSHBHMEY4eTZsRUtBdTFhMnpvOVp2V05NeHlvZm9qRldKbzE4WkVmeThrVV82V1Z3dC1lcndXRjdUR0RtcU8yeFJGZGd5eTVua1BycGpNNkVKZHBlOUp0bnA0UEZ1V2JHc2Rqd3VpWi1TZ2ljVURRRHd6VmF0MDhsUUxHWU5HejRqMkgtNkZiTnVMMHRlS0ZmV1JVRktydllMNk9MRWhwYmlvUQ?oc=5",
-      "published": "2026-12-25T17:21:11.000Z",
-      "image": "",
-      "sourceTitle": "ODA IS IN HIS BAG WITH THE PARALLELS THIS CHAPTER. One Piece Chapter 1202 Explained. #onepiece #onepiece1202 #anime #manga #5MinutePlus - NewsBreak: Local News & Alerts"
-    },
-    {
-      "id": "eb9ceebc4d355663",
-      "headline": "ONE PIECE CHAPTER 1203 SPOILERS! USOPP IS A TOP 5 WRITTEN CHARACTER IN ONE PIECE AND IS A LIBERATOR ALONG WITH BEING A B",
-      "summary": "Chapter 1203 of One Piece draws attention to Usopp's character development, with fans highlighting his role as a liberator and courageous warrior within the series.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNQXNqSUt5bHFWUlZWbmd0RUpCVEtSQ0FOYWFwLWFFaVJBRFEyMWZXRjZZUE1oVENUOHRFb3h3NWhsam9VSFdVeUFyVkRjV1V0V2xkZ0xvbGFBbDc2VE1jTGpKOHA5TEFXNjdiSGs1MmpGdjlUZ1hkWE5wX3FWazduQy1nM0o3N1NIOHdiV0JKTF96dy1OZFNza0lHVUprd1BQQ1VDeUdaTTFSbVhzWGVQREVVLWRsMFd0dWxkN3IyYjIwZi03R2dNZk00SFZzT1JydDRBNGM0dUMzS1JDWVZ2MDk4T2N1elNOOTVDQV9XMHJDUDJjanJoN0RJU2k0TVZXZ0d0V1p1MnBNRWlRZXU3azF1dFFCQXM3Wk53Rnk1Q2tUT245TWtVT1JpRFZsS1JWWXhXUUV5U2Q1TDJ0eDFXVGp3Qm5iSUd4UG0xUHhGRkRwX2VweXo2dEN1X1dGbEhlRWNxSXlJdEVrZzFwdE9zT1VyaWdRR1NpeVN1OENsM0o4dzU2THdMS3dLQVJLZ3VUdjFSRWNR?oc=5",
-      "published": "2026-12-25T17:20:48.000Z",
-      "image": "",
-      "sourceTitle": "ONE PIECE CHAPTER 1203 SPOILERS! USOPP IS A TOP 5 WRITTEN CHARACTER IN ONE PIECE AND IS A LIBERATOR ALONG WITH BEING A BRAVE WARRIOR OF THE SEA!!! #onepiece1203 #anime #manga #luffy #5minuteplus @Ttv_thenerdking21 - NewsBreak: Local News & Alerts"
-    },
-    {
-      "id": "2fe002ed51ad8698",
-      "headline": "Persona 4 Revival cutscenes to be animated by MAPPA and other P4R details from the Anime Expo - Gaming Age",
-      "summary": "MAPPA will animate the cutscenes for Persona 4 Revival, according to announcements made at Anime Expo. Additional project details were shared at the event.",
-      "category": "Events",
-      "source": "Anime Expo News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1dYcXFMT2w2b2NwbFBwZXVENFpleGtKdGxpakFabE9mZ0tqc1NJM0FtTlNfVGN3NFlNTGlNUENrR3Y0UWZoV0lEVXkyNFRYZTVybjgyeHN5N05fME5nZXppZXpZb0x0T3dGZE1HMWVmMnBrd1luZkRXTE1YV2NUNjdSalE5OTduS25sbE1yYzJvUUNSd2F1aW96YkJZWVlxZTlvUTFkUVdJaWRiWkIwX3JkZTU4bFV3R1E5SjF4ZUF6eVHSAcgBQVVfeXFMT3BtNkpjb1dUZGxvcW9faDdFc1UwNmhaTk5va3R2dGVDNGxqZEJna0lPRXp6OFk3S21wU2UwRzN3aFRrNERTdkVSLUhjc05KdmhPUE44Rnp5WTJsWWRIU045SjRabkxsVXpxcGhEc1Rya0lTVEpINmhLYTkzQWFCUUphS1NDOGhCOGV0R3REenNWb0Q2VXF4WWMxa0d0dEpUTE9zNVBQMUVTQ3ozWW9LbmxEVHpudGlGeGt6ZzlJNVpTSTl6M3J5MHA?oc=5",
-      "published": "2026-12-24T13:56:43.000Z",
-      "image": "",
-      "sourceTitle": "Persona 4 Revival cutscenes to be animated by MAPPA and other P4R details from the Anime Expo - Gaming Age"
-    },
-    {
-      "id": "e9bd9c35f3e70de6",
-      "headline": "Jensen Ackles' New Prime Video Series Is Officially Changing The Boys' Genre in 2027",
-      "summary": "Jensen Ackles' upcoming Prime Video spin-off series, Vought Rising, will shift the genre direction of The Boys franchise when it arrives in 2027.",
-      "category": "Adaptation",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/the-boys-vought-rising-murder-mystery-genre/",
-      "published": "2026-12-26T17:30:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/hte-boys.jpg",
-      "sourceTitle": "Jensen Ackles' New Prime Video Series Is Officially Changing The Boys' Genre in 2027"
-    },
-    {
-      "id": "4e5e21e60cac1f4c",
-      "headline": "6 Strongest Transformers Who Can Defeat a Combiner, Ranked",
-      "summary": "Comic Book Resources ranks six of the most powerful Transformers capable of defeating Combiners, exploring which individual characters possess superior strength to these combined entities.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/strongest-transformers-who-can-defeat-combiners/",
-      "published": "2026-12-26T17:15:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/shockwave-invades-chicago-from-transformers-dark-of-the-moon.jpg",
-      "sourceTitle": "6 Strongest Transformers Who Can Defeat a Combiner, Ranked"
-    },
-    {
-      "id": "6d7a11d414340ff3",
-      "headline": "Star Wars' Classic Comics Stories Are Officially Returning in 2027",
-      "summary": "The earliest Star Wars comic series will be republished in a new collection arriving in 2027, offering fans access to the classic material in an updated format.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/star-wars-original-marvel-years-omnibus-vol-1-hardcover-release-2027/",
-      "published": "2026-12-26T17:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/a-new-hope.jpg",
-      "sourceTitle": "Star Wars' Classic Comics Stories Are Officially Returning in 2027"
-    },
-    {
-      "id": "2321d6516cda3d7f",
-      "headline": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review",
-      "summary": "The latest volumes of the Nia Liston light novel series follow the protagonist's journey beyond her homeland as she pursues increasingly difficult challenges across new territories.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
-      "published": "2026-12-26T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD3/cms/review.2/244799/nia-liston-the-merciless-maiden-volume-11-cover-art.jpg",
-      "sourceTitle": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review"
-    },
-    {
-      "id": "5f53958a279485f5",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part VIII",
-      "summary": "Anime studios and creators share festive seasonal greetings featuring popular franchises including My Hero Academia, Fairy Tail, Beastars, and Blue Exorcist among others.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
-      "published": "2026-12-26T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/interest.3/245240/mashima-hiro-christmas-2026.jpg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part VIII"
     }
   ]
 }
