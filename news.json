@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-29T20:38:46.585Z",
+  "updated": "2026-12-30T07:46:40.080Z",
   "skipped": [
+    "28c6a9f89d952fd6",
+    "53d849dfc9df0811",
+    "7854c1da86109f5b",
+    "0d1304c9929e9b71",
+    "ef1c6ba9af426863",
     "6630d54d114709f0",
     "eb87254370fe3c55",
     "9115cef7f3484365",
@@ -330,6 +335,116 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "bc362a079ea8fcd1",
+      "headline": "Kou Fumimura's Manga Lover Manga Ends",
+      "summary": "Kou Fumimura's manga series about an editor and aspiring creator has concluded following its launch in April 2025.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
+      "published": "2026-12-30T05:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA5/cms/news.10/245232/9781647296582.jpg",
+      "sourceTitle": "Kou Fumimura's Manga Lover Manga Ends"
+    },
+    {
+      "id": "5309a5c19d6182c3",
+      "headline": "Voice-Acting Couple Yūki Kaji, Ayana Taketatsu Appear in Wedding Ad",
+      "summary": "Renowned voice actors Yūki Kaji and Ayana Taketatsu have partnered for a live-action wedding commercial, marking their first collaboration in this format.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203",
+      "published": "2026-12-30T04:59:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIA/youtube/L9kGm6rdBDY.jpg",
+      "sourceTitle": "Voice-Acting Couple Yūki Kaji, Ayana Taketatsu Appear in Wedding Ad"
+    },
+    {
+      "id": "fd4d1f96c5b8bf6a",
+      "headline": "7 Classic Anime English Dubs That Have Aged Like Milk",
+      "summary": "Several beloved anime English dubs from past decades have not held up well over time, according to critics examining the quality of nostalgic voice acting performances.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/classic-anime-english-dubs-that-have-aged-like-milk/",
+      "published": "2026-12-30T04:45:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/vegeta-going-super-saiyan-the-first-time.jpg",
+      "sourceTitle": "7 Classic Anime English Dubs That Have Aged Like Milk"
+    },
+    {
+      "id": "588baed130548354",
+      "headline": "25 Best Fantastic Four Comics, Ranked",
+      "summary": "Comic Book Resources has compiled a ranked list of standout Fantastic Four stories, offering readers an opportunity to explore Marvel's notable superhero team as the franchise enters the MCU.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/best-fantastic-four-comics-ranked/",
+      "published": "2026-12-30T04:30:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/02/10-best-fantastic-four-comics-ranked.jpg",
+      "sourceTitle": "25 Best Fantastic Four Comics, Ranked"
+    },
+    {
+      "id": "cc9bd170f7f5b199",
+      "headline": "Demon Slayer Creator Officially Recommends New Shonen Jump Fantasy Series for 2027 - Comic Book Resources",
+      "summary": "The creator of Demon Slayer has publicly endorsed an upcoming fantasy series debuting in Weekly Shonen Jump for 2027.",
+      "category": "Creator",
+      "source": "Demon Slayer News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTFJQSm1ENTdBNWlZbmY0UUUtaG1raTYzZ0RHYVhiTGZyVGtlOVJjTmp0WmE2cEVFOERqanRCUjNfMWZ6VnI5NGoycnp3NmFfdmFzLUM5ZUMxMG1JbHlsX25mQVYtN1Q2aUw3djJzQnZkOFI0YUt1Nm5kWjZVMVo0cXMxOHhNZE1PV0E?oc=5",
+      "published": "2026-12-30T04:10:00.000Z",
+      "image": "",
+      "sourceTitle": "Demon Slayer Creator Officially Recommends New Shonen Jump Fantasy Series for 2027 - Comic Book Resources"
+    },
+    {
+      "id": "2bb8c0444e9abb06",
+      "headline": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
+      "summary": "The manga \"The Saint Teacher's Witchcraft Is Progressive!\" by Piero Karasu and Shimazu concludes with its third and final volume arriving digitally on February 27.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
+      "published": "2026-12-30T04:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF4/cms/news.7/207477/322307001167.jpg",
+      "sourceTitle": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends"
+    },
+    {
+      "id": "f1891713c7b1e744",
+      "headline": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
+      "summary": "Takuma Morishige's fantasy manga has concluded following its launch earlier this year. The creator is known for My Neighbor Seki.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
+      "published": "2026-12-30T03:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/news.10/245234/ghdn2cdagaaatxl.jpg",
+      "sourceTitle": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends"
+    },
+    {
+      "id": "c42349a97fed49c5",
+      "headline": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
+      "summary": "Chihiro Orihi's manga series concludes with its final volume releasing February 26.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
+      "published": "2026-12-30T02:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/news.10/245270/81v9ejr-lnl.sl1500.jpg",
+      "sourceTitle": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends"
+    },
+    {
+      "id": "ffb42d240f6d06d4",
+      "headline": "RuriDragon Anime: Everything We Know About Kyoto Animation's Fall Adaptation And Manga - AnimeMojo.com",
+      "summary": "Kyoto Animation is adapting RuriDragon, a manga series, for a fall anime release. The announcement comes from anime adaptation news sources.",
+      "category": "Adaptation",
+      "source": "Anime Adaptation News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbGw3b0JvaEJJbmVVcHRZbmJSQkhGaHRLbDZ1X3FTdlVOcGJTNW96UVFzTjE4T19KcVJiVlFoQXFxZHZqWWV3aWkyTVNMVXBJY0I3SnlpbnlDSURXZVNSZVZZZWRjbGZJZkttbVZMa01yelhlTS16c2E3emFHd2RucWFLWUxtTHdIZnppc043RFhNYUFtX01EcGJBcEpiYTVBTEU2VTdBcUx3QnBNZk9hRnV3dk02U0U3NlNBbw?oc=5",
+      "published": "2026-12-30T01:40:00.000Z",
+      "image": "",
+      "sourceTitle": "RuriDragon Anime: Everything We Know About Kyoto Animation's Fall Adaptation And Manga - AnimeMojo.com"
+    },
+    {
+      "id": "c2c04cfda504476a",
+      "headline": "Before You Go Extinct Manga Duo Launch New Manga",
+      "summary": "The creative duo behind Before You Go Extinct has launched a new manga series titled Tomodachi ga Zombie ni Natta, which debuted on December 24.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+      "published": "2026-12-30T01:00:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.10/245273/harcexnaeaasdus.jpg",
+      "sourceTitle": "Before You Go Extinct Manga Duo Launch New Manga"
+    },
     {
       "id": "b3be4dee18257b9d",
       "headline": "Elden Ring Movie Cast Watched Alex Garland Play the Game: “I’ll Stick to Mario Kart”",
@@ -1539,116 +1654,6 @@
       "published": "2026-12-26T17:00:00.000Z",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/interest.3/245240/mashima-hiro-christmas-2026.jpg",
       "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part VIII"
-    },
-    {
-      "id": "4ef0447b6f44c969",
-      "headline": "Horror Manga Creator Hideshi Hino Dies at 80",
-      "summary": "Legendary horror manga creator Hideshi Hino has passed away at 80. His daughter announced his death on December 21.",
-      "category": "Creator",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75097842?_location=rss",
-      "published": "2026-12-26T16:52:00.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798304562-9475ae29e763695c8e43f84fb3862267.jpeg",
-      "sourceTitle": "Horror Manga Creator Hideshi Hino Dies at 80"
-    },
-    {
-      "id": "95d176bdb88e2242",
-      "headline": "5 Strongest Gundam Mobile Suits From the 1990s, Ranked",
-      "summary": "The 1990s produced some of the most formidable mobile suits in the Gundam franchise. A ranking examines five of the decade's most powerful mecha designs.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/strongest-gundam-mobile-suits-1990s-ranked/",
-      "published": "2026-12-26T16:15:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/gundam-turn-a-from-turn-a-gundam.jpg",
-      "sourceTitle": "5 Strongest Gundam Mobile Suits From the 1990s, Ranked"
-    },
-    {
-      "id": "324a04905a083e8f",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part VII",
-      "summary": "Anime studios and creators shared holiday greetings featuring popular franchises including Demon Slayer, Kaiju No. 8, Solo Leveling, and others in a seasonal compilation.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vii/.245239",
-      "published": "2026-12-26T16:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF0/cms/interest.3/245239/kimetsu-christmas-2026.jpg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part VII"
-    },
-    {
-      "id": "29c67dacc06dcb1f",
-      "headline": "&#039;Black Clover&#039; Final Season in Production",
-      "summary": "The anime adaptation of Black Clover is moving forward with a final season currently in production. New cast members and promotional artwork were announced following the second season's conclusion.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75097560?_location=rss",
-      "published": "2026-12-26T15:41:27.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798299623-01c2e1c350cf95e256b541faf032c124.jpeg",
-      "sourceTitle": "&#039;Black Clover&#039; Final Season in Production"
-    },
-    {
-      "id": "b7cc3ffaa14bb99a",
-      "headline": "Black Clover Anime Gets 'Final Season'",
-      "summary": "Black Clover's anime series has been announced to conclude with a final season, following the completion of the second season.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
-      "published": "2026-12-26T15:14:27.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBB/cms/news.10/245241/bclover-final-teaser.jpg",
-      "sourceTitle": "Black Clover Anime Gets 'Final Season'"
-    },
-    {
-      "id": "f69aaa93341b4818",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part VI",
-      "summary": "Anime News Network presents holiday greetings from the global anime industry, featuring messages from notable creators, studios, and franchises including Mamoru Oshii, Chainsaw Man, and Frieren.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vi/.245235",
-      "published": "2026-12-26T14:56:27.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEL/cms/interest.3/245235/girls-band-cry-christmas-2026.jpg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part VI"
-    },
-    {
-      "id": "8202a55ba29a9c59",
-      "headline": "A Tale of the Secret Saint Anime Gets 2nd Season",
-      "summary": "A Tale of the Secret Saint has been greenlit for a second season. An accompanying event is scheduled for July 11.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "published": "2026-12-26T14:13:19.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/245238/00000121.jpg",
-      "sourceTitle": "A Tale of the Secret Saint Anime Gets 2nd Season"
-    },
-    {
-      "id": "a84757b63d0f08bd",
-      "headline": "&#039;Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu&#039; Gets Second Season",
-      "summary": "A Tale of the Secret Saint has been greenlit for a second season, with the announcement made during the finale of its first season on Crunchyroll. Felix Film produced the initial run.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75097229?_location=rss",
-      "published": "2026-12-26T14:01:32.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798293665-10a0fd1ea1f92a9b596cd88a1edf0b68.jpeg",
-      "sourceTitle": "&#039;Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu&#039; Gets Second Season"
-    },
-    {
-      "id": "96e2cf8b674ec82c",
-      "headline": "Spin-off Manga &#039;Chou Kaguya Meshi!&#039; Gets Anime Adaptation",
-      "summary": "An anime adaptation of Teruya's spin-off manga has been announced during an online event, with a commemorative illustration and promotional video revealed. The story takes place a decade after the original series.",
-      "category": "Adaptation",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75097208?_location=rss",
-      "published": "2026-12-26T13:43:03.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798292548-bc0536d6e9b990b534c8d2ead33640ea.jpeg",
-      "sourceTitle": "Spin-off Manga &#039;Chou Kaguya Meshi!&#039; Gets Anime Adaptation"
-    },
-    {
-      "id": "626519c2b01a3d9d",
-      "headline": "&#039;Kidou Senshi Gundam RG: XARX-ZERO&#039; Reveals Additional Cast, Second Promo",
-      "summary": "The upcoming Mobile Suit Gundam RG: XARX-ZERO television anime revealed additional cast members and a second promotional video during the Gunchan Year-End Special 2026 livestream. The series is set to premiere on Fuji TV in April 2027.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75097102?_location=rss",
-      "published": "2026-12-26T12:50:18.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798289286-9720fe9978d04ed8c1afc2dc520c076b.jpeg",
-      "sourceTitle": "&#039;Kidou Senshi Gundam RG: XARX-ZERO&#039; Reveals Additional Cast, Second Promo"
     }
   ]
 }
