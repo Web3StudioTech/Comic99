@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-31T20:25:29.904Z",
+  "updated": "2027-01-01T08:00:01.259Z",
   "skipped": [
+    "82d7bed1bd521980",
+    "01840fa93fffdd14",
+    "70a688c3cb44bc1c",
     "45bd5f361e5c0d14",
     "6383c351c5a9f0f5",
     "01bcb8fb9744b374",
@@ -351,6 +354,160 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "569e41617f404ce8",
+      "headline": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+      "summary": "The Apothecary Diaries anime film maintains its third-place position at the box office, while Godzilla Minus One slides to seventh and Chiikawa the Movie falls to tenth.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "published": "2027-01-01T07:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
+      "sourceTitle": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7"
+    },
+    {
+      "id": "19a9b3bf73c6e52c",
+      "headline": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
+      "summary": "Japan's Comiket 109 welcomed 410,000 visitors over its three-day run from Tuesday through Thursday, demonstrating continued strong attendance at the doujinshi marketplace event.",
+      "category": "Events",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
+      "published": "2027-01-01T06:35:39.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLP/cms/news.6/198677/comiket.jpg",
+      "sourceTitle": "Comiket 109 Draws 410,000 Attendees Across 3 Days"
+    },
+    {
+      "id": "7d231c5f7a110d05",
+      "headline": "Dave Filoni Talks About the Challenge of Writing Star Wars Rebels Characters Into Ahsoka Season 2",
+      "summary": "Dave Filoni discusses the creative challenges of integrating Rebels characters into the upcoming Ahsoka season, with Ezra and Zeb reunited while Sabine remains elsewhere.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/ahsoka-season-2-star-wars-rebels-ghost-crew-reunion/",
+      "published": "2027-01-01T06:16:49.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/the-ghost-crew-in-star-wars-rebels-1.jpg",
+      "sourceTitle": "Dave Filoni Talks About the Challenge of Writing Star Wars Rebels Characters Into Ahsoka Season 2"
+    },
+    {
+      "id": "4c2eb0e5b9c43d3b",
+      "headline": "Dave Filoni Finally Addresses Dathomir & the Star Wars Planet’s Role in Ahsoka Season 2",
+      "summary": "Dave Filoni discusses technical limitations faced by animators on Dathomir during The Clone Wars production and how those constraints influenced the planet's portrayal in the upcoming Ahsoka Season 2.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/ahsoka-season-2-dathomir-live-action-clone-wars/",
+      "published": "2027-01-01T06:05:40.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/ahsoka-season-2.jpg",
+      "sourceTitle": "Dave Filoni Finally Addresses Dathomir & the Star Wars Planet’s Role in Ahsoka Season 2"
+    },
+    {
+      "id": "d1717adaf663b213",
+      "headline": "Voice Actress Lynn Announces Marriage",
+      "summary": "Voice actress Lynn shared news of her recent marriage through a handwritten New Year's message on social media, stating she plans to balance her professional work with married life.",
+      "category": "Industry",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75120016?_location=rss",
+      "published": "2027-01-01T05:19:12.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798780693-b01d358600414a0c1ddc31e0f7d1179b.jpeg",
+      "sourceTitle": "Voice Actress Lynn Announces Marriage"
+    },
+    {
+      "id": "b94cc6a846a04745",
+      "headline": "In Memoriam",
+      "summary": "Anime News Network reflects on notable figures from the animation and manga industries who passed away in 2026, marking their contributions to the field.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
+      "published": "2027-01-01T04:50:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245151/depositphotos-644419636-l.jpg",
+      "sourceTitle": "In Memoriam"
+    },
+    {
+      "id": "1058867e1b06a06b",
+      "headline": "Voice Actress Maki Kawase Announces Marriage",
+      "summary": "Voice actress Maki Kawase announced her marriage through social media on Friday, sharing the personal update with her followers.",
+      "category": "Creator",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75119938?_location=rss",
+      "published": "2027-01-01T04:47:05.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798778789-7d6ba54994d0f99b4b2731ce7b782901.jpeg",
+      "sourceTitle": "Voice Actress Maki Kawase Announces Marriage"
+    },
+    {
+      "id": "5a76fcb6c89d9a32",
+      "headline": "10 Complete Anime With First Seasons That Are 10/10, No Notes",
+      "summary": "Comic Book Resources highlights completed anime series that delivered exceptional first seasons, establishing their quality from the start.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/complete-anime-first-seasons-perfect-no-notes/",
+      "published": "2027-01-01T04:45:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/cyberpunk_edgerunners_season1_episode3_00_11_24_03-ezgif-com-avif-to-jpg-converter.jpg",
+      "sourceTitle": "10 Complete Anime With First Seasons That Are 10/10, No Notes"
+    },
+    {
+      "id": "14477e9883c974e7",
+      "headline": "8 Characters Who Could Be Absolute Dark Knight, Ranked By Likeliness",
+      "summary": "Comic Book Resources examines eight characters ranked by their potential to become the Absolute Dark Knight, exploring who might claim this mysterious identity.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/absolute-dark-knights-possible-identity/",
+      "published": "2027-01-01T04:30:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/absolute-dark-knight-1-8e2365365b3154e3d85e1907e0dfa582.jpg",
+      "sourceTitle": "8 Characters Who Could Be Absolute Dark Knight, Ranked By Likeliness"
+    },
+    {
+      "id": "e72dbf4eff839a79",
+      "headline": "Japan Officially Names Its No. 1 Manga of 2026 - Comic Book Resources",
+      "summary": "Japan has designated its top-ranking manga title for 2026, according to an official announcement reported by Comic Book Resources.",
+      "category": "Manga",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jd3JxbTBxNnNMS011U2Q2Vi1VcTUzR2l4Mmk3LXdXNFpOc2NsY1ZmbU9qWnBLMTAzZFIzWXJJaVNOVTJGc0FmeVlKOGlmS3IySVhiclhPYmFLbjAwUjlqQ0hkZmtxdVQ2UE9KQVlfQm9UQms?oc=5",
+      "published": "2027-01-01T04:30:18.000Z",
+      "image": "",
+      "sourceTitle": "Japan Officially Names Its No. 1 Manga of 2026 - Comic Book Resources"
+    },
+    {
+      "id": "260a4af29ccda105",
+      "headline": "Voice Actor Junya Enoki Announces Marriage",
+      "summary": "Voice actor Junya Enoki announced his marriage to TV Tokyo announcer Yuka Takezaki via social media on Friday.",
+      "category": "Industry",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75119815?_location=rss",
+      "published": "2027-01-01T03:27:10.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798773993-85119711088b1fa82f3aa2019a3fa660.jpeg",
+      "sourceTitle": "Voice Actor Junya Enoki Announces Marriage"
+    },
+    {
+      "id": "0bfc85fa12e562a3",
+      "headline": "LONA Original Anime's 1st 4 Minutes Streamed",
+      "summary": "Wit Studio's original anime LONA will premiere in April, with HIDIVE providing the streaming platform. The project released its opening four minutes online.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
+      "published": "2027-01-01T03:01:40.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLH/youtube/Ne7K61aXGmU.jpg",
+      "sourceTitle": "LONA Original Anime's 1st 4 Minutes Streamed"
+    },
+    {
+      "id": "19da335c7739842d",
+      "headline": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
+      "summary": "Netflix will release the sequel to its live-action City Hunter adaptation on April 10, bringing back the three principal cast members and director Keiichirō Shiraki.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
+      "published": "2026-12-31T23:08:29.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI8/cms/news.10/245365/20270101-img01-819x1024.jpg",
+      "sourceTitle": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10"
+    },
+    {
+      "id": "e0fdebe3f7cba114",
+      "headline": "Comments | #010 | Evershifting Girlfriends - Omameda - MANGA Plus by SHUEISHA",
+      "summary": "Manga Plus by Shueisha has published the tenth installment of comments for \"Evershifting Girlfriends\" by Omameda, featuring reader reactions to the ongoing series.",
+      "category": "Manga",
+      "source": "Manga Plus News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hY2JScjhhWlg4U3VtS1VZbmowXzRFUnpNTmk5Um11Ulp2cmYxRnhoRWs1MWYyemRGdlNPam5WUGlad2wwUDNJVmphVl9MX0M2LXpVYUpPMl9DLTAzdUE?oc=5",
+      "published": "2026-12-30T22:03:55.000Z",
+      "image": "",
+      "sourceTitle": "Comments | #010 | Evershifting Girlfriends - Omameda - MANGA Plus by SHUEISHA"
+    },
     {
       "id": "ef2c28d69c73950f",
       "headline": "Harry Potter Officially Gets 3 New $15 Collectible Releases Coming January 28",
@@ -1516,160 +1673,6 @@
       "published": "2026-12-28T04:53:43.000Z",
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/avengers-perez-header.jpg",
       "sourceTitle": "Top Comic Book Writers: #10-7"
-    },
-    {
-      "id": "7d207ccb96f0a12d",
-      "headline": "5 Unwatchable 2000s Anime Series That Were Once Considered Masterpieces",
-      "summary": "Several anime series from the 2000s that once achieved widespread acclaim have not remained engaging for modern audiences, with titles like Elfen Lied experiencing significant declines in perceived quality over time.",
-      "category": "Anime",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/unwatchable-2000s-anime-considered-masterpieces-list/",
-      "published": "2026-12-28T04:45:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/elfenlied2.jpg",
-      "sourceTitle": "5 Unwatchable 2000s Anime Series That Were Once Considered Masterpieces"
-    },
-    {
-      "id": "5cc4ac870022cebc",
-      "headline": "10 Reasons Why Kyle Rayner Is The Best Green Lantern",
-      "summary": "Comic Book Resources examines why Kyle Rayner stands out among DC's Green Lantern characters, highlighting his significance during the 1990s era and beyond in comic canon.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/kyle-rayner-best-green-lantern/",
-      "published": "2026-12-28T04:30:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/03/green-lantern-kyle-rayner-debut-header.jpg",
-      "sourceTitle": "10 Reasons Why Kyle Rayner Is The Best Green Lantern"
-    },
-    {
-      "id": "e25f6321e137a8e0",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part XV",
-      "summary": "Anime News Network shares holiday greetings from the global anime community, featuring artwork and messages from popular series and voice actors worldwide.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
-      "published": "2026-12-28T02:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEK/herald/204251/haydrz9biaewi0a.jpeg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part XV"
-    },
-    {
-      "id": "4e278a38438b2512",
-      "headline": "Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc",
-      "summary": "Under Ninja is taking a three-month break to prepare its final arc, with the series resuming publication on March 29.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
-      "published": "2026-12-28T01:29:57.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g30/cms/news.3/157904/under-ninja.jpg",
-      "sourceTitle": "Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc"
-    },
-    {
-      "id": "ffc2ff95c55bc7f5",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part XIV",
-      "summary": "Anime News Network shares holiday greetings from various anime franchises and creators, including series such as Mononoke, Quintessential Quintuplets, and Hell's Paradise.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiv/.245271",
-      "published": "2026-12-28T01:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/herald/204250/hayf9-pauaehwj5.jpeg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part XIV"
-    },
-    {
-      "id": "a1e0b207ae716bdc",
-      "headline": "Spirit Circle Episodes 1-7 Anime Review",
-      "summary": "Director Tatsuo Sato's final anime series, Spirit Circle, reaches a creative high point through its first seven episodes, according to a new review.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
-      "published": "2026-12-28T00:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/review.2/245276/spirit-circle-promo.png.jpg",
-      "sourceTitle": "Spirit Circle Episodes 1-7 Anime Review"
-    },
-    {
-      "id": "ecf21741bc55573c",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part XIII",
-      "summary": "Major anime and manga franchises share holiday greetings, including JoJo's Bizarre Adventure, Cinnamoroll, and Takopi's Original Sin alongside contributions from studios and publishers.",
-      "category": "Other",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268",
-      "published": "2026-12-28T00:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ7/herald/204248/hatlqabaoaampb3b.jpeg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part XIII"
-    },
-    {
-      "id": "6009a09dd30a697b",
-      "headline": "Merry Christmas 2026 From Around the Anime World, Part XII",
-      "summary": "Anime News Network compiles festive greetings from across the anime industry, featuring popular series and industry figures including voice actress Kikuko Inoue and various beloved franchises.",
-      "category": "Anime",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xii/.245266",
-      "published": "2026-12-27T23:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/herald/204247/hascb9ba8aai5fu.jpeg",
-      "sourceTitle": "Merry Christmas 2026 From Around the Anime World, Part XII"
-    },
-    {
-      "id": "6aff2a8aef330e8f",
-      "headline": "Jujutsu Kaisen Season 3 Is the Coolest Anime of 2026 & I’ll Fight Anyone About It - ComicBook.com",
-      "summary": "A ComicBook.com opinion piece highlights Jujutsu Kaisen's third season as a standout anime release for 2026, presented as a personal critical assessment.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzdLem1OblZ2UUl0Q3pDX0lxdl9hVFJTakRVZWZfdXFZcEFtN3I2M0NVTW1xSWxEVS1wSzJoc1dNM3I5MGs0R0lMNWYwRUFSMTI4dTlmbWs4VGlVdlJ5Nm5EMUc5Zk1lQkVzalQ5NjNBMWRaVmU3b1lEaklLcUJjcjNCX3ppVVBYMU1ORGJZTFVlZG5SWlFiZVRoalI0SVZwNC1YaHJ1WmNkbGhMU1d6SFNLcFo2QQ?oc=5",
-      "published": "2026-12-27T21:12:00.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Season 3 Is the Coolest Anime of 2026 & I’ll Fight Anyone About It - ComicBook.com"
-    },
-    {
-      "id": "1bf57e376672b0a7",
-      "headline": "Oblivion Battery Season 2 Expands Cast With New Look Ahead of 2027 Release - ComicBook.com",
-      "summary": "The upcoming second season of Oblivion Battery will introduce additional cast members alongside a new visual design before its 2027 debut.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHdwNno0Sy1kbk1ueS1xZFlucGQ3NjJWSnJKRjh4RUZmSDk4XzJheEVmSlVtWDhMSkxESVdoZEs0bzU2WVpvenlhMnFVN1I4ZDgxV3hqbmhJUWhQS0JIdEdZSl9meU5SZWFERXRRQXg0a0lnd1N0OUFyLXJVOVRVZ1daZVVvYVdjcDVXZHp2TnhuNXl0Q0ItbC0tNURDNmFNVXpKRFp3blBicVlF?oc=5",
-      "published": "2026-12-27T16:24:00.000Z",
-      "image": "",
-      "sourceTitle": "Oblivion Battery Season 2 Expands Cast With New Look Ahead of 2027 Release - ComicBook.com"
-    },
-    {
-      "id": "0ddf59daffb78b1d",
-      "headline": "Comic Market 109 (Winter Comiket 2026) - Metropolis Japan",
-      "summary": "Comic Market 109 is scheduled to take place during winter 2026 in Tokyo, Japan, as announced by Comiket organizers.",
-      "category": "Events",
-      "source": "Comiket News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GVlRlQ2dDU2tQN1JCcFlJUFpTZjZwNUt6eFhFSW1ub0FPWnJPcmJCRmFWQ0ltNEoxYVdDTV9FcXJSTGRnM2l0QmtnQV9BSnhmWDR5X1YyTnlEX2U4S21EUEpYMmkyby1ycU5fcWdtWnM?oc=5",
-      "published": "2026-12-26T03:25:56.000Z",
-      "image": "",
-      "sourceTitle": "Comic Market 109 (Winter Comiket 2026) - Metropolis Japan"
-    },
-    {
-      "id": "3e3716f0a72468a4",
-      "headline": "Comic-Con 2026: All the movie and TV announcements you need to know - Mashable",
-      "summary": "Comic-Con 2026 will feature major announcements regarding upcoming film and television projects from entertainment studios and creators.",
-      "category": "Events",
-      "source": "Comic Con Events",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcDBic3VwSXNOMjFUS20xZW9tMS1BU0xFZnZLNEFEMlBPbm8yNDlNSDVrUXJJN3VCM1hsSFdLRTRKZVNKYUhwWFp5R1VPRTRCMF9RUWpseU9lTVlNc3hFSUw3M1dfVG5nTWRBaEJHZHB5V1NSeHUwbDFwZ2NJc0FCTngxN1RIVnljRTVKbEYxdndDUUE?oc=5",
-      "published": "2026-12-25T23:00:00.000Z",
-      "image": "",
-      "sourceTitle": "Comic-Con 2026: All the movie and TV announcements you need to know - Mashable"
-    },
-    {
-      "id": "4022aefbd7f380c0",
-      "headline": "10 Marvel Characters Who Deserve The Spotlight In 2027",
-      "summary": "Comic Book Resources identifies ten Marvel characters who have diminished in prominence and warrant increased focus in the publisher's upcoming plans.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/marvel-characters-who-deserve-the-spotlight-in-2027/",
-      "published": "2026-12-27T18:00:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/moon-knight-mcu.jpg",
-      "sourceTitle": "10 Marvel Characters Who Deserve The Spotlight In 2027"
-    },
-    {
-      "id": "4d718336cd4a74d7",
-      "headline": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
-      "summary": "The anime \"Even the Student Council Has Its Holes!\" concluded its 12-episode run and is receiving a console game adaptation from Entergram.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "published": "2026-12-27T17:15:25.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.9/239985/class.jpg",
-      "sourceTitle": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram"
     }
   ]
 }
