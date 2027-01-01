@@ -1,6 +1,10 @@
 {
-  "updated": "2027-01-01T08:00:01.259Z",
+  "updated": "2027-01-01T20:41:56.433Z",
   "skipped": [
+    "5049e2af3a14dc3a",
+    "e8c2522a33250857",
+    "2715c2640603ee07",
+    "f2fa01cc2939efdd",
     "82d7bed1bd521980",
     "01840fa93fffdd14",
     "70a688c3cb44bc1c",
@@ -354,6 +358,160 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "4b09cc6ba748dbd1",
+      "headline": "7 Fantasy Anime Movies That Have Aged Like Milk",
+      "summary": "Several classic fantasy anime films have not aged well over time, according to a retrospective analysis of the genre's most notable releases.",
+      "category": "Anime",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/fantasy-anime-movies-aged-like-milk/",
+      "published": "2027-01-01T20:15:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/pmkfhsla2tu3bn2zogrv9ur7dp-1200-1200-675-675-crop-000000-1.jpg",
+      "sourceTitle": "7 Fantasy Anime Movies That Have Aged Like Milk"
+    },
+    {
+      "id": "70feea6a05c83e90",
+      "headline": "Marvel's $4.4B Box Office Comeback Officially Ends a 7-Year Streak for the MCU",
+      "summary": "The Marvel Cinematic Universe reaches a $4.4 billion box office milestone, signaling the end of a seven-year streak and marking a transition away from the Multiverse Saga toward a new era beginning in 2026.",
+      "category": "Adaptation",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/marvels-44b-box-office-comeback-ends-7-year-streak-mcu/",
+      "published": "2027-01-01T19:50:34.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doom-mode-poster-7aba70f68a47d4f6fe6f1aa37cdb7f48.jpeg",
+      "sourceTitle": "Marvel's $4.4B Box Office Comeback Officially Ends a 7-Year Streak for the MCU"
+    },
+    {
+      "id": "6c2366fe0944a5a8",
+      "headline": "North American Anime & Manga Releases for January",
+      "summary": "January brings new North American releases across anime, manga, and light novels, including the second season of Mato Seihei no Slave on Blu-ray and several manga titles hitting shelves.",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75122095?_location=rss",
+      "published": "2027-01-01T19:03:08.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798823696-1340c4a5b6bac5868ec89afafe397fa9.jpeg",
+      "sourceTitle": "North American Anime & Manga Releases for January"
+    },
+    {
+      "id": "768fe8cb714397fd",
+      "headline": "Blue Box Season 2 ‒ Episode 12",
+      "summary": "The second season finale of Blue Box concludes with the characters celebrating Valentine's Day together, suggesting a positive resolution to their storyline.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+      "published": "2027-01-01T18:30:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN5/cms/episode-review.5/245364/blue-box-s2-ep-12.png.jpg",
+      "sourceTitle": "Blue Box Season 2 ‒ Episode 12"
+    },
+    {
+      "id": "725fc438596c5098",
+      "headline": "Demon Slayer Fan Uses AI to Animate Manga’s Ending For $2,000 Ahead of Infinity Castle Sequels But Sony Has Already Step",
+      "summary": "A fan created an AI-animated version of Demon Slayer's manga conclusion for $2,000, prompting Sony to intervene regarding the upcoming film sequels.",
+      "category": "Industry",
+      "source": "Demon Slayer News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPd2szQ2Z0Q3RJV1RBR3lDWGdBYk9JbllVbW5tMC1xcngybkJKWHl1OGZfbm5PRlhTQ0RqTGl1dV9qLWtTWG9GQkV1cWFsQ1BzSHNFNmJkWHJ2OHlFTTRMSXo4WXZUQ1MxcjU4R2h4WGJGYi1LSXNGRUw3OTlYd3FENGw0TE9VM1k4UHNUMGJLZERpeVlTY0NFX0xhOFlDSDlmbDVDR1plRjF1SlFJd2xHblo5TTVud09zdDBOcmc0Z0xISUQ5cFBPRTdhVlJsb3N1RlUxd29yUEtQZ0Y0bGlsMkcxWVBjVlBfT2xCNw?oc=5",
+      "published": "2027-01-01T17:06:00.000Z",
+      "image": "",
+      "sourceTitle": "Demon Slayer Fan Uses AI to Animate Manga’s Ending For $2,000 Ahead of Infinity Castle Sequels But Sony Has Already Stepped In - www.levelup.com"
+    },
+    {
+      "id": "7309c6c51c6e8450",
+      "headline": "Shonen Racket Volumes 1-3 Manga Review",
+      "summary": "Shonen Racket's first three volumes deliver a sports narrative that handles memory loss as a meaningful story element rather than a convenient plot device.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
+      "published": "2027-01-01T17:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Shonen Racket Volumes 1-3 Manga Review"
+    },
+    {
+      "id": "80d66b649f01d095",
+      "headline": "Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki",
+      "summary": "Junya Enoki, the voice actor behind Jujutsu Kaisen's protagonist, announced his marriage to a TV Tokyo announcer on New Year's Day.",
+      "category": "Creator",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
+      "published": "2027-01-01T16:50:43.000Z",
+      "image": "",
+      "sourceTitle": "Voice Actor Junya Enoki Announce Marriage to TV Tokyo Announcer Yuka Takezaki"
+    },
+    {
+      "id": "098f5896e1ffc32d",
+      "headline": "Voice Actor Lynn Announces Marriage",
+      "summary": "The voice actress who plays Miorine in Gundam: The Witch From Mercury has announced her engagement to someone outside the cast.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+      "published": "2027-01-01T16:18:40.000Z",
+      "image": "",
+      "sourceTitle": "Voice Actor Lynn Announces Marriage"
+    },
+    {
+      "id": "3c22e5bda97e8b7e",
+      "headline": "Voice Actor Maki Kawase Announces Marriage",
+      "summary": "Voice actor Maki Kawase, known for her role in Zombie Land Saga, shared news of her marriage through a handwritten letter.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+      "published": "2027-01-01T16:05:36.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/interest.3/245382/kawase-maki-oct-2025.jpg",
+      "sourceTitle": "Voice Actor Maki Kawase Announces Marriage"
+    },
+    {
+      "id": "a6877fdae0ac6ac5",
+      "headline": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
+      "summary": "Disney+ is developing live-action adaptations of three Korean webtoons for its 2027 slate, with the series set to stream on Disney+ and Hulu in the United States.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+      "published": "2027-01-01T15:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLB/youtube/oNHV0jcMLvI.jpg",
+      "sourceTitle": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons"
+    },
+    {
+      "id": "8ad07e230166da4e",
+      "headline": "Jujutsu Kaisen's New Official Hotel Collab Invites Fans to Spend the Night Inside the Culling Game - Essential Japan",
+      "summary": "Jujutsu Kaisen has partnered with a hotel for an official collaboration, allowing fans to experience an immersive overnight stay themed around the series' Culling Game storyline.",
+      "category": "Events",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb242dzR2SzQ1QnFISjdVNXZTcC1aOXhNWnREWUFvdmpOUEgxYUlNbHhKUTVZalpuT3JHTkNvek1XaG5PRWljNGlhcFJVQm5vS2tfNndJaDQ0QW5MYTIxUGRvSW5mOEpvcHNseHRsOXRfa3pLVVcxM2QybXZBYUV0OWlyMnlBeUhlVjhUWHEtcHNnWlJvOXFtcWtVeVlrWkl6UE4zNmp6dFhLNTFXZmtORU5qbVhleXZKc2xpTXNiNl9ybVpGZE9wb2lVZw?oc=5",
+      "published": "2027-01-01T14:49:00.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen's New Official Hotel Collab Invites Fans to Spend the Night Inside the Culling Game - Essential Japan"
+    },
+    {
+      "id": "2949a1bc3f4291e9",
+      "headline": "Comments | #044 | The Hero’s Bereaved Family - Maki Kanemaki - MANGA Plus by SHUEISHA",
+      "summary": "Manga Plus has released chapter 44 of \"The Hero's Bereaved Family\" by Maki Kanemaki, continuing the serialized story on the platform.",
+      "category": "Manga",
+      "source": "Manga Plus News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43NXRVMDFKakw3M3czLUZqNF9qQ05pVFVNY0cwaS1JVmFZa1N0eHFyazRLajZIY3N1LUY0ZllXUEZWS2hjc3pFcEktTk9VRXNqUzNUbFdkYzlERVd5cWc?oc=5",
+      "published": "2027-01-01T12:38:31.000Z",
+      "image": "",
+      "sourceTitle": "Comments | #044 | The Hero’s Bereaved Family - Maki Kanemaki - MANGA Plus by SHUEISHA"
+    },
+    {
+      "id": "e07ec74da056675a",
+      "headline": "Best Manga Box Sets in 2027: Which Ones to Buy? - FuransuJapon",
+      "summary": "A guide examining popular manga box sets available for purchase in 2027, helping readers decide which collections to invest in.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0ZXhHSzNDWTU0V2c0bGtIdVN5UE5KMHRaMDdVVHFEcEhaZUs1X3MtQ0VTS2lYQ2dscUgzY05LOTQ2WERqRTRxdFB3QjZNMTVaelZid3VBN3JsVTlC?oc=5",
+      "published": "2027-01-01T08:38:52.000Z",
+      "image": "",
+      "sourceTitle": "Best Manga Box Sets in 2027: Which Ones to Buy? - FuransuJapon"
+    },
+    {
+      "id": "adc40776056569ad",
+      "headline": "Dr. Stone Terraforming: Release Date, Teaser and Story - FuransuJapon",
+      "summary": "New information about the Dr. Stone spinoff project has emerged, including release details and a story preview. The announcement comes via a teaser from the source.",
+      "category": "Anime",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QVXNjM1MxZFR6QU12MU5FZ2RNQ2tIbF94S3JCVkhxZWNFdWQ0Tmktby0wUHprdS1VckJ4UzJEOEJLOXFuSzlDSWJfZi1oYW84a1lDTU1Nc2tkcUpZMzhoTUdIeld1eDZaUGg4WTBMSXQ?oc=5",
+      "published": "2027-01-01T07:30:00.000Z",
+      "image": "",
+      "sourceTitle": "Dr. Stone Terraforming: Release Date, Teaser and Story - FuransuJapon"
+    },
     {
       "id": "569e41617f404ce8",
       "headline": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
@@ -1519,160 +1677,6 @@
       "published": "2026-12-28T18:57:59.000Z",
       "image": "",
       "sourceTitle": "Jujutsu Kaisen Beats One Piece to Become the Most-Read Manga of 2026 - ComicBook.com"
-    },
-    {
-      "id": "c4e166768c7d18a6",
-      "headline": "Jujutsu Kaisen Beats One Piece to Become the Most-Read Manga of 2026 - ComicBook.com",
-      "summary": "Jujutsu Kaisen has surpassed One Piece in readership during 2026, according to recent data, marking a significant shift in manga consumption trends.",
-      "category": "Manga",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzFMVEl2N1g0QUVCVlVvMDRGaWxOcF83TXAzR29DX1BHcGhZeFBTb3BGWEltMHo2OUNyZnY4SGZGaG01YUd6R25jbmdlUnFnWWNKbnhXQ0JlMlJCUnFUZGM2ZWJ4a1p4ZVBMcTNXdHhnRlp0cXpBbWpUYTRVNWJfXzMzamNmLU95SG1JU0Q3THB0dXFFVkhGYmNUTUZxYmd4ZlloX2lSR2s?oc=5",
-      "published": "2026-12-28T18:57:59.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Beats One Piece to Become the Most-Read Manga of 2026 - ComicBook.com"
-    },
-    {
-      "id": "112260c074761a84",
-      "headline": "Jujutsu Kaisen: 6 Best Moments To Expect From Season 4 - IMDb",
-      "summary": "IMDb has identified six anticipated moments from the upcoming fourth season of the popular manga adaptation, though specific details remain undisclosed in this report.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95MGJpbkhiQmx2SEVMcWRVcVJHQkp2MXc1bGFxbnhTZzhoci1lWUxMUnBwdWFqbzU1OUVGN3lGTVpfaUlyQUNVeVhsWlpVSkp3S3R3YnlGUjE1eXp4ZGo1YjJ4QnNIcG8?oc=5",
-      "published": "2026-12-28T18:32:31.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen: 6 Best Moments To Expect From Season 4 - IMDb"
-    },
-    {
-      "id": "65b18cf7456256c4",
-      "headline": "&#039;Gals!&#039; Creator Mihona Fujii Begins New Manga in January 2027",
-      "summary": "Manga creator Mihona Fujii will launch a new series blending legal drama with romantic comedy in Cocohana magazine, beginning serialization in January 2027.",
-      "category": "Creator",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75106068?_location=rss",
-      "published": "2026-12-28T17:54:21.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798480381-585d385f3142c7259097e719d5c9f89c.jpeg",
-      "sourceTitle": "&#039;Gals!&#039; Creator Mihona Fujii Begins New Manga in January 2027"
-    },
-    {
-      "id": "7f4323797573fee6",
-      "headline": "One Piece: Oda’s Biggest Shuri Reveal Officially Changes The 5 Elders Permanently - FandomWire",
-      "summary": "A recent revelation about Shuri in One Piece has significantly altered the characterization of the Five Elders, according to series creator Eiichiro Oda's latest developments.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTk5uSFU5WFd5d0lNZnduaWdfSlp4SjMtdnpSeHE2b044eXphLWdUNXNIQ2U2bHk2MVBzNFAyeVJZc0tmU0Y1MjdabVlRcXluTXNNVkQwQ2hqSmpGd1dXczRNbTRWcHlQeEhoVm1hSFJ5eTF4T19sOWJ1OGJFX1dKSF9iUEZ6dw?oc=5",
-      "published": "2026-12-28T17:37:04.000Z",
-      "image": "",
-      "sourceTitle": "One Piece: Oda’s Biggest Shuri Reveal Officially Changes The 5 Elders Permanently - FandomWire"
-    },
-    {
-      "id": "c49988539fa1040f",
-      "headline": "WCS’s 2026 Favorites Include a Snow Leopard Cub and a Rare Bush Dog - freeyork",
-      "summary": "The World Cosplay Summit announced its 2026 favorites, featuring costumes inspired by a snow leopard cub and a rare bush dog among the selections.",
-      "category": "Events",
-      "source": "World Cosplay Summit",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05ZUNIVF9iNEJTR2haSFlqSC12NnhmQWdXX0l0djlzTUxmekR3TTJDYVBRN1JNZEI0bE5Dc0RTQ09fUkpGSDBUbGlTWjV6dWJIbEFaVVFpZlZJUQ?oc=5",
-      "published": "2026-12-28T16:25:15.000Z",
-      "image": "",
-      "sourceTitle": "WCS’s 2026 Favorites Include a Snow Leopard Cub and a Rare Bush Dog - freeyork"
-    },
-    {
-      "id": "98c9832a940e582b",
-      "headline": "&#039;Psyren&#039; Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
-      "summary": "The Psyren anime adaptation has revealed additional cast members, with the Kagetora Rescue Arc's three episodes set to premiere March 28, 2027.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75105820?_location=rss",
-      "published": "2026-12-28T16:03:42.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798473615-0f449dd2245dc1871af78a0636c2da91.jpeg",
-      "sourceTitle": "&#039;Psyren&#039; Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027"
-    },
-    {
-      "id": "7297ec2f6c97755d",
-      "headline": "Pop Band fhána Announces Hiatus Following April 2027 Concert",
-      "summary": "Pop band fhána will take a hiatus after performing a final concert at EX Theater Roppongi in Tokyo on April 7, 2027, according to an announcement on their official website.",
-      "category": "Industry",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75105760?_location=rss",
-      "published": "2026-12-28T15:46:31.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798472640-4c61abdcf0c7487a7e3bc2a606be3a79.jpeg",
-      "sourceTitle": "Pop Band fhána Announces Hiatus Following April 2027 Concert"
-    },
-    {
-      "id": "691a1685069e8958",
-      "headline": "New &#039;Gridman&#039; Anime Project Announced",
-      "summary": "A new anime project in the Gridman franchise has been announced at a special event hosted at Tokyo Dome City, with key creative staff and visual materials revealed.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75105563?_location=rss",
-      "published": "2026-12-28T14:31:11.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798468217-f71ffc5533970fba1b05d3a18c068337.jpeg",
-      "sourceTitle": "New &#039;Gridman&#039; Anime Project Announced"
-    },
-    {
-      "id": "338f127aefa741f0",
-      "headline": "&#039;Ruri Dragon&#039; Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere",
-      "summary": "Kyoto Animation is producing a television adaptation of Masaoki Shindou's supernatural comedy manga \"Ruri Dragon,\" set to premiere in Fall 2027. The production company revealed the lead cast, main staff, and promotional materials.",
-      "category": "Anime",
-      "source": "MyAnimeList News",
-      "url": "https://myanimelist.net/news/75105070?_location=rss",
-      "published": "2026-12-28T10:27:09.000Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798453573-ac9d1d6ac75460c564e3f18cbed18d60.jpeg",
-      "sourceTitle": "&#039;Ruri Dragon&#039; Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere"
-    },
-    {
-      "id": "adc9d8e517268d71",
-      "headline": "\"Tsumiki Ogami’s Not-So-Ordinary Life\" Anime Adaptation Announced For 2027 - Animation Scoop",
-      "summary": "An anime adaptation of \"Tsumiki Ogami's Not-So-Ordinary Life\" has been announced with a 2027 release planned.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNTlqSlA4d2NVTnpMY3VLYkkxbG03U2ZpLXNzMFBieTR1ZGdTb3FPSzA4V3lTS0JRVEhpX2N4bHZ5MGg0alY2TURDYzljX2hOenRVbVA2ajF3UU13ZFMwbW9NVGtIUWlQcHpOSld2cjVZdmRSX0kzS3UtQVk0dG1LQmo0R25IdTlSRlQ2TEgtZWpTSWxOV3FFQ1R6VjlBX3Judk5uTzJR?oc=5",
-      "published": "2026-12-28T08:40:05.000Z",
-      "image": "",
-      "sourceTitle": "\"Tsumiki Ogami’s Not-So-Ordinary Life\" Anime Adaptation Announced For 2027 - Animation Scoop"
-    },
-    {
-      "id": "e52f1d5ba901b2a3",
-      "headline": "5 Anime With Powerful Secret Societies Better Than Jujutsu Kaisen, Ranked - FandomWire",
-      "summary": "FandomWire ranks five anime series whose clandestine organizations surpass those depicted in Jujutsu Kaisen, offering alternative takes on hidden power structures within the medium.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGVUSTBxdmVjdFFiZFNKQ3psZnZJaDNpRkxraFFVZEhLd2V4REJqRnRDZU1UNkZGdzkyWjdBUW5DLUVCMHI4MXBHYTBHQXI3THdiS1JtdndQSE1WRUI4MkJJNEV5NmQwR0tPUllROFQwdktWMXFxMkFka0tpZU1rMW42WWdrZUp0cVdwUjZsV0w3WEZ2cUxWc0N3?oc=5",
-      "published": "2026-12-28T07:10:17.000Z",
-      "image": "",
-      "sourceTitle": "5 Anime With Powerful Secret Societies Better Than Jujutsu Kaisen, Ranked - FandomWire"
-    },
-    {
-      "id": "f5c0997a31beb15b",
-      "headline": "One Piece Chapter 1203 Release Date, Time & Where to Read - AOL.com",
-      "summary": "Information about One Piece's upcoming chapter installment, including its release schedule and where fans can access it.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iTEk4QkllMk5VUTBtZ1l2X0JlczNlcWJaeXJGZ0lkQjFqWDRZajFETDFhcTViQkZDRU5GN0dEOGpJM0p0Nmw4OVhlR2tFdjcwNDQ4d1VmQTg2cUVwX0g5RkFkVmZscHA1RDd1RE9zTWRVQVExVUNndG91dHlLU00?oc=5",
-      "published": "2026-12-28T06:50:00.000Z",
-      "image": "",
-      "sourceTitle": "One Piece Chapter 1203 Release Date, Time & Where to Read - AOL.com"
-    },
-    {
-      "id": "fdef7ba050c3ed12",
-      "headline": "Gremlins' Biggest Plot Hole Finally Explained in Unearthed Deleted Scene 42 Years Later",
-      "summary": "A previously unreleased scene from the 1984 film Gremlins addresses a long-standing continuity issue that puzzled viewers for decades after the movie's theatrical release.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/gremlins-deleted-scene-plot-hole/",
-      "published": "2026-12-28T04:58:16.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/stripe-from-gremlins.jpg",
-      "sourceTitle": "Gremlins' Biggest Plot Hole Finally Explained in Unearthed Deleted Scene 42 Years Later"
-    },
-    {
-      "id": "6ee4ce9a7f6b5303",
-      "headline": "Top Comic Book Writers: #10-7",
-      "summary": "Comic Book Resources presents the next installment of its ranking of the greatest comic book writers, featuring entries ten through seven on the countdown list.",
-      "category": "Creator",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/top-comic-book-writers-10-7-2026/",
-      "published": "2026-12-28T04:53:43.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/avengers-perez-header.jpg",
-      "sourceTitle": "Top Comic Book Writers: #10-7"
     }
   ]
 }
