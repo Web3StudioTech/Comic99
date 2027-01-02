@@ -1,6 +1,11 @@
 {
-  "updated": "2027-01-02T07:38:48.022Z",
+  "updated": "2027-01-02T18:52:20.848Z",
   "skipped": [
+    "9ef6bb9aea5ed186",
+    "9d1d6aa141635c9d",
+    "6449b72d0c6f5f3d",
+    "6f6a6d6c8d03384f",
+    "f0fcebc075337233",
     "5f542c3ee58faaf0",
     "3961b26491332bf6",
     "a5c0bea78ccd4348",
@@ -362,6 +367,149 @@
     "12ac08358b3ca231"
   ],
   "items": [
+    {
+      "id": "ef43653b3862622a",
+      "headline": "Kagurabachi Obliterates One Piece to Claim #1 Spot in Official Japanese Ranking - FandomWire",
+      "summary": "Kagurabachi has topped an official Japanese ranking, surpassing One Piece for the number one position.",
+      "category": "Manga",
+      "source": "One Piece News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yZXRXNDdvVnhMVzUtb05GZkJjeW1CaVRseThMVml0TFR5YUNpcnBDcVNpeUVoeVc4TTRFODBuQWlldTFwWTRfX2RCNk9iM0phbkFiaWxNUm9QaWwwMjVINUoyTG8xSmwybExPRmFOLWZjQzF6UnFoM2JxaXlXLWM?oc=5",
+      "published": "2027-01-02T18:39:33.000Z",
+      "image": "",
+      "sourceTitle": "Kagurabachi Obliterates One Piece to Claim #1 Spot in Official Japanese Ranking - FandomWire"
+    },
+    {
+      "id": "2e2ce0bcf82cf409",
+      "headline": "15 Years Later, Has DC’s New 52 Justice League Reboot Actually Held Up?",
+      "summary": "DC's most ambitious continuity overhaul reached the 15-year mark, prompting reflection on whether the Justice League reboot's impact has endured over time.",
+      "category": "Western",
+      "source": "Comic Book Resources",
+      "url": "https://www.cbr.com/dc-new-52-justice-league-15-years-later/",
+      "published": "2027-01-02T18:00:18.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/new-52-justice-league-8870f9ce7b4fd4f9bf0147cfe50cca16.jpg",
+      "sourceTitle": "15 Years Later, Has DC’s New 52 Justice League Reboot Actually Held Up?"
+    },
+    {
+      "id": "13dd129580ddc8ad",
+      "headline": "Killer Peter Webtoon Gets Live-Action Series",
+      "summary": "Korean entertainment outlets report that actor Kang Song will star in a live-action adaptation of the webtoon Killer Peter.",
+      "category": "Adaptation",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-02/killer-peter-webtoon-gets-live-action-series/.245222",
+      "published": "2027-01-02T16:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB8/cms/news.10/245222/5roa7hphfppke31mfzdpjqqj76ybxzm4wqbdq1zui7rosg1b9lmhqafmvd2nhpbvjugjdawz0zm6lsgskerxxa.webp",
+      "sourceTitle": "Killer Peter Webtoon Gets Live-Action Series"
+    },
+    {
+      "id": "a693721abf1deee8",
+      "headline": "Jujutsu Kaisen Season 4 is Officially Unleashing The Strongest Dual Cursed Technique User - IMDb",
+      "summary": "Jujutsu Kaisen's fourth season will feature a character who possesses the ability to use two cursed techniques simultaneously, marking a significant power level introduction to the series.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sTGxmWUpSck1JOUNLUnpURGI5UXBwbzVtS1dZc3lUQmc5UW1XdHBnTTBTSEZIbUp3RnhGd0ZIQmdPUnBnci1WbDQ1SWFJS2laUnRKVF9ZSzRGVl9najlpQ05QSW5XazA?oc=5",
+      "published": "2027-01-02T15:30:02.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen Season 4 is Officially Unleashing The Strongest Dual Cursed Technique User - IMDb"
+    },
+    {
+      "id": "4e51d71aa1a8ac85",
+      "headline": "Jujutsu Kaisen Season 4 is Officially Unleashing The Strongest Dual Cursed Technique User - FandomWire",
+      "summary": "Jujutsu Kaisen's fourth season will feature a character who possesses the ability to use two cursed techniques simultaneously, marking a significant power escalation in the series.",
+      "category": "Anime",
+      "source": "Jujutsu Kaisen News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczRfOVhfOXFJQ2tJeGo0dHg1cWJyYVVmVkY3MjlMWTJDNm84cXZjMHVhUU90THBRNTdKQ2FxdndjRGJlMWN5M1NyTVo5TFhXM05XVTFQMEZfZjczSkczam15UWExbTY5Um9aYUlBQWYxYXNaMmJ2U3dneV9uNk1UOFh0Sjg3MWpxbF9Ua0RVaVJXR2hhaHR6WEhJVQ?oc=5",
+      "published": "2027-01-02T15:05:00.000Z",
+      "image": "",
+      "sourceTitle": "Jujutsu Kaisen Season 4 is Officially Unleashing The Strongest Dual Cursed Technique User - FandomWire"
+    },
+    {
+      "id": "c5f0ff2955308446",
+      "headline": "Questry Acquires Anime Production Company Genco",
+      "summary": "Questry has acquired anime production company Genco, with the studio's president Tarō Maki continuing in his role following the acquisition.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-02/questry-acquires-anime-production-company-genco/.245368",
+      "published": "2027-01-02T14:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNJ/cms/news.10/245368/questry-genco.jpg.webp",
+      "sourceTitle": "Questry Acquires Anime Production Company Genco"
+    },
+    {
+      "id": "5c162d08f6926803",
+      "headline": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
+      "summary": "MangaGamer has released the third season of Rose Guns Days, a visual novel series available on multiple platforms. Previous seasons launched in April and July.",
+      "category": "Industry",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-02/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+      "published": "2027-01-02T12:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/cms/news.10/245376/unnamed-4.png.jpg",
+      "sourceTitle": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3"
+    },
+    {
+      "id": "c8be9cd1f1fce9a7",
+      "headline": "Voice Actor Aimi Tanaka Announces Marriage",
+      "summary": "Aimi Tanaka, known for voicing the protagonist in Himouto! Umaru-chan, has announced her marriage as the new year begins.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interest/2027-01-02/voice-actor-aimi-tanaka-announces-marriage/.245393",
+      "published": "2027-01-02T11:44:44.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHB/cms/interest.3/245393/tanaka-aimi-aug-2024b.jpeg",
+      "sourceTitle": "Voice Actor Aimi Tanaka Announces Marriage"
+    },
+    {
+      "id": "f7d2c85db8a3abb7",
+      "headline": "Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in Comic Zenon",
+      "summary": "Finnish creator Enewald's manga series about a witch launches its first chapter in English and Japanese on December 25 through Comic Zenon platform.",
+      "category": "Manga",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-02/finnish-creator-enewald-the-white-witch-runs-beneath-a-starless-sky-manga-launches-in-comic-zenon/.245353",
+      "published": "2027-01-02T10:15:00.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gP7/cms/news.10/245353/banner-the-white-witch-runs-beneath.png.jpg",
+      "sourceTitle": "Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in Comic Zenon"
+    },
+    {
+      "id": "197aab23dceaca49",
+      "headline": "Crunchyroll Reveals English Dub Cast, Staff for The Fledgling Demon Lord's Starter Shop Anime",
+      "summary": "Crunchyroll has announced the English dub cast and production staff for The Fledgling Demon Lord's Starter Shop anime, with the first episode now available on the platform featuring voice actor Brandon Allan Majella.",
+      "category": "Anime",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2027-01-02/crunchyroll-reveals-english-dub-cast-staff-for-the-fledgling-demon-lord-starter-shop-anime/.245389",
+      "published": "2027-01-02T08:05:37.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG9/cms/news.10/242541/sudachi.jpg",
+      "sourceTitle": "Crunchyroll Reveals English Dub Cast, Staff for The Fledgling Demon Lord's Starter Shop Anime"
+    },
+    {
+      "id": "76b5bdae99376f66",
+      "headline": "Voice Actress Aimi Tanaka Announces Marriage",
+      "summary": "Prominent voice actress Aimi Tanaka shared news of her marriage through social media, expressing gratitude to her supporters while announcing the personal milestone.",
+      "category": "Creator",
+      "source": "MyAnimeList News",
+      "url": "https://myanimelist.net/news/75124416?_location=rss",
+      "published": "2027-01-02T07:49:17.000Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798876120-861dd1c0aae9bf3f87bc0d6f7e8977c4.jpeg",
+      "sourceTitle": "Voice Actress Aimi Tanaka Announces Marriage"
+    },
+    {
+      "id": "b06c4b2246ae5fe1",
+      "headline": "Bay Area Fan Conventions to Plan for in 2027 (Jan to May) - 8Bit/Digi",
+      "summary": "A guide to fan conventions happening in the Bay Area during the first five months of 2027, covering events from January through May for attendees to mark their calendars.",
+      "category": "Events",
+      "source": "Convention Schedule",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6RnE1TWUwUGxKc0hyUjUwUHpybmx2LWliemg5M3BDR0R3clFHQ3pNNnczYWF6OFRtcnNPRGhpd0hSNTRmc01RWkVIUGgyVmVhbERvemhkN3NFTmk5QmppU1phNl9LM0gwZm9wb3FSOA?oc=5",
+      "published": "2027-01-01T15:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Bay Area Fan Conventions to Plan for in 2027 (Jan to May) - 8Bit/Digi"
+    },
+    {
+      "id": "b06c4b2246ae5fe1",
+      "headline": "Bay Area Fan Conventions to Plan for in 2027 (Jan to May) - 8Bit/Digi",
+      "summary": "Several fan conventions are scheduled across the Bay Area during the first half of 2027, offering opportunities for enthusiasts to plan attendance at upcoming gatherings in the region.",
+      "category": "Events",
+      "source": "Collectible Events",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6RnE1TWUwUGxKc0hyUjUwUHpybmx2LWliemg5M3BDR0R3clFHQ3pNNnczYWF6OFRtcnNPRGhpd0hSNTRmc01RWkVIUGgyVmVhbERvemhkN3NFTmk5QmppU1phNl9LM0gwZm9wb3FSOA?oc=5",
+      "published": "2027-01-01T15:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Bay Area Fan Conventions to Plan for in 2027 (Jan to May) - 8Bit/Digi"
+    },
     {
       "id": "b9eacfd173ffedcd",
       "headline": "5 Long-Running Anime Series With No Bad Seasons, Ranked",
@@ -1538,149 +1686,6 @@
       "published": "2026-12-29T03:12:36.000Z",
       "image": "",
       "sourceTitle": "Is the Jujutsu Kaisen Complete Manga Box Set Worth It? - thornberrymedia.com"
-    },
-    {
-      "id": "11818302a8e33627",
-      "headline": "Chainsaw Man Beats Jjk and One Piece for Most-Read Manga Chapter of 2026 - IMDb",
-      "summary": "Chainsaw Man has surpassed Jujutsu Kaisen and One Piece to become the most-read manga chapter in 2026, according to IMDb rankings.",
-      "category": "Manga",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hMDdrTm01V1o5REtKQ2dNX2NCTXBsekFQS2V5N3ZkeTVCSWpoZi1OV2RURDY3Mi02RFoxeFlQdW1jeWNMRm5rZ050dzI2dzFnMFg5R1h3dW1vVU9TVW1xSnlZS3UtUmM?oc=5",
-      "published": "2026-12-28T02:19:46.000Z",
-      "image": "",
-      "sourceTitle": "Chainsaw Man Beats Jjk and One Piece for Most-Read Manga Chapter of 2026 - IMDb"
-    },
-    {
-      "id": "509b34add8fa4c56",
-      "headline": "11 Best Manga and Manhwa Like Solo Leveling to Read Next - FuransuJapon",
-      "summary": "A roundup article highlights eleven manga and manhwa titles recommended for fans seeking stories similar to the popular series Solo Leveling.",
-      "category": "Webtoon",
-      "source": "One Piece News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4S1J0YkdoRTlVV0dBdzQwWmFOcTBQUmEwM2M1Tm5aT05Mc2F0d1BsZ0hLOERReS11YWxtUWluQ0k0UkZJck5WeVRlSFJkQ1RhU3Q5d0oxcTBReFM4cVUzRDYzVQ?oc=5",
-      "published": "2026-12-27T10:20:00.000Z",
-      "image": "",
-      "sourceTitle": "11 Best Manga and Manhwa Like Solo Leveling to Read Next - FuransuJapon"
-    },
-    {
-      "id": "8518377cb4e9fcd2",
-      "headline": "Cho Kaguya Meshi!, a Sequel to the Film Cosmic Princess Kaguya!, Gets an Anime; PV With New Voice Lines by Yuko Natsuyos",
-      "summary": "The anime adaptation of Cho Kaguya Meshi!, a sequel to the film Cosmic Princess Kaguya!, has been announced with a promotional video featuring voice performances from Yuko Natsuyoshi, Anna Nagase, and Saori Hayami.",
-      "category": "Adaptation",
-      "source": "Anime Adaptation News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13NjA2Si01eXk1S3JTaW12MXc3NGlVZGREbklnSVg2SHh1cEVJWjhsUkwxWHptRVFFbFFnckV2Mm1EeEZNV3lBOVQ1SWlheS05MWhnMlNNQXY?oc=5",
-      "published": "2026-12-29T06:24:00.000Z",
-      "image": "",
-      "sourceTitle": "Cho Kaguya Meshi!, a Sequel to the Film Cosmic Princess Kaguya!, Gets an Anime; PV With New Voice Lines by Yuko Natsuyoshi, Anna Nagase, and Saori Hayami Released - ABEMA TIMES"
-    },
-    {
-      "id": "d2609e35435842b4",
-      "headline": "Moriarty the Patriot Manga Takes 1-Issue Break",
-      "summary": "Moriarty the Patriot will pause publication for one issue before resuming on February 4.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "published": "2026-12-29T05:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK2/cms/news.7/212945/moriarty.jpg.png.jpg",
-      "sourceTitle": "Moriarty the Patriot Manga Takes 1-Issue Break"
-    },
-    {
-      "id": "f9a456c9b340d8b4",
-      "headline": "Jujutsu Kaisen Season 3 Wins Top Prize at ABEMA’s Japan Anime Trend Awards 2026 - Anime Corner",
-      "summary": "Jujutsu Kaisen Season 3 received the top award at ABEMA's Japan Anime Trend Awards 2026, recognizing its performance among recent anime releases.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTF6b0F6LWFjMGxuY0FiaWR5ZjcxMUREN21lbWoyRmtxQi1GRHYwVFZFdTFEdzc1SUxzT3duLXpOMDBPZzJNNXBnUkNwd0JjWW5TcXpMVmZQcmdSaUdoaXhlZ0lzYjVBNUppQ2pscjAwU0JmOC14TG9Oa1hnYl84VFBaTE93UUlDQ05wQXpnemVPN0VfaHk2VkduLXFxMlcyZHgxYw?oc=5",
-      "published": "2026-12-29T04:54:02.000Z",
-      "image": "",
-      "sourceTitle": "Jujutsu Kaisen Season 3 Wins Top Prize at ABEMA’s Japan Anime Trend Awards 2026 - Anime Corner"
-    },
-    {
-      "id": "98d3dcbc5b6cb103",
-      "headline": "Horror's Most Underrated Slasher Returns After 10 Years in Bloody Sneak Peek at New Sequel",
-      "summary": "A cult horror slasher franchise is continuing with an official sequel scheduled for 2027, featuring a preview of the violent protagonist's return.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/wolf-creek-3-new-teaser-trailer/",
-      "published": "2026-12-29T04:47:52.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/09/wolf-creek-person-running.jpg",
-      "sourceTitle": "Horror's Most Underrated Slasher Returns After 10 Years in Bloody Sneak Peek at New Sequel"
-    },
-    {
-      "id": "d093a3ed1239d66a",
-      "headline": "25 Forgotten DC Characters Who Deserve A Comeback",
-      "summary": "DC Comics has numerous lesser-known heroes beyond its flagship characters who could benefit from renewed attention in contemporary publications.",
-      "category": "Western",
-      "source": "Comic Book Resources",
-      "url": "https://www.cbr.com/forgotten-dc-characters-who-deserve-a-comeback/",
-      "published": "2026-12-29T04:30:18.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/05/10-forgotten-dc-characters-who-deserve-a-comeback.jpg",
-      "sourceTitle": "25 Forgotten DC Characters Who Deserve A Comeback"
-    },
-    {
-      "id": "e291c9d46deeaa3c",
-      "headline": "The Happiest In The World! Manga Ends in Next Chapter",
-      "summary": "The manga series The Happiest In The World will conclude with its next chapter, following its January 26 debut.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "published": "2026-12-29T04:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gU1/cms/news.10/245308/71f4jdg1e4l.sl1200.jpg",
-      "sourceTitle": "The Happiest In The World! Manga Ends in Next Chapter"
-    },
-    {
-      "id": "99648f02fcfdbc32",
-      "headline": "Heavenly Delusion Manga Enters Final Arc",
-      "summary": "The Heavenly Delusion manga series is progressing toward its conclusion. The serialization will skip one issue before resuming in February 2027.",
-      "category": "Manga",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-      "published": "2026-12-29T03:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ5/cms/news.10/245189/heavenlydelusion.jpg",
-      "sourceTitle": "Heavenly Delusion Manga Enters Final Arc"
-    },
-    {
-      "id": "59d04a61709e9009",
-      "headline": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
-      "summary": "Sony took down a 103-minute fan-made video that adapted Demon Slayer's final arc, citing copyright infringement.",
-      "category": "Adaptation",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
-      "published": "2026-12-29T02:29:50.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIH/cms/news.8/227747/kimetsu.jpg",
-      "sourceTitle": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video"
-    },
-    {
-      "id": "ca0a54248f549b74",
-      "headline": "10 Underrated Manga That Are More Well-Written Than Demon Slayer - Comic Book Resources",
-      "summary": "Comic Book Resources highlights a selection of lesser-known manga titles, arguing their narrative quality surpasses the popular shonen series Demon Slayer.",
-      "category": "Manga",
-      "source": "Demon Slayer News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFbFdHT3U5Z1NTODJmc250WTdMbjhFR21XUG1ueVJ2QWZhQUFLX3g0ZWk4bEdGN1RfcjNKRWhfVERWQTZqSkZlTjY5SGNoOEU4M1gyNVk0OUZfS2p4bHdhRmJoMWlTd3N4aE9vd3YxNEllVG5fRHdXMndn?oc=5",
-      "published": "2026-12-29T02:25:00.000Z",
-      "image": "",
-      "sourceTitle": "10 Underrated Manga That Are More Well-Written Than Demon Slayer - Comic Book Resources"
-    },
-    {
-      "id": "6b73a612538c0bed",
-      "headline": "fhána Band to Go on Hiatus After April 2027",
-      "summary": "Popular anime music group fhána will enter hiatus following their final concert scheduled for April 7, 2027.",
-      "category": "Industry",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
-      "published": "2026-12-29T02:06:32.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/news.10/245316/977a869dc452b28944480c39dd1ed380.jpg",
-      "sourceTitle": "fhána Band to Go on Hiatus After April 2027"
-    },
-    {
-      "id": "b6eb9e95ad0fffe8",
-      "headline": "Netflix Locks Down Major Spring 2027 Anime Exclusive With First Look - ComicBook.com",
-      "summary": "Netflix has secured an exclusive anime release for spring 2027, with the streaming platform providing an initial preview of the upcoming series.",
-      "category": "Anime",
-      "source": "Jujutsu Kaisen News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3VDSlFoNl9lN3FFYnJEZmhZdUJxd2ptTV9aZzBPTS1OZjJwVng2a1VDeTBDel9NLTEtNnZGZ1pJY0ZHbm54VGRXUTR2My1YaW4yUEVaVVp6TTJsWWlHVUlJUVRoaHEzUmpJQlFhQWJaZV9xXzFRS0Rad01tTmJyVVp3VHBFb29nai05bVo4c0U4WXVFT0pvMzM0RFFCNjc3M0I2Xw?oc=5",
-      "published": "2026-12-29T02:04:09.000Z",
-      "image": "",
-      "sourceTitle": "Netflix Locks Down Major Spring 2027 Anime Exclusive With First Look - ComicBook.com"
     }
   ]
 }
